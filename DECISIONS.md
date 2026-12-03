@@ -1,0 +1,21 @@
+# Implementation decisions
+
+Autonomous decisions made where the specification leaves a choice, as required by §0.6.
+
+## 2026-12-03
+
+- **Repository identity supplied:** The private repository is `muev-d-between/riftsense`. The public application ID is `io.github.muev_d_between.riftsense`; the internal namespace remains `io.github.riftsense`.
+- **Build location:** The Gradle project lives in `android/` so the root can hold the Android app, data pipeline, data, PWA, and docs as one monorepo (§12.1).
+- **Toolchain:** Android Gradle Plugin 9.5.3, Gradle 9.9.3, Kotlin 2.5.0, JDK 21 for builds with Java 17 bytecode, target API 37, min API 26. These were the latest stable releases verified on 2026-12-03.
+- **Compile SDK:** Compose 1.13 requires compile SDK 37.1 or later, so modules use the AGP 9 minor-API DSL `compileSdk { version = release(37) { minorApiLevel = 2 } }` with SDK Platform 37.2. Build Tools 37.0.0 is pinned explicitly.
+- **System bars:** The app is always dark, so `MainActivity` forces light status/navigation bar icons via `SystemBarStyle.dark`, independent of the device's light/night setting.
+- **P0 app shell:** The shell includes the exact dark color roles, an original adaptive/monochrome draft mark, per-app English/Arabic locale configuration, and an Android 17 screenshot check. Full typography, shape, spacing, component catalog, and screenshot goldens remain P0.5.
+- **CI runner:** Android CI installs SDK Platform 37.2, Build Tools 37.0.0, and platform-tools explicitly through `android-actions/setup-android` rather than depending on the runner image.
+- **Compose:** Compose BOM 2026.12.00 (Compose UI 1.13.1, Material 3 1.5.0) because it is the latest stable BOM and meets the specification's Material 3 ≥ 1.4.0 floor.
+- **Built-in Kotlin:** AGP 9.5's built-in Kotlin support is used for Android modules; the separate `kotlin-android` plugin is not applied. Pure JVM modules use the Kotlin JVM plugin.
+- **P0 theme:** `RiftTheme` initially exposes the exact dark primary/surface/outline roles from §9.3. Typography, shapes, spacing, extended colors, components, and screenshot goldens remain P0.5 work.
+- **Test strategy:** Robolectric-backed Compose tests verify English, Arabic, RTL, and locale fallback without requiring an emulator. Compose screenshot tests begin in P0.5 with Roborazzi.
+- **Fake game:** `:tools:fakegame` is a separate application, never a dependency of `:app`. It is currently a landscape shell and gains animation, FPS, and touch counters in P5.
+- **Repository identity:** `OWNER_GITHUB=CHANGE_ME` and `REPO_NAME=riftsense` are defaults until the owner supplies real values. GitHub URLs preserve the owner's typed case; the public Android application ID lowercases and normalizes the owner. The internal Kotlin namespace is fixed at `io.github.riftsense` so changing the owner never requires a source-package rename.
+- **Local native tools:** The build host is Linux ARM64 while Google's SDK archives contain x86-64 native tools. Local verification used the ARM64 AAPT2/zipalign already present in the host SDK; the repository itself has no machine-specific paths beyond the ignored `local.properties`.
+- **P0 verification without git:** No git repository was initialized because git mutations require explicit owner confirmation. The session workspace is dedicated and isolated; progress is recorded in the local ledger.

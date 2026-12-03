@@ -1,0 +1,104 @@
+# RiftSense
+
+**Draft companion for Wild Rift.**
+
+RiftSense is a free, open-source Android companion app for the Wild Rift community on the Europe server. It is designed to help during champion select and before a match: draft recommendations, counter picks, builds, runes, summoner spells, skill order, and team-composition guidance.
+
+> RiftSense was created under Riot Games' "Legal Jibber Jabber" policy using assets owned by Riot Games. Riot Games does not endorse or sponsor this project.
+>
+> [Read the full fan-project notice](docs/RIOT_DISCLAIMER.md).
+
+## P0 preview
+
+The current setup shell was verified on Android 17 (API 37) in both languages:
+
+| English | العربية |
+|---|---|
+| ![English P0 shell](docs/screenshots/p0/english.png) | ![Arabic P0 shell](docs/screenshots/p0/arabic.png) |
+
+## Project status
+
+**P0 — Setup is complete.** The repository contains the Android project skeleton, Material 3 shell, localization foundation, CI configuration, and verified debug builds. Product features begin in P0.5 and later phases.
+
+| Phase | Scope | Status |
+|---|---|---|
+| P0 | Repository, modules, CI, localization skeleton | In progress |
+| P0.5 | Material 3 design system and design catalog | Planned |
+| P1 | Data pipeline, validation, publishing, bundled snapshot | Planned |
+| P2 | Champions and tier list | Planned |
+| P3 | Draft and adaptive-build engine | Planned |
+| P4 | In-app draft UI | Planned |
+| P5 | Android floating overlay and permissions | Planned |
+| P6 | Settings, accessibility, performance, release polish | Planned |
+| P7 | Signed APK, GitHub Releases, beta, v1.0.0 | Planned |
+| P8 | PWA for iPhone and desktop | Deferred |
+
+## Principles
+
+- **Glanceable first:** the main answer should be readable in under two seconds during champion select.
+- **Offline-first:** bundled data must make the app useful without a connection; sync is incremental and failure-tolerant.
+- **Community-curated:** Wild Rift has no public Europe-server statistics API, so v1 uses clearly labelled community data.
+- **Game integrity:** RiftSense never reads game memory, network traffic, or process state; it never automates input or modifies the game.
+- **Privacy by default:** no account, no Riot account connection, no analytics, no ads, and no Google Play Services dependency.
+- **Bilingual by design:** English and Arabic with full RTL support from day one.
+
+## Build
+
+### Prerequisites
+
+- JDK 17 or newer. CI uses Temurin 21.
+- Android SDK Platform 37.2 (API 37, SDK extension 2).
+- Android SDK Build-Tools 37.0.0.
+- Git is optional for local builds but required for contributing.
+- A device or emulator running Android 8.0 (API 26) or newer for manual checks.
+
+Install the SDK packages with Android Studio's SDK Manager, or with `sdkmanager`:
+
+```bash
+sdkmanager "platforms;android-37.2" "build-tools;37.0.0" "platform-tools"
+```
+
+Set `ANDROID_HOME` or create `android/local.properties` with:
+
+```properties
+sdk.dir=/absolute/path/to/Android/Sdk
+```
+
+### Commands
+
+```bash
+cd android
+./gradlew lint testDebugUnitTest assembleDebug
+```
+
+The debug APK is written to `android/app/build/outputs/apk/debug/`. A separate debug-only fake-game APK is built from `android/tools/fakegame/` for overlay testing in P5.
+
+### Repository identity
+
+The project is configured for:
+
+```properties
+OWNER_GITHUB=muev-d-between
+REPO_NAME=riftsense
+```
+
+These live in `android/gradle.properties`. They determine the public application ID, repository URLs, issue URL, and data hosting URL. The internal Kotlin namespace stays fixed at `io.github.riftsense`, so changing the owner needs no source-package rename. See [Owner setup](docs/OWNER_SETUP.md).
+
+## Data and licensing
+
+- Application code is licensed under the [MIT License](LICENSE).
+- Community data under `data/` is intended to be licensed under [CC BY-SA 4.0](data/LICENSE).
+- Champion, item, and rune images are not committed to this repository. The P1 pipeline will fetch permitted assets at build or publish time and record their source.
+- Riot Games' names, characters, and assets remain the property of Riot Games.
+
+## Contributing
+
+Contributing guides and data-validation rules will be added as their phases land. Until then, open an issue before starting a substantial change.
+
+## Privacy
+
+RiftSense requires no account and collects no personal data. The privacy policy will be added before the first public release. The planned app performs only data downloads and optional user-initiated GitHub issue reports.
+
+## Disclaimer
+
+This is an unofficial fan project. See [docs/RIOT_DISCLAIMER.md](docs/RIOT_DISCLAIMER.md). RiftSense is not endorsed by or affiliated with Riot Games.
