@@ -133,6 +133,7 @@ fun DesignCatalogScreen(
     }
 }
 
+@OptIn(ExperimentalLayoutApi::class)
 @Composable
 fun DesignCatalogControls(
     section: CatalogSection,
@@ -175,11 +176,10 @@ fun DesignCatalogControls(
                 onClick = { onFontScaleChange(1.3f) },
             )
         }
-        Row(
-            modifier = Modifier
-                .fillMaxWidth()
-                .horizontalScroll(rememberScrollState()),
+        FlowRow(
+            modifier = Modifier.fillMaxWidth(),
             horizontalArrangement = Arrangement.spacedBy(spacing.sm),
+            verticalArrangement = Arrangement.spacedBy(spacing.sm),
         ) {
             CatalogSection.entries.forEach { catalogSection ->
                 RiftFilterChip(
