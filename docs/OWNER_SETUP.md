@@ -15,7 +15,7 @@ The public application ID is `io.github.muev_d_between.riftsense`. Generated URL
 
 ## 2. Repository (created)
 
-The private repository exists at `https://github.com/muev-d-between/riftsense`, with `main` pushed and Android CI passing. Keep branch protection enabled so the Android workflow must pass before merging.
+The private repository exists at `https://github.com/muev-d-between/riftsense`, with `main` pushed and Android CI passing. Branch protection is recommended so the Android workflow must pass before merging.
 
 ## 3. Enable GitHub Pages for data
 
