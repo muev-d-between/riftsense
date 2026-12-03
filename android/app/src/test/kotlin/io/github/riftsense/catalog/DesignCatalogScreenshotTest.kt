@@ -1,5 +1,6 @@
 package io.github.riftsense.catalog
 
+import com.github.takahirom.roborazzi.RoborazziOptions
 import com.github.takahirom.roborazzi.captureRoboImage
 import org.junit.Test
 import org.junit.runner.RunWith
@@ -11,6 +12,13 @@ import org.robolectric.annotation.GraphicsMode
 @GraphicsMode(GraphicsMode.Mode.NATIVE)
 @Config(sdk = [35], qualifiers = "w360dp-h800dp-mdpi")
 class DesignCatalogScreenshotTest {
+
+    private val roborazziOptions = RoborazziOptions(
+        compareOptions = RoborazziOptions.CompareOptions(
+            // Allow 0.01% antialiasing drift across ARM64 and x86_64 renderers.
+            changeThreshold = 0.0001f,
+        ),
+    )
 
     @Test
     fun foundationsEnglishCompact() {
@@ -81,7 +89,10 @@ class DesignCatalogScreenshotTest {
     @Test
     @Config(qualifiers = "w800dp-h360dp-land-mdpi")
     fun overlayEnglish800x360() {
-        captureRoboImage("catalog_overlay_en_800x360.png") {
+        captureRoboImage(
+            "catalog_overlay_en_800x360.png",
+            roborazziOptions = roborazziOptions,
+        ) {
             OverlayPanelSpecimen(CatalogLanguage.English, fontScale = 1f)
         }
     }
@@ -89,7 +100,10 @@ class DesignCatalogScreenshotTest {
     @Test
     @Config(qualifiers = "w915dp-h412dp-land-mdpi")
     fun overlayArabic915x412() {
-        captureRoboImage("catalog_overlay_ar_915x412.png") {
+        captureRoboImage(
+            "catalog_overlay_ar_915x412.png",
+            roborazziOptions = roborazziOptions,
+        ) {
             OverlayPanelSpecimen(CatalogLanguage.Arabic, fontScale = 1f)
         }
     }
@@ -100,7 +114,10 @@ class DesignCatalogScreenshotTest {
         language: CatalogLanguage,
         fontScale: Float = 1f,
     ) {
-        captureRoboImage("$name.png") {
+        captureRoboImage(
+            "$name.png",
+            roborazziOptions = roborazziOptions,
+        ) {
             DesignCatalogScreen(
                 section = section,
                 language = language,
