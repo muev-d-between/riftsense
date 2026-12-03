@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="catalog_title">دليل التصميم</string>
+    <string name="catalog_language_english">الإنجليزية</string>
+    <string name="catalog_language_arabic">العربية</string>
+    <string name="catalog_scale_100">100%</string>
+    <string name="catalog_scale_130">130%</string>
+
+    <string name="catalog_section_foundations">الأساسيات</string>
+    <string name="catalog_section_actions">الإجراءات</string>
+    <string name="catalog_section_inputs">المدخلات</string>
+    <string name="catalog_section_data">البيانات</string>
+    <string name="catalog_section_states">الحالات</string>
+    <string name="catalog_section_overlay">التراكب</string>
+
+    <string name="catalog_foundations_title">أساسيات التصميم</string>
+    <string name="catalog_actions_title">الإجراءات والمحتوى</string>
+    <string name="catalog_inputs_title">المدخلات والتنقل</string>
+    <string name="catalog_data_title">عرض البيانات</string>
+    <string name="catalog_states_title">الحالات</string>
+    <string name="catalog_overlay_title">لوحة التراكب</string>
+
+    <string name="catalog_colors_title">أدوار الألوان</string>
+    <string name="catalog_typography_title">الخطوط</string>
+    <string name="catalog_spacing_title">المسافات</string>
+    <string name="catalog_shapes_title">الأشكال</string>
+    <string name="catalog_primary">الأساسي</string>
+    <string name="catalog_secondary">الثانوي</string>
+    <string name="catalog_tertiary">الثالثي</string>
+    <string name="catalog_surface">السطح</string>
+    <string name="catalog_positive">إيجابي</string>
+    <string name="catalog_warning">تحذير</string>
+    <string name="catalog_type_sample">رفيق الاختيار في Wild Rift</string>
+
+    <string name="catalog_start_overlay">بدء التراكب</string>
+    <string name="catalog_launch_game">تشغيل Wild Rift</string>
+    <string name="catalog_analyze">تحليل الاختيارات</string>
+    <string name="catalog_disabled">غير متاح</string>
+    <string name="catalog_card_title">الاختيارات جاهزة</string>
+    <string name="catalog_card_body">تم تحليل خمسة اختيارات مقابل تشكيلة الخصم.</string>
+    <string name="catalog_filter_baron">البارون</string>
+    <string name="catalog_filter_mid">الوسط</string>
+    <string name="catalog_filter_support">الدعم</string>
+    <string name="catalog_reason_positive">قوي ضد ياسو (+4.1% نسبة فوز)</string>
+    <string name="catalog_reason_negative">الفريق ينقصه ضرر سحري</string>
+    <string name="catalog_badge_community">مجتمعي · غير موثّق</string>
+    <string name="catalog_badge_patch">إصدار 7.2d</string>
+    <string name="catalog_tier_title">شارات التصنيف</string>
+    <string name="catalog_score_title">النتيجة والتقدم</string>
+    <string name="catalog_champion_ahri">آري</string>
+    <string name="catalog_champion_yasuo">ياسو</string>
+    <string name="catalog_role_mid">الوسط</string>
+    <string name="catalog_role_baron">البارون</string>
+    <string name="catalog_role_support">الدعم</string>
+    <string name="catalog_you">أنت</string>
+    <string name="catalog_empty_slot">خانة فارغة</string>
+
+    <string name="catalog_search_placeholder">ابحث عن الأبطال</string>
+    <string name="catalog_role_selector">اختيار الدور</string>
+    <string name="catalog_wifi">التحديث عبر Wi-Fi فقط</string>
+    <string name="catalog_auto_refresh">تحديث البيانات تلقائيًا</string>
+    <string name="catalog_language_setting">واجهة عربية</string>
+    <string name="catalog_tab_draft">الاختيارات</string>
+    <string name="catalog_tab_picks">المقترحات</string>
+    <string name="catalog_tab_build">البناء</string>
+    <string name="catalog_tab_matchup">المواجهة</string>
+    <string name="catalog_nav_home">الرئيسية</string>
+    <string name="catalog_nav_champions">الأبطال</string>
+    <string name="catalog_nav_draft">الاختيارات</string>
+    <string name="catalog_nav_settings">الإعدادات</string>
+
+    <string name="catalog_section_header">الاختيارات المقترحة</string>
+    <string name="catalog_section_supporting">مرتبة حسب دورك والاختيارات الحالية</string>
+    <string name="catalog_data_source">البيانات: إصدار 7.2d · مجتمعي · آخر تحديث قبل يومين</string>
+    <string name="catalog_matchup_good">مواجهة مفضلة</string>
+    <string name="catalog_matchup_bad">مواجهة صعبة</string>
+
+    <string name="catalog_loading">جارٍ تحميل الأبطال</string>
+    <string name="catalog_empty_title">لا توجد أبطال</string>
+    <string name="catalog_empty_message">جرّب بحثًا أو دورًا آخر.</string>
+    <string name="catalog_clear_search">مسح البحث</string>
+    <string name="catalog_error_message">تعذر تحميل البيانات.</string>
+    <string name="catalog_retry">إعادة المحاولة</string>
+    <string name="catalog_offline_message">غير متصل. يتم عرض البيانات المحفوظة.</string>
+    <string name="catalog_snackbar_message">تمت إعادة ضبط الاختيارات.</string>
+    <string name="catalog_snackbar_action">تراجع</string>
+
+    <string name="catalog_overlay_allies">فريقك</string>
+    <string name="catalog_overlay_enemies">الخصم</string>
+    <string name="catalog_overlay_bans">الحظر</string>
+    <string name="catalog_overlay_new_game">لعبة جديدة</string>
+    <string name="catalog_overlay_collapse">طيّ</string>
+    <string name="catalog_overlay_tip">قوي ضد ياسو (+4.1% نسبة فوز)</string>
+    <string name="catalog_overlay_build">البناء: لودن\'s إيكو ← رابادون\'s ديثكاب</string>
+</resources>

@@ -8,7 +8,9 @@
 
 **P0.5 Task 3 complete:** search, segmented selector, switch/radio rows, tabs, responsive navigation suite, skeleton, empty/error/offline states, data footer, and snackbar. `InputsNavigationTest` 9/9 passes.
 
-**Next:** P0.5 Task 4 — debug-only bilingual Design Catalog.
+**P0.5 Task 4 complete:** debug-only Design Catalog with six sections, English/Arabic switching, RTL, 100%/130% scale, overlay panel specimen, and debug resources. `DesignCatalogTest` 4/4 passes.
+
+**Next:** P0.5 Task 5 — Roborazzi goldens, design QA, CI, and docs.
 
 ## End-of-day status — 2026-12-03
 

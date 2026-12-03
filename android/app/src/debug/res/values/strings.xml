@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="catalog_title">Design Catalog</string>
+    <string name="catalog_language_english">English</string>
+    <string name="catalog_language_arabic">العربية</string>
+    <string name="catalog_scale_100">100%</string>
+    <string name="catalog_scale_130">130%</string>
+
+    <string name="catalog_section_foundations">Foundations</string>
+    <string name="catalog_section_actions">Actions</string>
+    <string name="catalog_section_inputs">Inputs</string>
+    <string name="catalog_section_data">Data</string>
+    <string name="catalog_section_states">States</string>
+    <string name="catalog_section_overlay">Overlay</string>
+
+    <string name="catalog_foundations_title">Design foundations</string>
+    <string name="catalog_actions_title">Actions and content</string>
+    <string name="catalog_inputs_title">Inputs and navigation</string>
+    <string name="catalog_data_title">Data display</string>
+    <string name="catalog_states_title">States</string>
+    <string name="catalog_overlay_title">Overlay panel</string>
+
+    <string name="catalog_colors_title">Color roles</string>
+    <string name="catalog_typography_title">Typography</string>
+    <string name="catalog_spacing_title">Spacing</string>
+    <string name="catalog_shapes_title">Shapes</string>
+    <string name="catalog_primary">Primary</string>
+    <string name="catalog_secondary">Secondary</string>
+    <string name="catalog_tertiary">Tertiary</string>
+    <string name="catalog_surface">Surface</string>
+    <string name="catalog_positive">Positive</string>
+    <string name="catalog_warning">Warning</string>
+    <string name="catalog_type_sample">Draft companion for Wild Rift</string>
+
+    <string name="catalog_start_overlay">Start overlay</string>
+    <string name="catalog_launch_game">Launch Wild Rift</string>
+    <string name="catalog_analyze">Analyze draft</string>
+    <string name="catalog_disabled">Unavailable</string>
+    <string name="catalog_card_title">Draft ready</string>
+    <string name="catalog_card_body">Five picks analyzed against the enemy composition.</string>
+    <string name="catalog_filter_baron">Baron</string>
+    <string name="catalog_filter_mid">Mid</string>
+    <string name="catalog_filter_support">Support</string>
+    <string name="catalog_reason_positive">Strong vs Yasuo (+4.1% WR)</string>
+    <string name="catalog_reason_negative">Team lacks magic damage</string>
+    <string name="catalog_badge_community">Community · unverified</string>
+    <string name="catalog_badge_patch">Patch 7.2d</string>
+    <string name="catalog_tier_title">Tier badges</string>
+    <string name="catalog_score_title">Score and progress</string>
+    <string name="catalog_champion_ahri">Ahri</string>
+    <string name="catalog_champion_yasuo">Yasuo</string>
+    <string name="catalog_role_mid">Mid</string>
+    <string name="catalog_role_baron">Baron</string>
+    <string name="catalog_role_support">Support</string>
+    <string name="catalog_you">You</string>
+    <string name="catalog_empty_slot">Empty slot</string>
+
+    <string name="catalog_search_placeholder">Search champions</string>
+    <string name="catalog_role_selector">Role selector</string>
+    <string name="catalog_wifi">Wi-Fi only refreshes</string>
+    <string name="catalog_auto_refresh">Auto refresh data</string>
+    <string name="catalog_language_setting">Arabic interface</string>
+    <string name="catalog_tab_draft">Draft</string>
+    <string name="catalog_tab_picks">Picks</string>
+    <string name="catalog_tab_build">Build</string>
+    <string name="catalog_tab_matchup">Matchup</string>
+    <string name="catalog_nav_home">Home</string>
+    <string name="catalog_nav_champions">Champions</string>
+    <string name="catalog_nav_draft">Draft</string>
+    <string name="catalog_nav_settings">Settings</string>
+
+    <string name="catalog_section_header">Recommended picks</string>
+    <string name="catalog_section_supporting">Ranked for your role and current draft</string>
+    <string name="catalog_data_source">Data: patch 7.2d · Community · updated 2 days ago</string>
+    <string name="catalog_matchup_good">Favored lane</string>
+    <string name="catalog_matchup_bad">Hard lane</string>
+
+    <string name="catalog_loading">Loading champions</string>
+    <string name="catalog_empty_title">No champions</string>
+    <string name="catalog_empty_message">Try a different search or role.</string>
+    <string name="catalog_clear_search">Clear search</string>
+    <string name="catalog_error_message">Could not load data.</string>
+    <string name="catalog_retry">Retry</string>
+    <string name="catalog_offline_message">Offline. Showing saved data.</string>
+    <string name="catalog_snackbar_message">Draft reset.</string>
+    <string name="catalog_snackbar_action">Undo</string>
+
+    <string name="catalog_overlay_allies">Allies</string>
+    <string name="catalog_overlay_enemies">Enemies</string>
+    <string name="catalog_overlay_bans">Bans</string>
+    <string name="catalog_overlay_new_game">New game</string>
+    <string name="catalog_overlay_collapse">Collapse</string>
+    <string name="catalog_overlay_tip">Strong vs Yasuo (+4.1% WR)</string>
+    <string name="catalog_overlay_build">Build: Luden\'s Echo → Rabadon\'s Deathcap</string>
+</resources>
