@@ -4,7 +4,9 @@
 
 **P0.5 Task 1 complete:** bundled IBM Plex Sans/Arabic fonts, 22 Material Symbols Rounded vectors, full type scale, spacing, shape, extended-color tokens, and theme locals. `TokenTest` + `TypographyTest` pass.
 
-**Next:** P0.5 Task 2 — actions, cards, badges, chips, scores, portraits, and team slots.
+**P0.5 Task 2 complete:** shared actions, cards, section headers, badges, chips, score bars, portraits, and team slots. `CoreComponentsTest` 7/7 passes.
+
+**Next:** P0.5 Task 3 — inputs, navigation, loading, and feedback states.
 
 ## End-of-day status — 2026-12-03
 
