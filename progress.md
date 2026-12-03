@@ -6,7 +6,9 @@
 
 **P0.5 Task 2 complete:** shared actions, cards, section headers, badges, chips, score bars, portraits, and team slots. `CoreComponentsTest` 7/7 passes.
 
-**Next:** P0.5 Task 3 — inputs, navigation, loading, and feedback states.
+**P0.5 Task 3 complete:** search, segmented selector, switch/radio rows, tabs, responsive navigation suite, skeleton, empty/error/offline states, data footer, and snackbar. `InputsNavigationTest` 9/9 passes.
+
+**Next:** P0.5 Task 4 — debug-only bilingual Design Catalog.
 
 ## End-of-day status — 2026-12-03
 
