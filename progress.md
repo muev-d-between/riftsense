@@ -10,9 +10,13 @@
 
 **P0.5 Task 4 complete:** debug-only Design Catalog with six sections, English/Arabic switching, RTL, 100%/130% scale, overlay panel specimen, and debug resources. `DesignCatalogTest` 4/4 passes.
 
-**P0.5 Task 5 local complete:** 14 Roborazzi goldens recorded and visually reviewed; tabs, wrapping, 130% text, RTL progress, and overlay layout defects fixed. Final local gate: `clean lint testDebugUnitTest verifyRoborazziDebug assembleDebug` → BUILD SUCCESSFUL, 46 tests, 0 lint issues, 14 goldens. Docs and CI updated.
+**P0.5 Task 5 complete:** 14 Roborazzi goldens recorded and visually reviewed; tabs, wrapping, 130% text, RTL progress, and overlay layout defects fixed. Final local gate: `clean lint testDebugUnitTest verifyRoborazziDebug assembleDebug` → BUILD SUCCESSFUL, 46 tests, 0 lint issues, 14 goldens.
 
-**Next:** Push P0.5, verify GitHub Actions, then stop at the phase gate. Do not start P1 until CI is green and P0.5 is accepted.
+**Phase gate passed:** code at `c9ca630` is pushed to `main`; GitHub Actions run `47229534394` passed in 2m50s. Catalog goldens are committed in `android/app/src/test/screenshots/`, review copies in `docs/screenshots/p0_5/`, and a live debug-catalog capture is `docs/screenshots/p0_5/catalog_device.png`.
+
+**Next:** Stop here until the 07:00 Cairo window. Then start **P1 — Data pipeline** only if the owner confirms the P0.5 screenshots are acceptable. Do not start P1 before 07:00.
+
+**Pending:** Branch protection is still recommended but not enabled. Runtime review on API 26–34 is deferred to the P5 device matrix.
 
 ## End-of-day status — 2026-12-03
 
