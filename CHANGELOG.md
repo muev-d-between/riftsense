@@ -7,6 +7,7 @@ All notable user-visible changes are recorded here. The format follows [Keep a C
 ### Added
 
 - P0 repository and Android module skeleton.
+- Private GitHub repository `muev-d-between/riftsense` with a passing Android CI run.
 - English and Arabic localization foundation with RTL support and per-app language configuration.
 - Dark Material 3 application shell with an original adaptive/monochrome app icon.
 - Configuration contract for the GitHub repository, application ID, issue tracker, and future data host.

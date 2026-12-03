@@ -1,28 +1,21 @@
 # Owner setup
 
-Only the repository owner can perform these steps. The build and tests continue locally with placeholders and debug signing until they are done.
+Only the repository owner can perform these steps. The project is already configured with owner `muev-d-between`, repository `riftsense`, and debug signing.
 
-## 1. Choose the GitHub identity
+## 1. GitHub identity (configured)
 
-In `android/gradle.properties`, replace:
+Current `android/gradle.properties`:
 
 ```properties
-OWNER_GITHUB=CHANGE_ME
+OWNER_GITHUB=muev-d-between
 REPO_NAME=riftsense
 ```
 
-with the real GitHub username or organization and repository name. For example:
+The public application ID is `io.github.muev_d_between.riftsense`. Generated URLs and the application ID update automatically if the repository moves. The internal Kotlin namespace remains `io.github.riftsense` and does not need to be renamed.
 
-```properties
-OWNER_GITHUB=my-github-name
-REPO_NAME=riftsense
-```
+## 2. Repository (created)
 
-The public application ID becomes `io.github.my_github_name.riftsense`; characters outside `a-z`, `0-9`, and `_` are replaced with `_`. Generated URLs and the application ID update automatically. The internal Kotlin namespace remains `io.github.riftsense` and does not need to be renamed.
-
-## 2. Create and push the repository
-
-Create a public GitHub repository named `riftsense` (or the chosen name), then push this project to its `main` branch. Branch protection should require the Android CI workflow to pass.
+The private repository exists at `https://github.com/muev-d-between/riftsense`, with `main` pushed and Android CI passing. Keep branch protection enabled so the Android workflow must pass before merging.
 
 ## 3. Enable GitHub Pages for data
 
