@@ -1,0 +1,15 @@
+# RiftSense progress
+
+## End-of-day status — 2026-12-03
+
+**Last completed task:** P0 Setup is complete and pushed. The private repository `muev-d-between/riftsense` exists on `main`; local build passes with 7/7 tests and zero lint issues, and GitHub Actions run `47197561296` passed. The Android 17 English/Arabic screenshots are in `docs/screenshots/p0/`.
+
+**Last commit / file:** `200fc54` — `docs: describe branch protection as recommended [skip ci]` (`docs/OWNER_SETUP.md`). The latest code commit validated by CI is `2648862` (`chore: complete RiftSense P0 setup`).
+
+**Next step:** Start **P0.5 — Design System** from spec §9: full typography, shapes, spacing, extended colors, shared components, Design Catalog, and Roborazzi screenshot tests. No P0.5 implementation has started.
+
+**Tests still required:** None for P0; the final local gate and GitHub CI are green. P0.5 tests and screenshot goldens still need to be written and run.
+
+**Pending decisions:** Branch protection is recommended but not enabled. GitHub identity is configured as `muev-d-between`; the internal namespace stays `io.github.riftsense`.
+
+**Resume:** 2026-12-04 at **00:30 Cairo time**.
