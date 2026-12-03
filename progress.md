@@ -1,5 +1,11 @@
 # RiftSense progress
 
+## Night session — 2026-12-04
+
+**P0.5 Task 1 complete:** bundled IBM Plex Sans/Arabic fonts, 22 Material Symbols Rounded vectors, full type scale, spacing, shape, extended-color tokens, and theme locals. `TokenTest` + `TypographyTest` pass.
+
+**Next:** P0.5 Task 2 — actions, cards, badges, chips, scores, portraits, and team slots.
+
 ## End-of-day status — 2026-12-03
 
 **Last completed task:** P0 Setup is complete and pushed. The private repository `muev-d-between/riftsense` exists on `main`; local build passes with 7/7 tests and zero lint issues, and GitHub Actions run `47197561296` passed. The Android 17 English/Arabic screenshots are in `docs/screenshots/p0/`.

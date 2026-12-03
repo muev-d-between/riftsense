@@ -3,6 +3,8 @@ package io.github.riftsense.core.designsystem.theme
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.darkColorScheme
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.CompositionLocalProvider
+import androidx.compose.ui.platform.LocalConfiguration
 
 private val RiftDarkColorScheme = darkColorScheme(
     primary = RiftPrimary,
@@ -45,8 +47,18 @@ private val RiftDarkColorScheme = darkColorScheme(
 
 @Composable
 fun RiftTheme(content: @Composable () -> Unit) {
-    MaterialTheme(
-        colorScheme = RiftDarkColorScheme,
-        content = content,
-    )
+    val language = LocalConfiguration.current.locales[0].language
+
+    CompositionLocalProvider(
+        LocalRiftSpacing provides RiftSpacing,
+        LocalRiftShapes provides RiftShapes,
+        LocalRiftExtendedColors provides RiftExtendedColors.standard,
+    ) {
+        MaterialTheme(
+            colorScheme = RiftDarkColorScheme,
+            typography = riftTypography(language),
+            shapes = riftMaterialShapes(),
+            content = content,
+        )
+    }
 }
