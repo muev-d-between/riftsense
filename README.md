@@ -8,22 +8,28 @@ RiftSense is a free, open-source Android companion app for the Wild Rift communi
 >
 > [Read the full fan-project notice](docs/RIOT_DISCLAIMER.md).
 
-## P0 preview
+## P0.5 design-system preview
 
-The current setup shell was verified on Android 17 (API 37) in both languages:
+The bilingual catalog is verified in English, Arabic, RTL, 130% font scale, compact and large phone widths, and the landscape overlay specimen:
 
-| English | العربية |
+| English actions | Arabic actions |
 |---|---|
-| ![English P0 shell](docs/screenshots/p0/english.png) | ![Arabic P0 shell](docs/screenshots/p0/arabic.png) |
+| ![English actions](docs/screenshots/p0_5/catalog_actions_en_compact.png) | ![Arabic actions](docs/screenshots/p0_5/catalog_actions_ar_compact.png) |
+
+| Overlay specimen | Arabic at 130% |
+|---|---|
+| ![Overlay specimen](docs/screenshots/p0_5/catalog_overlay_en_800x360.png) | ![Arabic large text](docs/screenshots/p0_5/catalog_actions_ar_130.png) |
+
+All 14 catalog goldens are in [`docs/screenshots/p0_5/`](docs/screenshots/p0_5/).
 
 ## Project status
 
-**P0 — Setup is complete.** The repository contains the Android project skeleton, Material 3 shell, localization foundation, CI configuration, and verified debug builds. Product features begin in P0.5 and later phases.
+**P0.5 — Design system is complete.** The app now has the full Material 3 token foundation, shared components, a debug-only bilingual design catalog, and committed Roborazzi goldens.
 
 | Phase | Scope | Status |
 |---|---|---|
-| P0 | Repository, modules, CI, localization skeleton | In progress |
-| P0.5 | Material 3 design system and design catalog | Planned |
+| P0 | Repository, modules, CI, localization skeleton | Complete |
+| P0.5 | Material 3 design system and design catalog | Complete |
 | P1 | Data pipeline, validation, publishing, bundled snapshot | Planned |
 | P2 | Champions and tier list | Planned |
 | P3 | Draft and adaptive-build engine | Planned |
@@ -68,10 +74,12 @@ sdk.dir=/absolute/path/to/Android/Sdk
 
 ```bash
 cd android
-./gradlew lint testDebugUnitTest assembleDebug
+./gradlew lint testDebugUnitTest verifyRoborazziDebug assembleDebug
 ```
 
-The debug APK is written to `android/app/build/outputs/apk/debug/`. A separate debug-only fake-game APK is built from `android/tools/fakegame/` for overlay testing in P5.
+The debug APK is written to `android/app/build/outputs/apk/debug/`. A separate debug-only fake-game APK is built from `android/tools/fakegame/` for overlay testing in P5. Debug builds also expose the **Design Catalog** launcher; screenshot goldens live in `android/app/src/test/screenshots/`.
+
+When a visual change is intentional, regenerate goldens with `./gradlew recordRoborazziDebug` and review the images before committing.
 
 ### Repository identity
 

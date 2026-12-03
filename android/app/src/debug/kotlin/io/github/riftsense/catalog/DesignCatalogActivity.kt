@@ -7,6 +7,7 @@ import androidx.activity.SystemBarStyle
 import androidx.activity.compose.setContent
 import androidx.activity.enableEdgeToEdge
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableFloatStateOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
@@ -21,7 +22,7 @@ class DesignCatalogActivity : ComponentActivity() {
         setContent {
             var section by remember { mutableStateOf(CatalogSection.Foundations) }
             var language by remember { mutableStateOf(CatalogLanguage.English) }
-            var fontScale by remember { mutableStateOf(1f) }
+            var fontScale by remember { mutableFloatStateOf(1f) }
 
             DesignCatalogScreen(
                 section = section,

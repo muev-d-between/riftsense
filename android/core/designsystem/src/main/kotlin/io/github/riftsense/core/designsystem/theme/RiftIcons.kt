@@ -26,4 +26,5 @@ object RiftIcons {
     @DrawableRes val Grid = R.drawable.ic_rift_grid
     @DrawableRes val Layers = R.drawable.ic_rift_layers
     @DrawableRes val Tune = R.drawable.ic_rift_tune
+    @DrawableRes val More = R.drawable.ic_rift_more
 }

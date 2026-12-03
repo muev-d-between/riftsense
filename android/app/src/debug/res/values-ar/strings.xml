@@ -50,15 +50,12 @@
     <string name="catalog_champion_ahri">آري</string>
     <string name="catalog_champion_yasuo">ياسو</string>
     <string name="catalog_role_mid">الوسط</string>
-    <string name="catalog_role_baron">البارون</string>
-    <string name="catalog_role_support">الدعم</string>
     <string name="catalog_you">أنت</string>
     <string name="catalog_empty_slot">خانة فارغة</string>
 
     <string name="catalog_search_placeholder">ابحث عن الأبطال</string>
     <string name="catalog_role_selector">اختيار الدور</string>
     <string name="catalog_wifi">التحديث عبر Wi-Fi فقط</string>
-    <string name="catalog_auto_refresh">تحديث البيانات تلقائيًا</string>
     <string name="catalog_language_setting">واجهة عربية</string>
     <string name="catalog_tab_draft">الاختيارات</string>
     <string name="catalog_tab_picks">المقترحات</string>
@@ -85,11 +82,8 @@
     <string name="catalog_snackbar_message">تمت إعادة ضبط الاختيارات.</string>
     <string name="catalog_snackbar_action">تراجع</string>
 
-    <string name="catalog_overlay_allies">فريقك</string>
-    <string name="catalog_overlay_enemies">الخصم</string>
     <string name="catalog_overlay_bans">الحظر</string>
-    <string name="catalog_overlay_new_game">لعبة جديدة</string>
-    <string name="catalog_overlay_collapse">طيّ</string>
+    <string name="catalog_overlay_new_game">إجراءات إضافية</string>
     <string name="catalog_overlay_tip">قوي ضد ياسو (+4.1% نسبة فوز)</string>
-    <string name="catalog_overlay_build">البناء: لودن\'s إيكو ← رابادون\'s ديثكاب</string>
+    <string name="catalog_overlay_build">البناء: لودن إيكو ← رابادون ديثكاب</string>
 </resources>

@@ -37,15 +37,17 @@ jobs:
 
       - name: Build, lint, and test
         working-directory: android
-        run: ./gradlew --no-daemon lint testDebugUnitTest assembleDebug
+        run: ./gradlew --no-daemon lint testDebugUnitTest verifyRoborazziDebug assembleDebug
 
-      - name: Upload test reports
+      - name: Upload failure reports
         if: failure()
         uses: actions/upload-artifact@v7
         with:
-          name: android-test-reports
+          name: android-failure-reports
           path: |
             android/**/build/reports/tests/
             android/**/build/reports/lint-results-*.html
+            android/app/build/reports/roborazzi/
+            android/app/build/outputs/roborazzi/
           if-no-files-found: ignore
           retention-days: 7

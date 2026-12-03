@@ -50,15 +50,12 @@
     <string name="catalog_champion_ahri">Ahri</string>
     <string name="catalog_champion_yasuo">Yasuo</string>
     <string name="catalog_role_mid">Mid</string>
-    <string name="catalog_role_baron">Baron</string>
-    <string name="catalog_role_support">Support</string>
     <string name="catalog_you">You</string>
     <string name="catalog_empty_slot">Empty slot</string>
 
     <string name="catalog_search_placeholder">Search champions</string>
     <string name="catalog_role_selector">Role selector</string>
     <string name="catalog_wifi">Wi-Fi only refreshes</string>
-    <string name="catalog_auto_refresh">Auto refresh data</string>
     <string name="catalog_language_setting">Arabic interface</string>
     <string name="catalog_tab_draft">Draft</string>
     <string name="catalog_tab_picks">Picks</string>
@@ -85,11 +82,8 @@
     <string name="catalog_snackbar_message">Draft reset.</string>
     <string name="catalog_snackbar_action">Undo</string>
 
-    <string name="catalog_overlay_allies">Allies</string>
-    <string name="catalog_overlay_enemies">Enemies</string>
     <string name="catalog_overlay_bans">Bans</string>
-    <string name="catalog_overlay_new_game">New game</string>
-    <string name="catalog_overlay_collapse">Collapse</string>
+    <string name="catalog_overlay_new_game">More actions</string>
     <string name="catalog_overlay_tip">Strong vs Yasuo (+4.1% WR)</string>
     <string name="catalog_overlay_build">Build: Luden\'s Echo → Rabadon\'s Deathcap</string>
 </resources>

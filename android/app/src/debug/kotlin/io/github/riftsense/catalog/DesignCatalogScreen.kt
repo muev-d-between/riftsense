@@ -7,6 +7,8 @@ import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.ColumnScope
+import androidx.compose.foundation.layout.ExperimentalLayoutApi
+import androidx.compose.foundation.layout.FlowRow
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxHeight
@@ -220,9 +222,9 @@ private fun FoundationsSection() {
     val spacing = LocalRiftSpacing.current
     val extended = LocalRiftExtendedColors.current
     CatalogGroup(stringResource(R.string.catalog_colors_title)) {
-        Row(
-            modifier = Modifier.horizontalScroll(rememberScrollState()),
+        FlowRow(
             horizontalArrangement = Arrangement.spacedBy(spacing.sm),
+            verticalArrangement = Arrangement.spacedBy(spacing.sm),
         ) {
             ColorSwatch(stringResource(R.string.catalog_primary), MaterialTheme.colorScheme.primary, MaterialTheme.colorScheme.onPrimary)
             ColorSwatch(stringResource(R.string.catalog_secondary), MaterialTheme.colorScheme.secondary, MaterialTheme.colorScheme.onSecondary)
@@ -274,14 +276,15 @@ private fun FoundationsSection() {
     }
 }
 
+@OptIn(ExperimentalLayoutApi::class)
 @Composable
 private fun ActionsSection() {
     val spacing = LocalRiftSpacing.current
     val portrait = painterResource(R.drawable.ic_launcher_foreground)
     CatalogGroup(stringResource(R.string.catalog_start_overlay)) {
-        Row(
-            modifier = Modifier.horizontalScroll(rememberScrollState()),
+        FlowRow(
             horizontalArrangement = Arrangement.spacedBy(spacing.sm),
+            verticalArrangement = Arrangement.spacedBy(spacing.sm),
         ) {
             RiftButton(stringResource(R.string.catalog_start_overlay), {})
             RiftButton(stringResource(R.string.catalog_launch_game), {}, variant = RiftButtonVariant.Tonal)
@@ -294,12 +297,17 @@ private fun ActionsSection() {
             title = stringResource(R.string.catalog_card_title),
             supportingText = stringResource(R.string.catalog_card_body),
         )
-        Row(
-            modifier = Modifier.horizontalScroll(rememberScrollState()),
+        FlowRow(
             horizontalArrangement = Arrangement.spacedBy(spacing.sm),
+            verticalArrangement = Arrangement.spacedBy(spacing.sm),
         ) {
             RiftStatusBadge(stringResource(R.string.catalog_badge_community), RiftTone.Info)
             RiftStatusBadge(stringResource(R.string.catalog_badge_patch), RiftTone.Neutral)
+        }
+        FlowRow(
+            horizontalArrangement = Arrangement.spacedBy(spacing.sm),
+            verticalArrangement = Arrangement.spacedBy(spacing.sm),
+        ) {
             RiftReasonChip(stringResource(R.string.catalog_reason_positive), positive = true)
             RiftReasonChip(stringResource(R.string.catalog_reason_negative), positive = false)
         }
@@ -580,50 +588,54 @@ private fun OverlayPanelBody(modifier: Modifier = Modifier) {
                     secondary = true,
                 )
                 IconButton(onClick = {}) {
-                    Icon(painterResource(RiftIcons.Add), contentDescription = stringResource(R.string.catalog_overlay_new_game))
-                }
-                IconButton(onClick = {}) {
-                    Icon(painterResource(RiftIcons.Close), contentDescription = stringResource(R.string.catalog_overlay_collapse))
+                    Icon(painterResource(RiftIcons.More), contentDescription = stringResource(R.string.catalog_overlay_new_game))
                 }
             }
-            RiftStatusBadge(
-                text = stringResource(R.string.catalog_overlay_bans),
-                tone = RiftTone.Warning,
-            )
-            Row(horizontalArrangement = Arrangement.spacedBy(spacing.xs)) {
-                repeat(10) {
-                    RiftPortrait(
-                        painter = null,
-                        contentDescription = null,
-                        size = RiftPortraitSize.Ban,
-                        modifier = Modifier.size(RiftOverlay.banPortraitSize),
-                    )
-                }
-            }
-            RiftCard {
-                Row(horizontalArrangement = Arrangement.spacedBy(spacing.sm)) {
-                    RiftPortrait(portrait, stringResource(R.string.catalog_champion_ahri), RiftPortraitSize.Picker)
-                    Column(Modifier.weight(1f)) {
-                        Text(stringResource(R.string.catalog_champion_ahri), style = MaterialTheme.typography.titleSmall)
-                        Text(
-                            stringResource(R.string.catalog_overlay_tip),
-                            style = MaterialTheme.typography.bodySmall,
-                            maxLines = 2,
-                            overflow = TextOverflow.Ellipsis,
-                            color = MaterialTheme.colorScheme.onSurfaceVariant,
+            Column(
+                modifier = Modifier
+                    .weight(1f)
+                    .verticalScroll(rememberScrollState()),
+                verticalArrangement = Arrangement.spacedBy(spacing.sm),
+            ) {
+                RiftStatusBadge(
+                    text = stringResource(R.string.catalog_overlay_bans),
+                    tone = RiftTone.Warning,
+                )
+                Row(horizontalArrangement = Arrangement.spacedBy(spacing.xs)) {
+                    repeat(10) {
+                        RiftPortrait(
+                            painter = null,
+                            contentDescription = null,
+                            size = RiftPortraitSize.Ban,
+                            modifier = Modifier.size(RiftOverlay.banPortraitSize),
                         )
                     }
-                    Text("92", style = MaterialTheme.typography.titleMedium, fontWeight = FontWeight.Medium)
                 }
-                RiftScoreBar(92)
-            }
-            RiftCard {
-                Text(
-                    text = stringResource(R.string.catalog_overlay_build),
-                    style = MaterialTheme.typography.bodySmall,
-                    maxLines = 2,
-                    overflow = TextOverflow.Ellipsis,
-                )
+                RiftCard {
+                    Row(horizontalArrangement = Arrangement.spacedBy(spacing.sm)) {
+                        RiftPortrait(portrait, stringResource(R.string.catalog_champion_ahri), RiftPortraitSize.Picker)
+                        Column(Modifier.weight(1f)) {
+                            Text(stringResource(R.string.catalog_champion_ahri), style = MaterialTheme.typography.titleSmall)
+                            Text(
+                                stringResource(R.string.catalog_overlay_tip),
+                                style = MaterialTheme.typography.bodySmall,
+                                maxLines = 2,
+                                overflow = TextOverflow.Ellipsis,
+                                color = MaterialTheme.colorScheme.onSurfaceVariant,
+                            )
+                        }
+                        Text("92", style = MaterialTheme.typography.titleMedium, fontWeight = FontWeight.Medium)
+                    }
+                    RiftScoreBar(92)
+                }
+                RiftCard {
+                    Text(
+                        text = stringResource(R.string.catalog_overlay_build),
+                        style = MaterialTheme.typography.bodySmall,
+                        maxLines = 2,
+                        overflow = TextOverflow.Ellipsis,
+                    )
+                }
             }
         }
     }

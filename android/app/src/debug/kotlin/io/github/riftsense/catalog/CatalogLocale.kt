@@ -1,5 +1,6 @@
 package io.github.riftsense.catalog
 
+import android.annotation.SuppressLint
 import android.content.res.Configuration
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.CompositionLocalProvider
@@ -13,6 +14,7 @@ import androidx.compose.ui.unit.LayoutDirection
 import io.github.riftsense.core.designsystem.theme.RiftTheme
 import java.util.Locale
 
+@SuppressLint("AppBundleLocaleChanges")
 @Composable
 fun CatalogLocale(
     language: CatalogLanguage,

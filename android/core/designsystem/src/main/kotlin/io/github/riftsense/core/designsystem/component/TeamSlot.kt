@@ -46,10 +46,10 @@ fun RiftTeamSlot(
     name: String?,
     role: String,
     team: RiftTeam,
+    modifier: Modifier = Modifier,
+    onClick: () -> Unit,
     isYou: Boolean = false,
     portrait: Painter? = null,
-    onClick: () -> Unit,
-    modifier: Modifier = Modifier,
     isYouLabel: String? = null,
 ) {
     val spacing = LocalRiftSpacing.current

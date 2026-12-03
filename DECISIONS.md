@@ -9,6 +9,11 @@ Autonomous decisions made where the specification leaves a choice, as required b
 - **Toolchain:** Android Gradle Plugin 9.5.3, Gradle 9.9.3, Kotlin 2.5.0, JDK 21 for builds with Java 17 bytecode, target API 37, min API 26. These were the latest stable releases verified on 2026-12-03.
 - **Compile SDK:** Compose 1.13 requires compile SDK 37.1 or later, so modules use the AGP 9 minor-API DSL `compileSdk { version = release(37) { minorApiLevel = 2 } }` with SDK Platform 37.2. Build Tools 37.0.0 is pinned explicitly.
 - **System bars:** The app is always dark, so `MainActivity` forces light status/navigation bar icons via `SystemBarStyle.dark`, independent of the device's light/night setting.
+- **P0.5 typography:** Bundled static IBM Plex Sans and IBM Plex Sans Arabic Regular/Medium/SemiBold with their OFL licence. Arabic uses zero tracking and +4sp line height on body/label styles.
+- **P0.5 icons:** Only the 23 used Material Symbols Rounded glyphs are imported as vector drawables under Apache 2.0.
+- **P0.5 screenshot stack:** Roborazzi 1.81.0 with Robolectric native graphics on SDK 35. SDK 35 is used only for deterministic screenshot rendering; the app still compiles/targets API 37 and min API 26. Goldens are 14 mdpi PNGs under `android/app/src/test/screenshots/`.
+- **P0.5 catalog locale:** The debug catalog overrides `LocalContext`, `LocalConfiguration`, `LocalLayoutDirection`, and `LocalDensity`, allowing live EN/AR and 100%/130% preview without restarting or shipping catalog resources in release.
+- **P0.5 progress direction:** The score bar is drawn from the layout-direction start, so RTL fills from the right and LTR from the left.
 - **P0 app shell:** The shell includes the exact dark color roles, an original adaptive/monochrome draft mark, per-app English/Arabic locale configuration, and an Android 17 screenshot check. Full typography, shape, spacing, component catalog, and screenshot goldens remain P0.5.
 - **CI runner:** Android CI installs SDK Platform 37.2, Build Tools 37.0.0, and platform-tools explicitly through `android-actions/setup-android` rather than depending on the runner image.
 - **Compose:** Compose BOM 2026.12.00 (Compose UI 1.13.1, Material 3 1.5.0) because it is the latest stable BOM and meets the specification's Material 3 ≥ 1.4.0 floor.

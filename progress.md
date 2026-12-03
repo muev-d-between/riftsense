@@ -10,7 +10,9 @@
 
 **P0.5 Task 4 complete:** debug-only Design Catalog with six sections, English/Arabic switching, RTL, 100%/130% scale, overlay panel specimen, and debug resources. `DesignCatalogTest` 4/4 passes.
 
-**Next:** P0.5 Task 5 — Roborazzi goldens, design QA, CI, and docs.
+**P0.5 Task 5 local complete:** 14 Roborazzi goldens recorded and visually reviewed; tabs, wrapping, 130% text, RTL progress, and overlay layout defects fixed. Final local gate: `clean lint testDebugUnitTest verifyRoborazziDebug assembleDebug` → BUILD SUCCESSFUL, 46 tests, 0 lint issues, 14 goldens. Docs and CI updated.
+
+**Next:** Push P0.5, verify GitHub Actions, then stop at the phase gate. Do not start P1 until CI is green and P0.5 is accepted.
 
 ## End-of-day status — 2026-12-03
 

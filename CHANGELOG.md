@@ -6,6 +6,10 @@ All notable user-visible changes are recorded here. The format follows [Keep a C
 
 ### Added
 
+- P0.5 Material 3 design system: IBM Plex Sans/Arabic typography, full color and shape tokens, spacing, extended semantic colors, Material Symbols Rounded icons, shared actions/cards/chips/badges/scores/inputs/navigation/feedback components, and overlay panel tokens.
+- Debug-only bilingual Design Catalog with live English/Arabic, RTL, 100%/130% scale controls, six catalog sections, and an overlay specimen.
+- 14 committed Roborazzi goldens covering compact/large phone widths, Arabic RTL, 130% text, and landscape overlay layouts.
+
 - P0 repository and Android module skeleton.
 - Private GitHub repository `muev-d-between/riftsense` with a passing Android CI run.
 - English and Arabic localization foundation with RTL support and per-app language configuration.
@@ -15,7 +19,7 @@ All notable user-visible changes are recorded here. The format follows [Keep a C
 
 ### Verification
 
-- `cd android && ./gradlew --no-daemon clean lint testDebugUnitTest assembleDebug` passes.
+- `cd android && ./gradlew --no-daemon clean lint testDebugUnitTest verifyRoborazziDebug assembleDebug` passes.
 - App and fake-game debug APKs are produced.
-- All 7 P0 unit tests pass: owner identity/URL helpers, English copy, Arabic copy with RTL, unsupported-locale fallback, and dark system-bar icons in light system mode.
-- The debug APK was installed and launched on an Android 17 (API 37) device. English and Arabic layouts were captured in `docs/screenshots/p0/`.
+- 46 unit and screenshot tests pass, including 14 visual goldens. Lint is clean.
+- The P0 APK was installed and launched on an Android 17 (API 37) device. English and Arabic layouts are captured in `docs/screenshots/p0/`; P0.5 catalog images are in `docs/screenshots/p0_5/`.
