@@ -20,11 +20,13 @@
 
 **P1 Android data complete:** Ktor sync, hash/size verification, atomic snapshot install, bundled offline load, startup + 24h WorkManager sync, localized patch/champion count. `core:data` 10 tests and app status tests pass.
 
-**P1 phase gate passed:** local gate: 20 pipeline tests + snapshot validation, 57 Android tests (including 14 Roborazzi goldens), lint 0, debug APKs built. Patch label corrected from outdated 7.2d to current **7.3g**; assets, `latest` manifest, debug strings, tests, and goldens rebuilt. GitHub Actions Android run `47365929457` and Data run `47365929394` passed on the prior commit; the 7.3g correction is awaiting its own final CI run. Offline Android 17 screenshot: `docs/screenshots/p1/offline-data-status.png` (shows 7.3g).
+**P1 phase gate passed:** local gate: 20 pipeline tests + snapshot validation, 57 Android tests (including 14 Roborazzi goldens), lint 0, debug APKs built. Patch label corrected from outdated 7.2d to current **7.3g** (official notes dated 2026-11-25); assets, `latest` manifest, debug strings, tests, and goldens rebuilt. Final CI on `544c390`: Android run [47370630653](https://github.com/muev-d-between/riftsense/actions/runs/47370630653) passed in 3m4s; Data run [47370630674](https://github.com/muev-d-between/riftsense/actions/runs/47370630674) passed and published `gh-pages`. The Data workflow now derives the patch from `dist/v1/latest/manifest.json` instead of hardcoding it. `gh-pages` serves `v1/latest/manifest.json` with patch `7.3g` and 30 hashed files. Offline Android 17 screenshot: `docs/screenshots/p1/offline-data-status.png` (shows 7.3g).
 
-**Next:** Stop P1. Before P2: owner enables GitHub Pages (public data URL currently 404), accepts the 8-champion seed coverage limitation, and then P2 can start. Do not begin P2 automatically.
+**Next:** Stop P1. Before P2: owner chooses a data hosting path, accepts the 8-champion seed coverage limitation, and then P2 can start. Do not begin P2 automatically.
 
-**Pending:** GitHub Pages is not enabled (`gh-pages` exists; public URL 404). Branch protection remains recommended but not enabled. Full build coverage for all 143 champions is still a content task before P2 F1 sign-off; only 8 champions have seed builds. Runtime review on API 26–34 is deferred to the P5 device matrix.
+**Hosting blocker:** GitHub Pages cannot be enabled for this private repository on the current plan (`POST /pages` returns HTTP 422: plan does not support Pages for this repository). The `gh-pages` branch and `v1/latest/manifest.json` are correct, but the public URL is still 404. Options: make the repository public (matches the spec's open-source distribution and enables Pages on the free plan), publish the data from a separate public repo, or move hosting to Cloudflare Pages/Vercel (both allowed by the spec). The Android sync client only needs the resulting base URL.
+
+**Pending:** Branch protection remains recommended but not enabled. Full build coverage for all 143 champions is still a content task before P2 F1 sign-off; only 8 champions have seed builds. Runtime review on API 26–34 is deferred to the P5 device matrix.
 
 ## End-of-day status — 2026-12-03
 
