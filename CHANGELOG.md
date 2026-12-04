@@ -27,5 +27,5 @@ All notable user-visible changes are recorded here. The format follows [Keep a C
 - 20 pipeline tests pass, including latest-manifest, hash, schema, reference, and failed-publish safety checks.
 - 57 Android unit/screenshot tests pass, including 14 visual goldens. Lint is clean.
 - Final patch-update CI on `544c390`: Android run `47370630653` and Data run `47370630674` pass; the Data workflow published `gh-pages` with `7.3g` and removed the stale `7.2d` snapshot.
-- GitHub Pages is not available for this private repo on the current plan; the public data URL is pending a hosting decision.
+- Public GitHub Pages hosting is live at `https://muev-d-between.github.io/riftsense/v1/`; all 30 snapshot files verified by SHA-256, and a device downloaded and activated the live snapshot.
 - The P0 and P1 APKs were installed on an Android 17 (API 37) device. Screenshots are in `docs/screenshots/p0/`, `docs/screenshots/p0_5/`, and `docs/screenshots/p1/`.

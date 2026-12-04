@@ -4,7 +4,7 @@ Autonomous decisions made where the specification leaves a choice, as required b
 
 ## 2026-12-03
 
-- **Repository identity supplied:** The private repository is `muev-d-between/riftsense`. The public application ID is `io.github.muev_d_between.riftsense`; the internal namespace remains `io.github.riftsense`.
+- **Repository identity supplied:** The repository is `muev-d-between/riftsense`, public since the P1 hosting decision to match the spec's open-source distribution. The public application ID is `io.github.muev_d_between.riftsense`; the internal namespace remains `io.github.riftsense`.
 - **Build location:** The Gradle project lives in `android/` so the root can hold the Android app, data pipeline, data, PWA, and docs as one monorepo (§12.1).
 - **Toolchain:** Android Gradle Plugin 9.5.3, Gradle 9.9.3, Kotlin 2.5.0, JDK 21 for builds with Java 17 bytecode, target API 37, min API 26. These were the latest stable releases verified on 2026-12-03.
 - **Compile SDK:** Compose 1.13 requires compile SDK 37.1 or later, so modules use the AGP 9 minor-API DSL `compileSdk { version = release(37) { minorApiLevel = 2 } }` with SDK Platform 37.2. Build Tools 37.0.0 is pinned explicitly.

@@ -99,7 +99,13 @@ python3 -m riftsense_pipeline build --output dist --assets-dir ../android/app/sr
 python3 -m riftsense_pipeline validate --data-dir dist/v1/7.3g
 ```
 
-Publishing is handled by `.github/workflows/data.yml`, which pushes the validated snapshot to `gh-pages`. GitHub Pages cannot be enabled for this private repository on the current plan, so the public data URL is not live yet. Hosting options (public repo, separate public data repo, or Cloudflare Pages/Vercel) are recorded in `OPEN_QUESTIONS.md`; the Android client only needs the final `/v1/` base URL.
+Publishing is handled by `.github/workflows/data.yml`, which pushes the validated snapshot to `gh-pages`; GitHub Pages serves it from the repository root. The live data base URL is:
+
+```text
+https://muev-d-between.github.io/riftsense/v1/
+```
+
+The app downloads `v1/latest/manifest.json`, verifies every file by SHA-256, and installs the snapshot atomically.
 
 ### Repository identity
 

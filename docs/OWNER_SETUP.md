@@ -15,25 +15,19 @@ The public application ID is `io.github.muev_d_between.riftsense`. Generated URL
 
 ## 2. Repository (created)
 
-The private repository exists at `https://github.com/muev-d-between/riftsense`, with `main` pushed and Android CI passing. Branch protection is recommended so the Android workflow must pass before merging.
+The public repository exists at `https://github.com/muev-d-between/riftsense`, with `main` pushed and Android CI passing. Branch protection is recommended so the Android workflow must pass before merging.
 
-## 3. Enable data hosting
+## 3. Data hosting (done)
 
-The P1 data workflow publishes to the `gh-pages` branch. On **2026-12-04**, GitHub rejected enabling Pages for this private repository with HTTP 422: the current plan does not support Pages for private repositories.
-
-The `gh-pages` branch exists and contains `v1/latest/manifest.json` for patch `7.3g`. Choose one of these before the public sync URL can work:
-
-1. Make the repository public (matches the spec's open-source distribution; Pages then works on the free plan).
-2. Keep the app repo private and publish `data-pipeline/dist/` to a separate public repository with Pages.
-3. Publish `data-pipeline/dist/` to Cloudflare Pages or Vercel (both allowed by spec §5.4).
-
-For options 1 and 2, the expected base URL is:
+The owner chose to make the repository public, matching the spec's open-source distribution. GitHub Pages is enabled from the `gh-pages` branch root, and the live base URL is:
 
 ```text
-https://<OWNER_GITHUB>.github.io/<REPO_NAME>/v1/
+https://muev-d-between.github.io/riftsense/v1/
 ```
 
-For Cloudflare/Vercel, set the app's data base URL to the deployment URL plus `/v1/`. The Android client requires no code change, only the URL.
+Verified on **2026-12-04**: `v1/latest/manifest.json` reports patch `7.3g` with 30 files, every file matches its manifest SHA-256, and an Android 17 device downloaded and activated snapshot `7.3g-8e986006c047`.
+
+No further hosting setup is required. If the repository ever becomes private again, Pages will stop serving and a new host must be chosen.
 
 ## 4. Create the release signing key once
 

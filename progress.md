@@ -22,15 +22,17 @@
 
 **P1 phase gate passed:** local gate: 20 pipeline tests + snapshot validation, 57 Android tests (including 14 Roborazzi goldens), lint 0, debug APKs built. Patch label corrected from outdated 7.2d to current **7.3g** (official notes dated 2026-11-25); assets, `latest` manifest, debug strings, tests, and goldens rebuilt. Final CI on `544c390`: Android run [47370630653](https://github.com/muev-d-between/riftsense/actions/runs/47370630653) passed in 3m4s; Data run [47370630674](https://github.com/muev-d-between/riftsense/actions/runs/47370630674) passed and published `gh-pages`. The Data workflow now derives the patch from `dist/v1/latest/manifest.json` instead of hardcoding it. `gh-pages` serves `v1/latest/manifest.json` with patch `7.3g` and 30 hashed files. Offline Android 17 screenshot: `docs/screenshots/p1/offline-data-status.png` (shows 7.3g).
 
-**Next:** Stop P1. Before P2: owner chooses a data hosting path, accepts the 8-champion seed coverage limitation, and then P2 can start. Do not begin P2 automatically.
+**Hosting resolved:** the owner chose to make the repository public (matching the spec's open-source distribution). Repository visibility is now public, GitHub Pages is enabled from `gh-pages` root, and the live base URL is `https://muev-d-between.github.io/riftsense/v1/`. The live manifest is patch `7.3g` with 30 files; all 30 files were downloaded from Pages and matched their manifest SHA-256 and byte lengths.
 
-**Hosting blocker:** GitHub Pages cannot be enabled for this private repository on the current plan (`POST /pages` returns HTTP 422: plan does not support Pages for this repository). The `gh-pages` branch and `v1/latest/manifest.json` are correct, but the public URL is still 404. Options: make the repository public (matches the spec's open-source distribution and enables Pages on the free plan), publish the data from a separate public repo, or move hosting to Cloudflare Pages/Vercel (both allowed by the spec). The Android sync client only needs the resulting base URL.
+**Live device sync proven:** after clearing app data, the Android 17 device downloaded the Pages snapshot into `files/rift-data/snapshots/7.3g-8e986006c047/`, and `active.txt` points at it. The device manifest SHA-256 is `8e986006c047...`, identical to the live manifest. Screenshot refreshed at `docs/screenshots/p1/offline-data-status.png` showing `Patch 7.3g · 143 champions · Community`.
 
-**Pending:** Branch protection remains recommended but not enabled. Full build coverage for all 143 champions is still a content task before P2 F1 sign-off; only 8 champions have seed builds. Runtime review on API 26–34 is deferred to the P5 device matrix.
+**Next:** P1 is complete and hosted. Before P2: owner accepts the 8-champion seed coverage limitation; then P2 can start. Do not begin P2 automatically.
+
+**Pending:** Branch protection remains recommended but not enabled. Full build coverage for all 143 champions is still a content task before P2 F1 sign-off; only 8 champions have seed builds. Runtime review on API 26–34 is deferred to the P5 device matrix. GitHub Actions run lists on the public repo may retain old private-run links; the final verified runs are `47370630653` (Android) and `47370630674` (Data).
 
 ## End-of-day status — 2026-12-03
 
-**Last completed task:** P0 Setup is complete and pushed. The private repository `muev-d-between/riftsense` exists on `main`; local build passes with 7/7 tests and zero lint issues, and GitHub Actions run `47197561296` passed. The Android 17 English/Arabic screenshots are in `docs/screenshots/p0/`.
+**Last completed task:** P0 Setup is complete and pushed. The repository `muev-d-between/riftsense` exists on `main` (public since P1); local build passes with 7/7 tests and zero lint issues, and GitHub Actions run `47197561296` passed. The Android 17 English/Arabic screenshots are in `docs/screenshots/p0/`.
 
 **Last commit / file:** `200fc54` — `docs: describe branch protection as recommended [skip ci]` (`docs/OWNER_SETUP.md`). The latest code commit validated by CI is `2648862` (`chore: complete RiftSense P0 setup`).
 
