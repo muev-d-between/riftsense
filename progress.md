@@ -62,7 +62,9 @@
 
 **P6 performance:** cold start is 117–335 ms on the release-style build (145–474 ms debug) on the Android 17 emulator. The overlay process is 75.9 MB PSS in the release-style build (123.5 MB debug) with the activity finished, versus a 79.2 MB app baseline; still above the 60 MB target until R8 in P7. The Java heap is 10.1 MB. Panel latency is not yet measured. Budgets and results are in `docs/PERFORMANCE.md`.
 
-**P6 local gate passed:** 212 tests (72 app, 17 core data, 21 design system, 96 engine, 6 overlay geometry), 34 Roborazzi goldens (30 previous + 4 P6 settings), engine line coverage 94.6%, lint 0 errors and 0 warnings, debug APK + release-style APK built. Device proof: `docs/screenshots/p6/device_settings.png`; goldens in `docs/screenshots/p6/`.
+**P6 local gate passed:** 212 tests (72 app, 17 core data, 21 design system, 96 engine, 6 overlay geometry), 34 Roborazzi goldens (30 previous + 4 P6 settings), engine line coverage 94.6%, lint 0 errors and 0 warnings, debug APK + release-style APK built. Device proof: `docs/screenshots/p6/device_settings.png` and `docs/screenshots/p6/device_settings_ar.png`; goldens in `docs/screenshots/p6/`.
+
+**P6 CI passed:** Android run [47424596244](https://github.com/muev-d-between/riftsense/actions/runs/47424596244) passed on commit `414d312`.
 
 **Next:** Owner runs `docs/DEVICE_TEST_CHECKLIST.md` on the real-device matrix; P5 is not accepted until that passes. Then start P7 release work only when the owner confirms. Do not start P7 automatically.
 

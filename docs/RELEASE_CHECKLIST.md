@@ -34,7 +34,7 @@ the in-app update check. The owner still runs the P5 real-device matrix.
 - [x] Lint is clean
 - [x] Engine line coverage is at least 90%
 - [x] Pipeline tests and snapshot validation pass
-- [x] Android CI passes on `main`
+- [x] Android CI passes on `main` — run 47424596244
 - [x] Debug APK builds
 - [x] P6 settings goldens cover English, Arabic, 130%, and 200% text
 - [x] P6 device screenshot of Settings is exported

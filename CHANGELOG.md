@@ -43,7 +43,7 @@ All notable user-visible changes are recorded here. The format follows [Keep a C
 ### Verification
 
 - `cd android && ./gradlew --no-daemon clean lint testDebugUnitTest verifyRoborazziDebug :core:engine:jacocoTestCoverageVerification assembleDebug` passes.
-- P6 adds settings, crash-reporter, and accessibility tests plus four Settings goldens. The final P6 count is recorded in `progress.md`.
+- P6 adds settings, crash-reporter, and accessibility tests plus four Settings goldens. The final P6 count is recorded in `progress.md`; Android CI run `47424596244` passes on `414d312`.
 - App and fake-game debug APKs are produced.
 - 24 pipeline tests pass, including coverage, latest-manifest, hash, schema, reference, generator-drift, and failed-publish safety checks.
 - 100 Android unit/screenshot tests pass, including 30 visual goldens (14 design catalog + 6 P2 + 5 P4 + 5 P5 overlay screens); 96 engine tests pass with 94.6% line coverage (33 golden scenarios plus the shared draft-board suite); 6 overlay geometry tests pass. Lint is clean.
