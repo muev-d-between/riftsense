@@ -34,7 +34,13 @@
 
 **P2 CI and hosting passed:** Android run [47391544671](https://github.com/muev-d-between/riftsense/actions/runs/47391544671) passed in 2m34s; Data run [47391544787](https://github.com/muev-d-between/riftsense/actions/runs/47391544787) passed and published **428 files / 209 builds**. The live `v1/latest/manifest.json` is patch `7.3g`, generatedAt `2026-12-04T17:51:55Z`. The Android 17 device synced the live snapshot and `active.txt` points to `7.3g-c9ccbc0b9613`; the device manifest SHA-256 exactly matches the live manifest.
 
-**Next:** Stop at P2. P3 (draft and adaptive-build engine) is not started; wait for owner acceptance of the seed build quality limitation.
+**P3 engine complete:** `:core:engine` implements F3 scoring (smoothed WR, curated/numeric blend, lane/team/synergy/comp-fit/pool), top-5 recommendations with breakdowns, counters, team reports, clamped estimate, localized reasons, and percentile tiers. F4 adaptive builds consume schema-backed `build_rules.json` with reasons for heavy AP/AD, healing, tanks, crit, and crowd control.
+
+**P3 config complete:** `engine_config.json` and `build_rules.json` ship in the snapshot (430 files), are schema-validated, and keep old snapshots readable through defaults.
+
+**P3 local gate passed:** 24 pipeline tests + validation; 81 Android unit/screenshot tests + 85 engine tests (34 golden scenarios); engine line coverage **96.63%**; 20 Roborazzi goldens; lint 0; debug APKs built. The coverage gate fails below 90%.
+
+**Next:** Push P3 and verify Android + Data workflows. Data must publish the 430-file snapshot (adding engine config and build rules) and the live latest manifest. Then stop at P3; do not start P4 automatically.
 
 **Pending:** Seed build quality is plausible but not champion-optimal; community verification remains. Branch protection remains recommended but not enabled. Runtime review on API 26–34 is deferred to the P5 device matrix. GitHub Actions run lists on the public repo may retain old private-run links.
 

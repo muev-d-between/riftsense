@@ -4,6 +4,13 @@ Autonomous decisions made where the specification leaves a choice, as required b
 
 ## 2026-12-04
 
+- **P3 engine contract:** `:core:engine` is pure Kotlin/JVM with no Android dependency. `DraftEngine` consumes `RiftSnapshot`, optional `StatsProvider`, and `EngineConfig`; `AdaptiveBuildEngine` consumes `BuildRules`.
+- **P3 curated/numeric blend:** Missing matchups and synergy are neutral (`0`); curated deltas are `rating * 0.02`; when both curated and numeric samples exist, the configured 0.6 curated / 0.4 numeric blend applies.
+- **P3 composition fit:** `TeamComposition.fitScore` rewards frontline, damage balance, engage, and CC gaps; penalties are applied only when a team has no higher-priority gaps and a candidate reinforces one-sided damage.
+- **P3 estimate:** Lane deltas use known ally/enemy lane pairs; comp fit contributes `0.5 * (allyFit - enemyFit) * 0.03`; display is clamped to 35–65% and labelled as an estimate.
+- **P3 config delivery:** `engine_config.json` and `build_rules.json` live in `data-pipeline/seed`, are schema-validated, and ship in the snapshot; `RiftSnapshot` defaults keep old snapshots readable.
+- **P3 coverage:** JaCoCo line gate is 90%; current engine coverage is 96.63% with 85 tests and 34 golden scenarios.
+
 - **P2 seed coverage:** 209 champion/role builds, 209 five-entry matchup files, complete tags for 143 champions, and five complete role tier lists. The ten hand-curated P1 builds are preserved; the rest are deterministic role archetypes plus a champion-identifying item. No guide site was scraped; the checked sites forbid copying.
 - **P2 seed review:** `data-pipeline/tools/generate_seed.py` preserves curated records and fills gaps. `seed/REVIEW.md` records the method and limits; every record stays community/unverified.
 - **P2 coverage gate:** The pipeline rejects a snapshot when a champion lacks tags or has a role without a build, matchup file, or tier entry. A generator `--check` test prevents committed seed drift.

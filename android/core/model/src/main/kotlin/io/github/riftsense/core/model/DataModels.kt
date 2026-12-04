@@ -158,6 +158,8 @@ data class RiftSnapshot(
     val matchups: Map<String, MatchupFile>,
     val tiers: Map<String, TierFile>,
     val arabicNames: ArabicNamesFile,
+    val engineConfig: EngineConfig = EngineConfig(),
+    val buildRules: BuildRules = BuildRules(),
 )
 
 data class DataStatus(

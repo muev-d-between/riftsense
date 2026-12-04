@@ -1,0 +1,69 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://riftsense.example/schemas/build_rules.schema.json",
+  "title": "RiftSense adaptive build rules",
+  "type": "object",
+  "required": ["version", "rules"],
+  "additionalProperties": false,
+  "properties": {
+    "version": { "type": "integer", "minimum": 1 },
+    "rules": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/rule" }
+    }
+  },
+  "$defs": {
+    "rule": {
+      "type": "object",
+      "required": ["id", "when", "action", "reason"],
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+        },
+        "priority": { "type": "integer" },
+        "when": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "enemyMagicShareGte": { "type": "number", "minimum": 0, "maximum": 1 },
+            "enemyPhysicalShareGte": { "type": "number", "minimum": 0, "maximum": 1 },
+            "enemyHealingChampionsGte": { "type": "integer", "minimum": 1 },
+            "enemyTanksGte": { "type": "integer", "minimum": 1 },
+            "enemyCritChampionsGte": { "type": "integer", "minimum": 1 },
+            "enemyHeavyCcChampionsGte": { "type": "integer", "minimum": 1 },
+            "myDamage": { "enum": ["AD", "AP", "Mixed"] }
+          }
+        },
+        "action": {
+          "type": "object",
+          "required": ["slot"],
+          "additionalProperties": false,
+          "properties": {
+            "slot": { "enum": ["boots", "situational", "core"] },
+            "add": {
+              "type": "array",
+              "uniqueItems": true,
+              "items": { "type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$" }
+            },
+            "replace": {
+              "type": "array",
+              "uniqueItems": true,
+              "items": { "type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$" }
+            }
+          }
+        },
+        "reason": {
+          "type": "object",
+          "required": ["en", "ar"],
+          "additionalProperties": false,
+          "properties": {
+            "en": { "type": "string", "minLength": 1 },
+            "ar": { "type": "string", "minLength": 1 }
+          }
+        }
+      }
+    }
+  }
+}

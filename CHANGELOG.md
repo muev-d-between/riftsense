@@ -12,6 +12,9 @@ All notable user-visible changes are recorded here. The format follows [Keep a C
 - P2 champion detail: per-role builds, runes, boots/enchant, situational items, skill order, summoner spells, best/worst matchups, and unverified labelling.
 - P2 tier list: complete S+→D sections for all five roles with patch/update footer.
 - P2 seed expansion: 209 champion/role builds, 209 five-entry matchup files, complete tags for all 143 champions, and a pipeline coverage gate plus deterministic seed generator.
+- P3 pure Kotlin draft engine: smoothed win rates, curated/numeric blend, candidate scoring with per-component breakdowns, lane/team/synergy/comp-fit/pool signals, top-5 recommendations, counters, team reports, clamped draft estimate, localized reasons, and percentile tiers.
+- P3 adaptive builds: schema-backed `build_rules.json` covering heavy AP/AD, healing, tanks, crit carries, and crowd control, with item replacement/addition reasons.
+- P3 snapshot config: `engine_config.json` and `build_rules.json` ship in the snapshot and are validated by the pipeline.
 - Android data layer with Ktor sync, manifest/file hash verification, atomic snapshot install, startup/daily WorkManager sync, and a localized patch/champion-count status.
 - P0.5 Material 3 design system: IBM Plex Sans/Arabic typography, full color and shape tokens, spacing, extended semantic colors, Material Symbols Rounded icons, shared actions/cards/chips/badges/scores/inputs/navigation/feedback components, and overlay panel tokens.
 - Debug-only bilingual Design Catalog with live English/Arabic, RTL, 100%/130% scale controls, six catalog sections, and an overlay specimen.
@@ -29,7 +32,7 @@ All notable user-visible changes are recorded here. The format follows [Keep a C
 - `cd android && ./gradlew --no-daemon clean lint testDebugUnitTest verifyRoborazziDebug assembleDebug` passes.
 - App and fake-game debug APKs are produced.
 - 24 pipeline tests pass, including coverage, latest-manifest, hash, schema, reference, generator-drift, and failed-publish safety checks.
-- 80 Android unit/screenshot tests pass, including 20 visual goldens (14 design catalog + 6 P2 screens). Lint is clean.
+- 81 Android unit/screenshot tests pass, including 20 visual goldens (14 design catalog + 6 P2 screens); 85 engine tests pass with 96.63% line coverage (34 golden scenarios). Lint is clean.
 - P2 CI on `e6c5be9`: Android run `47391544671` passes in 2m34s; Data run `47391544787` passes and publishes 428 files / 209 builds. The live latest manifest is `7.3g` with generatedAt `2026-12-04T17:51:55Z`.
 - Final P1 patch-update CI on `544c390`: Android run `47370630653` and Data run `47370630674` pass; the Data workflow published `gh-pages` with `7.3g` and removed the stale `7.2d` snapshot.
 - Public GitHub Pages hosting is live at `https://muev-d-between.github.io/riftsense/v1/`; all 428 P2 snapshot files were published, and an Android 17 device synced and activated manifest hash `c9ccbc0b9613`.

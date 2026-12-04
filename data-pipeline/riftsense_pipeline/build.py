@@ -84,6 +84,8 @@ def load_seed(seed_dir: str | Path) -> dict[str, Any]:
         "builds.json",
         "matchups.json",
         "tiers.json",
+        "engine_config.json",
+        "build_rules.json",
     )
     seed: dict[str, Any] = {}
     for filename in required:
@@ -475,6 +477,8 @@ def assemble_snapshot(
                 for champion_id in sorted(champion_by_id)
             },
         },
+        "engine_config.json": seed["engine_config.json"],
+        "build_rules.json": seed["build_rules.json"],
     }
     build_files, _ = _assemble_builds(seed, champion_by_id, item_ids, rune_ids, spell_ids, patch)
     files.update(build_files)

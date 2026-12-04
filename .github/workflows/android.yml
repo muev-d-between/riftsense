@@ -37,7 +37,7 @@ jobs:
 
       - name: Build, lint, and test
         working-directory: android
-        run: ./gradlew --no-daemon lint testDebugUnitTest verifyRoborazziDebug assembleDebug
+        run: ./gradlew --no-daemon lint testDebugUnitTest verifyRoborazziDebug :core:engine:jacocoTestCoverageVerification assembleDebug
 
       - name: Upload failure reports
         if: failure()

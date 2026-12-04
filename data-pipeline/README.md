@@ -71,6 +71,8 @@ v1/7.3g/
   runes.json
   spells.json
   ar_names.json
+  engine_config.json
+  build_rules.json
   builds/{championId}.json
   builds/{championId}-{role}.json   # additional role for multi-role seeds
   matchups/{role}/{championId}.json
@@ -123,6 +125,11 @@ Seed records are preserved by `tools/generate_seed.py`, which fills missing
 champion/role coverage deterministically. Run `python3 tools/generate_seed.py
 --check` to prove the committed JSON matches the generator. Review notes and
 limits are in `seed/REVIEW.md`.
+
+`engine_config.json` carries the F3 weights, smoothing, composition, estimate,
+score, and tier thresholds. `build_rules.json` carries the F4 adaptive-build
+rules. Both are validated by schema and shipped in the snapshot so they can be
+tuned without an app update.
 - 100 items, 52 runes, and 8 summoner spells with English and Arabic labels.
 - 10 builds across Ahri (mid), Yasuo (mid), Jinx (dragon), Thresh (support),
   Lee Sin (jungle), Garen (baron), Lux (mid + support), and Amumu

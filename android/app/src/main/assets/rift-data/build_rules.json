@@ -1,0 +1,195 @@
+{
+  "rules": [
+    {
+      "action": {
+        "add": [
+          "mercurys-treads"
+        ],
+        "replace": [
+          "sorcerers-shoes",
+          "gluttonous-greaves",
+          "ionian-boots-of-lucidity",
+          "plated-steelcaps",
+          "berserkers-greaves",
+          "boots-of-swiftness"
+        ],
+        "slot": "boots"
+      },
+      "id": "mr-boots",
+      "priority": 20,
+      "reason": {
+        "ar": "ضرر العدو السحري مرتفع: انتقل إلى أحذية عطارد",
+        "en": "Enemy magic damage is heavy: switch to Mercury's Treads"
+      },
+      "when": {
+        "enemyMagicShareGte": 0.6
+      }
+    },
+    {
+      "action": {
+        "add": [
+          "spirit-visage"
+        ],
+        "slot": "situational"
+      },
+      "id": "mr-item",
+      "priority": 10,
+      "reason": {
+        "ar": "أضف مقاومة سحرية ضد هذا الضرر",
+        "en": "Add magic resist against their damage"
+      },
+      "when": {
+        "enemyMagicShareGte": 0.6
+      }
+    },
+    {
+      "action": {
+        "add": [
+          "plated-steelcaps"
+        ],
+        "replace": [
+          "sorcerers-shoes",
+          "gluttonous-greaves",
+          "ionian-boots-of-lucidity",
+          "mercurys-treads",
+          "berserkers-greaves",
+          "boots-of-swiftness"
+        ],
+        "slot": "boots"
+      },
+      "id": "armor-boots",
+      "priority": 20,
+      "reason": {
+        "ar": "ضرر العدو البدني مرتفع: انتقل إلى الأحذية الفولاذية",
+        "en": "Enemy physical damage is heavy: switch to Plated Steelcaps"
+      },
+      "when": {
+        "enemyPhysicalShareGte": 0.6
+      }
+    },
+    {
+      "action": {
+        "add": [
+          "randuins-omen"
+        ],
+        "slot": "situational"
+      },
+      "id": "armor-item",
+      "priority": 10,
+      "reason": {
+        "ar": "أضف دروعًا ضد هذا الضرر",
+        "en": "Add armor against their damage"
+      },
+      "when": {
+        "enemyPhysicalShareGte": 0.6
+      }
+    },
+    {
+      "action": {
+        "add": [
+          "morellonomicon"
+        ],
+        "slot": "situational"
+      },
+      "id": "antiheal-ap",
+      "priority": 15,
+      "reason": {
+        "ar": "فريق العدو يعتمد على الشفاء: أضف موريلونوميكون",
+        "en": "Their team heals heavily: add Morellonomicon"
+      },
+      "when": {
+        "enemyHealingChampionsGte": 2,
+        "myDamage": "AP"
+      }
+    },
+    {
+      "action": {
+        "add": [
+          "chempunk-chainsword"
+        ],
+        "slot": "situational"
+      },
+      "id": "antiheal-ad",
+      "priority": 15,
+      "reason": {
+        "ar": "فريق العدو يعتمد على الشفاء: أضف سيف السلسلة",
+        "en": "Their team heals heavily: add Chempunk Chainsword"
+      },
+      "when": {
+        "enemyHealingChampionsGte": 2,
+        "myDamage": "AD"
+      }
+    },
+    {
+      "action": {
+        "add": [
+          "void-staff"
+        ],
+        "slot": "situational"
+      },
+      "id": "tank-ap",
+      "priority": 12,
+      "reason": {
+        "ar": "لديهم أكثر من دبابة: أضف عصا الفراغ",
+        "en": "They have multiple tanks: add Void Staff"
+      },
+      "when": {
+        "enemyTanksGte": 2,
+        "myDamage": "AP"
+      }
+    },
+    {
+      "action": {
+        "add": [
+          "lord-dominiks-regards"
+        ],
+        "slot": "situational"
+      },
+      "id": "tank-ad",
+      "priority": 12,
+      "reason": {
+        "ar": "لديهم أكثر من دبابة: أضف نظرة دومينيك",
+        "en": "They have multiple tanks: add Lord Dominik's Regards"
+      },
+      "when": {
+        "enemyTanksGte": 2,
+        "myDamage": "AD"
+      }
+    },
+    {
+      "action": {
+        "add": [
+          "randuins-omen"
+        ],
+        "slot": "situational"
+      },
+      "id": "anti-crit",
+      "priority": 8,
+      "reason": {
+        "ar": "لديهم أكثر من حامل حرج: أضف فأل راندوين",
+        "en": "They have multiple crit carries: add Randuin's Omen"
+      },
+      "when": {
+        "enemyCritChampionsGte": 2
+      }
+    },
+    {
+      "action": {
+        "add": [
+          "mercurial-scimitar"
+        ],
+        "slot": "situational"
+      },
+      "id": "tenacity",
+      "priority": 9,
+      "reason": {
+        "ar": "تحكم العدو مرتفع: أضف سيف التنقية",
+        "en": "Enemy crowd control is heavy: add Mercurial Scimitar"
+      },
+      "when": {
+        "enemyHeavyCcChampionsGte": 2
+      }
+    }
+  ],
+  "version": 1
+}

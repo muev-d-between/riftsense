@@ -173,6 +173,36 @@ def minimal_seed(seed_dir: Path, *, item_id: str = "ludens-echo", rune_id: str =
                 }
             ]
         },
+        "engine_config.json": {
+            "version": 1,
+            "weights": {"meta": 1.0, "lane": 2.0, "team": 1.0, "synergy": 0.7, "comp": 1.0, "pool": 1.0},
+            "smoothing": {"basePrior": 0.5, "baseK": 500.0, "matchupK": 200.0},
+            "curated": {
+                "matchupDeltaPerRating": 0.02,
+                "tierValues": {"S+": 0.05, "S": 0.03, "A": 0.015, "B": 0.0, "C": -0.015, "D": -0.03},
+                "numericWeight": 0.4,
+            },
+            "score": {"scale": 40.0, "top": 5},
+            "composition": {
+                "frontlineLackBelow": 2.0,
+                "oneSidedShare": 0.8,
+                "lowCcBelow": 3.0,
+                "frontlineFix": 0.4,
+                "damageFix": 0.3,
+                "engageFix": 0.2,
+                "ccFix": 0.1,
+                "worsenPenalty": 0.3,
+            },
+            "estimate": {
+                "scale": 8.0,
+                "clampLow": 0.35,
+                "clampHigh": 0.65,
+                "compWeight": 0.5,
+                "compScale": 0.03,
+            },
+            "tier": {"percentiles": {"S+": 0.05, "S": 0.10, "A": 0.20, "B": 0.30, "C": 0.20}},
+        },
+        "build_rules.json": {"version": 1, "rules": []},
     }
     for filename, payload in files.items():
         (seed_dir / filename).write_text(

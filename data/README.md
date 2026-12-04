@@ -6,6 +6,8 @@ P1 ships a validated seed snapshot: 143 Wild Rift champion identities, all with 
 
 Seed content is explicitly unverified and community-labelled. It is a plausible starting point, not a live meta source; the review notes and limits live in `data-pipeline/seed/REVIEW.md`. The pipeline and validation rules live in `data-pipeline/`.
 
+P3 also ships `engine_config.json` (scoring/smoothing/composition/estimate/tier weights) and `build_rules.json` (adaptive-build rules) inside the snapshot, so balance changes can ship without an app update.
+
 ## Licence
 
 Data in this directory is licensed under [Creative Commons Attribution-ShareAlike 4.0 International](LICENSE) (CC BY-SA 4.0). Contributions are accepted under the same licence.

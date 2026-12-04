@@ -23,5 +23,9 @@ class BundledSnapshotTest {
         assertTrue(snapshot.champions.champions.size >= 140)
         assertTrue(snapshot.champions.champions.all { it.arabicName.isNotBlank() })
         assertTrue(snapshot.builds.isNotEmpty())
+        assertEquals(1, snapshot.engineConfig.version)
+        assertTrue(snapshot.engineConfig.weights.lane > 0)
+        assertTrue(snapshot.buildRules.rules.isNotEmpty())
+        assertTrue(snapshot.buildRules.rules.any { it.id == "antiheal-ap" })
     }
 }

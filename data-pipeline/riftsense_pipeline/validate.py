@@ -17,6 +17,8 @@ ROOT_SCHEMAS = {
     "runes.json": "runes.schema.json",
     "spells.json": "spells.schema.json",
     "ar_names.json": "ar_names.schema.json",
+    "engine_config.json": "engine_config.schema.json",
+    "build_rules.json": "build_rules.schema.json",
 }
 PREFIX_SCHEMAS = (
     ("builds/", "build.schema.json"),
@@ -216,7 +218,7 @@ def _sanity_errors(files: dict[str, Any], patch: Any) -> list[str]:
         errors.append("champions.json: at least one champion is required")
 
     for relative, document in files.items():
-        if relative in required:
+        if relative in required or relative in {"engine_config.json", "build_rules.json"}:
             continue
         if isinstance(document, dict) and relative.endswith(".json"):
             expected = patch

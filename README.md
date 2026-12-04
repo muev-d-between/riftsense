@@ -44,6 +44,8 @@ Device captures are in [`docs/screenshots/p2/`](docs/screenshots/p2/).
 
 ## Project status
 
+**P3 — Draft engine is complete.** The pure Kotlin engine ranks picks with lane/team/synergy/comp-fit/pool signals, reports both team compositions, produces a clamped draft estimate, renders localized reasons, calculates percentile tiers, and adapts builds with data-driven F4 rules.
+
 **P2 — Champions and tier list are complete.** All 143 champions are searchable in English and Arabic, every champion/role has a build and five matchups, and each role has a complete S+→D tier list. The seed content remains clearly labelled community / unverified.
 
 | Phase | Scope | Status |
@@ -52,7 +54,7 @@ Device captures are in [`docs/screenshots/p2/`](docs/screenshots/p2/).
 | P0.5 | Material 3 design system and design catalog | Complete |
 | P1 | Data pipeline, validation, publishing, bundled snapshot | Complete |
 | P2 | Champions and tier list | Complete |
-| P3 | Draft and adaptive-build engine | Planned |
+| P3 | Draft and adaptive-build engine | Complete |
 | P4 | In-app draft UI | Planned |
 | P5 | Android floating overlay and permissions | Planned |
 | P6 | Settings, accessibility, performance, release polish | Planned |
@@ -100,6 +102,15 @@ cd android
 The debug APK is written to `android/app/build/outputs/apk/debug/`. A separate debug-only fake-game APK is built from `android/tools/fakegame/` for overlay testing in P5. Debug builds also expose the **Design Catalog** launcher; screenshot goldens live in `android/app/src/test/screenshots/`.
 
 When a visual change is intentional, regenerate goldens with `./gradlew recordRoborazziDebug` and review the images before committing.
+
+### Draft engine tests and coverage
+
+```bash
+cd android
+./gradlew :core:engine:test :core:engine:jacocoTestCoverageVerification
+```
+
+The engine has 85 tests (34 golden scenarios) and 96.63% line coverage. The JaCoCo gate fails below 90%.
 
 ### Data pipeline
 

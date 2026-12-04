@@ -1,0 +1,112 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://riftsense.example/schemas/engine_config.schema.json",
+  "title": "RiftSense engine configuration",
+  "type": "object",
+  "required": [
+    "version",
+    "weights",
+    "smoothing",
+    "curated",
+    "score",
+    "composition",
+    "estimate",
+    "tier"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "version": { "type": "integer", "minimum": 1 },
+    "weights": {
+      "type": "object",
+      "required": ["meta", "lane", "team", "synergy", "comp", "pool"],
+      "additionalProperties": false,
+      "properties": {
+        "meta": { "type": "number", "minimum": 0 },
+        "lane": { "type": "number", "minimum": 0 },
+        "team": { "type": "number", "minimum": 0 },
+        "synergy": { "type": "number", "minimum": 0 },
+        "comp": { "type": "number", "minimum": 0 },
+        "pool": { "type": "number", "minimum": 0 }
+      }
+    },
+    "smoothing": {
+      "type": "object",
+      "required": ["basePrior", "baseK", "matchupK"],
+      "additionalProperties": false,
+      "properties": {
+        "basePrior": { "type": "number", "minimum": 0, "maximum": 1 },
+        "baseK": { "type": "number", "exclusiveMinimum": 0 },
+        "matchupK": { "type": "number", "exclusiveMinimum": 0 }
+      }
+    },
+    "curated": {
+      "type": "object",
+      "required": ["matchupDeltaPerRating", "tierValues", "numericWeight"],
+      "additionalProperties": false,
+      "properties": {
+        "matchupDeltaPerRating": { "type": "number", "minimum": 0 },
+        "tierValues": {
+          "type": "object",
+          "additionalProperties": { "type": "number" }
+        },
+        "numericWeight": { "type": "number", "minimum": 0, "maximum": 1 }
+      }
+    },
+    "score": {
+      "type": "object",
+      "required": ["scale", "top"],
+      "additionalProperties": false,
+      "properties": {
+        "scale": { "type": "number", "exclusiveMinimum": 0 },
+        "top": { "type": "integer", "minimum": 1, "maximum": 20 }
+      }
+    },
+    "composition": {
+      "type": "object",
+      "required": [
+        "frontlineLackBelow",
+        "oneSidedShare",
+        "lowCcBelow",
+        "frontlineFix",
+        "damageFix",
+        "engageFix",
+        "ccFix",
+        "worsenPenalty"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "frontlineLackBelow": { "type": "number", "minimum": 0 },
+        "oneSidedShare": { "type": "number", "minimum": 0, "maximum": 1 },
+        "lowCcBelow": { "type": "number", "minimum": 0 },
+        "frontlineFix": { "type": "number", "minimum": 0 },
+        "damageFix": { "type": "number", "minimum": 0 },
+        "engageFix": { "type": "number", "minimum": 0 },
+        "ccFix": { "type": "number", "minimum": 0 },
+        "worsenPenalty": { "type": "number", "minimum": 0 }
+      }
+    },
+    "estimate": {
+      "type": "object",
+      "required": ["scale", "clampLow", "clampHigh", "compWeight", "compScale"],
+      "additionalProperties": false,
+      "properties": {
+        "scale": { "type": "number", "exclusiveMinimum": 0 },
+        "clampLow": { "type": "number", "minimum": 0, "maximum": 1 },
+        "clampHigh": { "type": "number", "minimum": 0, "maximum": 1 },
+        "compWeight": { "type": "number", "minimum": 0 },
+        "compScale": { "type": "number", "minimum": 0 }
+      }
+    },
+    "tier": {
+      "type": "object",
+      "required": ["percentiles"],
+      "additionalProperties": false,
+      "properties": {
+        "percentiles": {
+          "type": "object",
+          "additionalProperties": { "type": "number", "minimum": 0, "maximum": 1 }
+        }
+      }
+    }
+  }
+}

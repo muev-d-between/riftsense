@@ -3,8 +3,10 @@ package io.github.riftsense.core.data
 import android.content.Context
 import io.github.riftsense.core.model.ArabicNamesFile
 import io.github.riftsense.core.model.Build
+import io.github.riftsense.core.model.BuildRules
 import io.github.riftsense.core.model.ChampionsFile
 import io.github.riftsense.core.model.DataManifest
+import io.github.riftsense.core.model.EngineConfig
 import io.github.riftsense.core.model.ItemsFile
 import io.github.riftsense.core.model.MatchupFile
 import io.github.riftsense.core.model.RiftSnapshot
@@ -192,6 +194,18 @@ object SnapshotCodec {
             "Duplicate champion IDs in champions.json"
         }
 
+        val paths = manifest.files.map { it.path }.toSet()
+        val engineConfig = if (ROOT_ENGINE_CONFIG in paths) {
+            decode(ROOT_ENGINE_CONFIG, EngineConfig.serializer())
+        } else {
+            EngineConfig()
+        }
+        val buildRules = if (ROOT_BUILD_RULES in paths) {
+            decode(ROOT_BUILD_RULES, BuildRules.serializer())
+        } else {
+            BuildRules()
+        }
+
         return RiftSnapshot(
             patch = manifest.patch,
             generatedAt = manifest.generatedAt,
@@ -203,9 +217,13 @@ object SnapshotCodec {
             matchups = matchups,
             tiers = tiers,
             arabicNames = arabicNames,
+            engineConfig = engineConfig,
+            buildRules = buildRules,
         )
     }
 
+    private const val ROOT_ENGINE_CONFIG = "engine_config.json"
+    private const val ROOT_BUILD_RULES = "build_rules.json"
     private const val ROOT_CHAMPIONS = "champions.json"
     private const val ROOT_ITEMS = "items.json"
     private const val ROOT_RUNES = "runes.json"
