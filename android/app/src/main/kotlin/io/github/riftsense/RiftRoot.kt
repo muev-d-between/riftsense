@@ -6,12 +6,14 @@ import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.safeDrawingPadding
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.stringResource
 import io.github.riftsense.core.data.toStatus
 import io.github.riftsense.core.designsystem.component.RiftDestination
@@ -25,6 +27,7 @@ import io.github.riftsense.feature.champions.ChampionDetailScreen
 import io.github.riftsense.feature.champions.ChampionListScreen
 import io.github.riftsense.feature.champions.TierListScreen
 import io.github.riftsense.feature.draft.DraftScreen
+import io.github.riftsense.feature.overlay.OverlayController
 
 private enum class AppTab {
     Home,
@@ -47,7 +50,31 @@ fun RiftRoot(
     onRetry: () -> Unit,
     modifier: Modifier = Modifier,
     initialTab: RiftStartTab = RiftStartTab.Home,
+    initialSetup: Boolean = false,
+    initialStartOverlay: Boolean = false,
 ) {
+    val context = LocalContext.current
+    var setupOpen by rememberSaveable { mutableStateOf(initialSetup) }
+    LaunchedEffect(initialStartOverlay) {
+        if (initialStartOverlay && !OverlayController.start(context)) {
+            setupOpen = true
+        }
+    }
+    if (setupOpen) {
+        BackHandler { setupOpen = false }
+        OverlaySetupScreen(onDone = { setupOpen = false }, modifier = modifier)
+        return
+    }
+    val startOverlay = {
+        if (!OverlayController.start(context)) setupOpen = true
+    }
+    val launchGame = {
+        if (!OverlayController.start(context)) {
+            setupOpen = true
+        } else {
+            GameLauncher.launch(context)
+        }
+    }
     if (snapshot == null) {
         if (loadError == null) {
             RiftSenseApp(modifier = modifier)
@@ -117,6 +144,8 @@ fun RiftRoot(
                 onOpenDraft = { tabName = AppTab.Draft.name },
                 onOpenChampions = { tabName = AppTab.Champions.name },
                 onOpenTierList = { tabName = AppTab.TierList.name },
+                onStartOverlay = { startOverlay() },
+                onLaunchGame = { launchGame() },
             )
 
             AppTab.Draft -> DraftScreen(

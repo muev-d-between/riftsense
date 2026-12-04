@@ -54,7 +54,19 @@ The in-app draft analyzer updates live while picks are added:
 |---|---|
 | ![Adaptive build](docs/screenshots/p4/p4_draft_build_en.png) | ![Arabic draft board](docs/screenshots/p4/p4_draft_empty_ar.png) |
 
+## P5 overlay preview
+
+| Bubble over fake game | Overlay draft panel |
+|---|---|
+| ![Bubble over fake game](docs/screenshots/overlay/device_fakegame_bubble.png) | ![Overlay draft panel](docs/screenshots/p5/p5_overlay_draft_en.png) |
+
+| Overlay setup | Overlay build tab |
+|---|---|
+| ![Overlay setup](docs/screenshots/overlay/device_setup.png) | ![Overlay build tab](docs/screenshots/p5/p5_overlay_build_en.png) |
+
 ## Project status
+
+**P5 — Overlay implementation is complete; owner device acceptance is pending.** The foreground service, bubble, panel, picker, QS tile, notification actions, setup flow, and fake-game harness are in place. The real-device matrix in `docs/DEVICE_TEST_CHECKLIST.md` still needs an owner run before P5 is accepted.
 
 **P4 — In-app draft UI is complete.** Five role slots per team, ten bans, a searchable EN/AR picker, live recommendations, counters, composition reports, a clamped estimate, and an adaptive-build card all run on the P3 engine.
 
@@ -70,7 +82,7 @@ The in-app draft analyzer updates live while picks are added:
 | P2 | Champions and tier list | Complete |
 | P3 | Draft and adaptive-build engine | Complete |
 | P4 | In-app draft UI | Complete |
-| P5 | Android floating overlay and permissions | Planned |
+| P5 | Android floating overlay and permissions | Implementation complete; device matrix pending |
 | P6 | Settings, accessibility, performance, release polish | Planned |
 | P7 | Signed APK, GitHub Releases, beta, v1.0.0 | Planned |
 | P8 | PWA for iPhone and desktop | Deferred |
@@ -124,7 +136,7 @@ cd android
 ./gradlew :core:engine:test :core:engine:jacocoTestCoverageVerification
 ```
 
-The engine has 86 tests (33 golden scenarios) and 96.64% line coverage. The JaCoCo gate fails below 90%.
+The engine has 96 tests (33 golden scenarios plus the shared draft-board suite) and 94.6% line coverage. The JaCoCo gate fails below 90%.
 
 ### Data pipeline
 

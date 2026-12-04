@@ -69,10 +69,12 @@ import io.github.riftsense.core.designsystem.theme.LocalRiftShapes
 import io.github.riftsense.core.designsystem.theme.LocalRiftSpacing
 import io.github.riftsense.core.designsystem.theme.RiftIcons
 import io.github.riftsense.core.engine.AdaptiveBuildEngine
+import io.github.riftsense.core.engine.DraftBoard
 import io.github.riftsense.core.engine.CompWarning
 import io.github.riftsense.core.engine.CounterPick
 import io.github.riftsense.core.engine.DraftAnalysis
 import io.github.riftsense.core.engine.DraftEngine
+import io.github.riftsense.core.engine.DraftTarget
 import io.github.riftsense.core.engine.DraftReason
 import io.github.riftsense.core.engine.PickRecommendation
 import io.github.riftsense.core.engine.ReasonRenderer

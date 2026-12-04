@@ -7,9 +7,9 @@ import com.github.takahirom.roborazzi.captureRoboImage
 import io.github.riftsense.core.data.SnapshotStore
 import io.github.riftsense.core.designsystem.theme.RiftTheme
 import io.github.riftsense.core.model.ChampionCatalog
-import io.github.riftsense.feature.draft.DraftBoard
+import io.github.riftsense.core.engine.DraftBoard
 import io.github.riftsense.feature.draft.DraftScreen
-import io.github.riftsense.feature.draft.DraftTarget
+import io.github.riftsense.core.engine.DraftTarget
 import org.junit.Test
 import org.junit.runner.RunWith
 import org.robolectric.RobolectricTestRunner

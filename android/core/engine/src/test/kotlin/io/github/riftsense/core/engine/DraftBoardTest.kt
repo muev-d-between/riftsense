@@ -1,4 +1,4 @@
-package io.github.riftsense.feature.draft
+package io.github.riftsense.core.engine
 
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse

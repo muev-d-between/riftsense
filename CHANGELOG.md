@@ -18,6 +18,10 @@ All notable user-visible changes are recorded here. The format follows [Keep a C
 - P4 in-app draft analyzer: five ally/enemy role slots, ten bans, role picker, live engine results, top-5 cards with expandable breakdowns, counters, composition reports, estimate bar, and adaptive-build card.
 - P4 champion picker: one-tap slot fill, English/Arabic search, role chips, pool stars, and clear/remove actions.
 - P4 navigation: Draft tab and home quick action; `ChampionCatalog` moved to `:core:model` for reuse.
+- P5 foreground overlay service with persistent notification (Hide bubble / Stop), draggable snapping 56dp bubble, drag-to-close target, and two-window panel.
+- P5 compact overlay panel: Draft / Picks / Build / Matchup tabs, role slots, bans, inline picker, estimate, recommendations, compositions, and adaptive build.
+- P5 start paths: home Start overlay / Launch Wild Rift, Quick Settings tile, and three-step setup with overlay/notification permissions, manufacturer help, language settings, and Test overlay.
+- P5 fake-game harness with landscape animation, FPS counter, and four touch counters.
 - Android data layer with Ktor sync, manifest/file hash verification, atomic snapshot install, startup/daily WorkManager sync, and a localized patch/champion-count status.
 - P0.5 Material 3 design system: IBM Plex Sans/Arabic typography, full color and shape tokens, spacing, extended semantic colors, Material Symbols Rounded icons, shared actions/cards/chips/badges/scores/inputs/navigation/feedback components, and overlay panel tokens.
 - Debug-only bilingual Design Catalog with live English/Arabic, RTL, 100%/130% scale controls, six catalog sections, and an overlay specimen.
@@ -35,7 +39,7 @@ All notable user-visible changes are recorded here. The format follows [Keep a C
 - `cd android && ./gradlew --no-daemon clean lint testDebugUnitTest verifyRoborazziDebug assembleDebug` passes.
 - App and fake-game debug APKs are produced.
 - 24 pipeline tests pass, including coverage, latest-manifest, hash, schema, reference, generator-drift, and failed-publish safety checks.
-- 96 Android unit/screenshot tests pass, including 25 visual goldens (14 design catalog + 6 P2 + 5 P4 screens); 86 engine tests pass with 96.64% line coverage (33 golden scenarios); 10 draft-board tests pass. Lint is clean.
+- 100 Android unit/screenshot tests pass, including 30 visual goldens (14 design catalog + 6 P2 + 5 P4 + 5 P5 overlay screens); 96 engine tests pass with 94.6% line coverage (33 golden scenarios plus the shared draft-board suite); 6 overlay geometry tests pass. Lint is clean.
 - P4 CI on `d583f35`: Android run `47406999944` passes in 2m22s. Data stays at the P3 green snapshot (430 files).
 - P3 CI on `3f42627`: Android run `47400816538` passes in 2m16s; Data run `47400816764` passes and publishes 430 files. The live latest manifest includes `engine_config.json` and 10 `build_rules.json` rules.
 - P2 CI on `e6c5be9`: Android run `47391544671` passes in 2m34s; Data run `47391544787` passes and publishes 428 files / 209 builds. The live latest manifest is `7.3g` with generatedAt `2026-12-04T17:51:55Z`.

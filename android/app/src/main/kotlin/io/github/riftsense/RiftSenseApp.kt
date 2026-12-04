@@ -20,6 +20,8 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.pluralStringResource
 import androidx.compose.ui.res.stringResource
+import io.github.riftsense.core.designsystem.component.RiftButton
+import io.github.riftsense.core.designsystem.component.RiftButtonVariant
 import io.github.riftsense.core.designsystem.component.RiftCard
 import io.github.riftsense.core.designsystem.component.RiftSectionHeader
 import io.github.riftsense.core.designsystem.theme.LocalRiftSpacing
@@ -32,6 +34,8 @@ fun RiftSenseApp(
     onOpenDraft: (() -> Unit)? = null,
     onOpenChampions: (() -> Unit)? = null,
     onOpenTierList: (() -> Unit)? = null,
+    onStartOverlay: (() -> Unit)? = null,
+    onLaunchGame: (() -> Unit)? = null,
 ) {
     val spacing = LocalRiftSpacing.current
     Surface(
@@ -71,6 +75,21 @@ fun RiftSenseApp(
                         title = stringResource(R.string.home_hero_title),
                         supportingText = stringResource(R.string.home_hero_body),
                     )
+                    if (onStartOverlay != null) {
+                        RiftButton(
+                            text = stringResource(R.string.start_overlay),
+                            onClick = onStartOverlay,
+                            modifier = Modifier.fillMaxWidth(),
+                        )
+                    }
+                    if (onLaunchGame != null) {
+                        RiftButton(
+                            text = stringResource(R.string.launch_game),
+                            onClick = onLaunchGame,
+                            variant = RiftButtonVariant.Tonal,
+                            modifier = Modifier.fillMaxWidth(),
+                        )
+                    }
                 }
             }
             item {

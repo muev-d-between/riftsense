@@ -41,6 +41,14 @@ class MainActivity : ComponentActivity() {
                     snapshot = snapshot,
                     loadError = loadError,
                     onRetry = { attempt += 1 },
+                    initialSetup = intent.getBooleanExtra(
+                        io.github.riftsense.feature.overlay.OverlayController.EXTRA_OPEN_SETUP,
+                        false,
+                    ),
+                    initialStartOverlay = intent.getBooleanExtra(
+                        io.github.riftsense.feature.overlay.OverlayController.EXTRA_START_OVERLAY,
+                        false,
+                    ),
                 )
             }
         }

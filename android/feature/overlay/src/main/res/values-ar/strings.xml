@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="overlay_channel_name">تراكب الاختيار</string>
+    <string name="overlay_channel_description">مساعد اختيار عائم يظهر بطلبك</string>
+    <string name="overlay_notification_title">تراكب RiftSense يعمل</string>
+    <string name="overlay_notification_text">اضغط الفقاعة لفتح لوحة الاختيار</string>
+    <string name="overlay_stop">إيقاف</string>
+    <string name="overlay_hide_bubble">إخفاء الفقاعة</string>
+    <string name="overlay_show_bubble">إظهار الفقاعة</string>
+    <string name="overlay_bubble_description">افتح تراكب RiftSense</string>
+    <string name="overlay_close_description">إغلاق لوحة التراكب</string>
+    <string name="overlay_tab_draft">الاختيار</string>
+    <string name="overlay_tab_picks">الاقتراحات</string>
+    <string name="overlay_tab_build">البناء</string>
+    <string name="overlay_tab_matchup">المواجهة</string>
+    <string name="overlay_new_game">لعبة جديدة</string>
+    <string name="overlay_loading">جارٍ تحميل بيانات الاختيار…</string>
+    <string name="overlay_error">تعذر تحميل بيانات الاختيار.</string>
+    <string name="overlay_no_pick">اختر بطلك في خانة \"أنت\".</string>
+    <string name="overlay_no_matchup">لا توجد مواجهة مسار بعد.</string>
+    <string name="overlay_no_tips">لا توجد نصائح بعد.</string>
+    <string name="overlay_estimate">التقدير</string>
+    <string name="overlay_estimate_note">تقدير الاختيار، والمهارة تحسم المباراة</string>
+    <string name="overlay_pick_champion">اختر بطلًا</string>
+    <string name="overlay_search">بحث</string>
+    <string name="overlay_all">الكل</string>
+    <string name="overlay_clear">مسح</string>
+    <string name="overlay_bans">الحظر</string>
+    <string name="overlay_allies">فريقي</string>
+    <string name="overlay_enemies">العدو</string>
+    <string name="overlay_you">أنت</string>
+    <string name="overlay_score">النقاط</string>
+    <string name="overlay_open_settings">صلاحية التراكب مطلوبة</string>
+
+    <string name="role_baron">البارون</string>
+    <string name="role_jungle">الغابة</string>
+    <string name="role_mid">الوسط</string>
+    <string name="role_dragon">التنانين</string>
+    <string name="role_support">الدعم</string>
+    <string name="overlay_base_build">البناء الأساسي</string>
+    <string name="overlay_adjusted">معدّل</string>
+    <string name="overlay_rating_strong">قوي</string>
+    <string name="overlay_rating_favored">مفضل</string>
+    <string name="overlay_rating_even">متكافئ</string>
+    <string name="overlay_rating_hard">صعب</string>
+    <string name="overlay_rating_very_hard">صعب جدًا</string>
+    <string name="overlay_app_name">RiftSense</string>
+    <string name="overlay_runes">الرون</string>
+    <string name="overlay_core">الأساسي</string>
+    <string name="overlay_boots">الأحذية</string>
+    <string name="overlay_situational">حسب الموقف</string>
+    <string name="overlay_skill_order">ترتيب المهارات</string>
+    <string name="overlay_spells">التعاويذ</string>
+</resources>

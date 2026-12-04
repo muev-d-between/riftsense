@@ -17,9 +17,9 @@ import io.github.riftsense.RiftRoot
 import io.github.riftsense.RiftStartTab
 import io.github.riftsense.core.designsystem.theme.RiftTheme
 import io.github.riftsense.core.model.ChampionCatalog
-import io.github.riftsense.feature.draft.DraftBoard
+import io.github.riftsense.core.engine.DraftBoard
 import io.github.riftsense.feature.draft.DraftScreen
-import io.github.riftsense.feature.draft.DraftTarget
+import io.github.riftsense.core.engine.DraftTarget
 import org.junit.Rule
 import org.junit.Test
 import org.junit.runner.RunWith

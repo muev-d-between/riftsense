@@ -1,7 +1,4 @@
-package io.github.riftsense.feature.draft
-
-import io.github.riftsense.core.engine.DraftPick
-import io.github.riftsense.core.engine.DraftState
+package io.github.riftsense.core.engine
 
 data class DraftSlot(
     val role: String,

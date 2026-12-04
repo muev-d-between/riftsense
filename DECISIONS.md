@@ -4,6 +4,13 @@ Autonomous decisions made where the specification leaves a choice, as required b
 
 ## 2026-12-04
 
+- **P5 overlay windows:** one `TYPE_APPLICATION_OVERLAY` window for the 56dp bubble and one for the panel; no full-screen or pass-through window. The panel opens on the opposite side of the bubble and enforces a 360dp minimum width on phones.
+- **P5 service:** `OverlayService` is a `specialUse` foreground service with a persistent notification, Hide/Stop actions, and data loaded once from `RiftData`; no network calls after startup.
+- **P5 Compose ownership:** each `ComposeView` gets a small `OverlayComposeOwner` implementing lifecycle, saved-state, and view-model owners; it is destroyed when its window is removed.
+- **P5 bubble gestures:** bubble touch is handled by the window view (tap vs drag with touch slop), because Compose gesture detectors inside the overlay window swallowed taps on the device. Idle alpha is 0.8; dragging raises it.
+- **P5 F6 setup:** a three-step screen covers explanation, overlay permission, notification permission, manufacturer help, system app-language settings, and Test overlay. The QS tile opens this setup when permission is missing.
+- **P5 acceptance:** code is complete; the owner must run `docs/DEVICE_TEST_CHECKLIST.md` on the real-device matrix before P5 is accepted. P6 does not start automatically.
+
 - **P4 shared catalog:** `ChampionCatalog` moved from `:feature:champions` to `:core:model`; both champions and draft use one normalized EN/AR/alias search and lookup implementation.
 - **P4 draft board:** portrait state uses five fixed role slots per team plus ten bans; the ally slot matching `myRole` is the "You" slot and is passed to the engine as `myChampion`, never as an ally.
 - **P4 picker:** one tap opens the modal picker, one tap selects; search and role chips reuse the same catalog, star toggles the champion pool, and clear/remove is explicit.
