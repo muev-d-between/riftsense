@@ -30,6 +30,7 @@ All notable user-visible changes are recorded here. The format follows [Keep a C
 - App and fake-game debug APKs are produced.
 - 24 pipeline tests pass, including coverage, latest-manifest, hash, schema, reference, generator-drift, and failed-publish safety checks.
 - 80 Android unit/screenshot tests pass, including 20 visual goldens (14 design catalog + 6 P2 screens). Lint is clean.
-- Final patch-update CI on `544c390`: Android run `47370630653` and Data run `47370630674` pass; the Data workflow published `gh-pages` with `7.3g` and removed the stale `7.2d` snapshot.
-- Public GitHub Pages hosting is live at `https://muev-d-between.github.io/riftsense/v1/`; all 30 snapshot files verified by SHA-256, and a device downloaded and activated the live snapshot.
+- P2 CI on `e6c5be9`: Android run `47391544671` passes in 2m34s; Data run `47391544787` passes and publishes 428 files / 209 builds. The live latest manifest is `7.3g` with generatedAt `2026-12-04T17:51:55Z`.
+- Final P1 patch-update CI on `544c390`: Android run `47370630653` and Data run `47370630674` pass; the Data workflow published `gh-pages` with `7.3g` and removed the stale `7.2d` snapshot.
+- Public GitHub Pages hosting is live at `https://muev-d-between.github.io/riftsense/v1/`; all 428 P2 snapshot files were published, and an Android 17 device synced and activated manifest hash `c9ccbc0b9613`.
 - The P0, P1, and P2 APKs were installed on an Android 17 (API 37) device. Screenshots are in `docs/screenshots/p0/`, `docs/screenshots/p0_5/`, `docs/screenshots/p1/`, and `docs/screenshots/p2/`.

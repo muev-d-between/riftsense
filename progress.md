@@ -32,9 +32,11 @@
 
 **P2 local gate passed:** 24 pipeline tests + snapshot validation; 80 Android tests; 20 Roborazzi goldens (14 catalog + 6 P2); lint 0; debug APKs built. Device proof on Android 17: `docs/screenshots/p2/device_home.png`, `device_champions.png`, `device_champion_detail.png`, `device_tier_list.png`; the device shows expanded data after an in-place update.
 
-**Next:** Push P2 and verify Android + Data workflows; Data must publish the 428-file snapshot and the live latest manifest. Then stop at P2; do not start P3 automatically.
+**P2 CI and hosting passed:** Android run [47391544671](https://github.com/muev-d-between/riftsense/actions/runs/47391544671) passed in 2m34s; Data run [47391544787](https://github.com/muev-d-between/riftsense/actions/runs/47391544787) passed and published **428 files / 209 builds**. The live `v1/latest/manifest.json` is patch `7.3g`, generatedAt `2026-12-04T17:51:55Z`. The Android 17 device synced the live snapshot and `active.txt` points to `7.3g-c9ccbc0b9613`; the device manifest SHA-256 exactly matches the live manifest.
 
-**Pending:** Seed build quality is plausible but not champion-optimal; community verification remains. Branch protection remains recommended but not enabled. Runtime review on API 26–34 is deferred to the P5 device matrix.
+**Next:** Stop at P2. P3 (draft and adaptive-build engine) is not started; wait for owner acceptance of the seed build quality limitation.
+
+**Pending:** Seed build quality is plausible but not champion-optimal; community verification remains. Branch protection remains recommended but not enabled. Runtime review on API 26–34 is deferred to the P5 device matrix. GitHub Actions run lists on the public repo may retain old private-run links.
 
 ## End-of-day status — 2026-12-03
 
