@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="champions_title">الأبطال</string>
+    <string name="champions_search_hint">ابحث عن بطل</string>
+    <string name="filter_all">الكل</string>
+
+    <string name="role_baron">البارون</string>
+    <string name="role_jungle">الغابة</string>
+    <string name="role_mid">الوسط</string>
+    <string name="role_dragon">التنانين</string>
+    <string name="role_support">الدعم</string>
+
+    <string name="class_assassin">قاتل</string>
+    <string name="class_fighter">مقاتل</string>
+    <string name="class_mage">ساحر</string>
+    <string name="class_marksman">رامي</string>
+    <string name="class_support">دعم</string>
+    <string name="class_tank">متين</string>
+
+    <string name="no_champions_title">لا يوجد أبطال</string>
+    <string name="no_champions_message">جرّب اسمًا آخر أو أزل الفلاتر.</string>
+    <string name="clear_filters">إزالة الفلاتر</string>
+
+    <string name="champion_unverified">مجتمعي · غير متحقق</string>
+    <string name="tier_format">التصنيف %1$s</string>
+    <string name="patch_format">الإصدار %1$s</string>
+    <string name="updated_format">آخر تحديث %1$s</string>
+    <string name="tier_list_title">قائمة التصنيف</string>
+    <string name="tier_list_footer">الإصدار %1$s · آخر تحديث %2$s</string>
+
+    <string name="build_tab">البناء</string>
+    <string name="matchups_tab">المواجهات</string>
+    <string name="tips_tab">نصائح</string>
+
+    <string name="section_runes">الرون</string>
+    <string name="section_core_items">العناصر الأساسية</string>
+    <string name="section_boots_enchant">الأحذية / التعزيز</string>
+    <string name="section_situational">حسب الموقف</string>
+    <string name="section_skill_order">ترتيب المهارات</string>
+    <string name="section_spells">تعاويذ المستدعي</string>
+
+    <string name="core_item_format">%1$d. %2$s</string>
+    <string name="boots_format">الحذاء: %1$s</string>
+    <string name="enchant_none">بدون تعزيز</string>
+    <string name="enchant_format">التعزيز: %1$s</string>
+    <string name="first_three_format">أول 3 مهارات: %1$s</string>
+    <string name="max_order_format">الأولوية: %1$s</string>
+    <string name="spells_format">%1$s + %2$s</string>
+    <string name="runes_value">%1$s · %2$s</string>
+
+    <string name="best_against">قوي ضد</string>
+    <string name="worst_against">ضعيف ضد</string>
+    <string name="rating_strong">قوي</string>
+    <string name="rating_favored">مفضل</string>
+    <string name="rating_even">متكافئ</string>
+    <string name="rating_hard">صعب</string>
+    <string name="rating_very_hard">صعب جدًا</string>
+
+    <string name="no_build_title">لا يوجد بناء بعد</string>
+    <string name="no_build_message">لا يوجد بناء مجتمعي لهذا الدور بعد.</string>
+    <string name="no_matchups_title">لا توجد مواجهات بعد</string>
+    <string name="no_matchups_message">بيانات المواجهات المجتمعية ستظهر هنا.</string>
+    <string name="no_tips_title">لا توجد نصائح بعد</string>
+    <string name="no_tips_message">نصائح المجتمع لهذا البطل ستظهر هنا.</string>
+
+    <string name="back_description">رجوع</string>
+    <string name="no_data_label">لا توجد بيانات</string>
+    <string name="champion_detail_title">البطل</string>
+</resources>

@@ -30,7 +30,7 @@ python3 -m riftsense_pipeline build \
   --seed-dir seed \
   --output dist \
   --patch 7.3g \
-  --generated-at 2026-12-04T00:00:00Z \
+  --generated-at 2026-12-04T17:30:00Z \
   --assets-dir ../android/app/src/main/assets/rift-data
 ```
 
@@ -84,7 +84,7 @@ Manifest:
 {
   "schemaVersion": 1,
   "patch": "7.3g",
-  "generatedAt": "2026-12-04T00:00:00Z",
+  "generatedAt": "2026-12-04T17:30:00Z",
   "files": [{ "path": "champions.json", "sha256": "...", "bytes": 123 }]
 }
 ```
@@ -95,15 +95,11 @@ path and hash the exact bytes on disk.
 
 ### Multi-role builds
 
-The Android contract uses `builds/{championId}.json` for a champion's primary
-role. Lux and Amumu need two seeded roles, so the first role in canonical order
-(`baron`, `jungle`, `mid`, `dragon`, `support`) is written to the plain file and
-the extra role to `builds/{championId}-{role}.json`:
-
-- `builds/lux.json` (mid), `builds/lux-support.json`
-- `builds/amumu.json` (jungle), `builds/amumu-support.json`
-
-Matchups use role directories, so both roles coexist without a suffix.
+Every champion/role pair gets a build. The first role in canonical order
+(`baron`, `jungle`, `mid`, `dragon`, `support`) is written to
+`builds/{championId}.json`; each additional role uses
+`builds/{championId}-{role}.json`. Matchups use role directories, so both roles
+coexist without a suffix.
 
 ### Enchant field (removed in 7.2)
 
@@ -116,8 +112,17 @@ seed builds use `""` and place active items in the normal item lists.
 - 143 Wild Rift champions (`is_wr: true`), all with English names, non-blank
   Arabic names, Wild Rift roles (`baron`, `jungle`, `mid`, `dragon`, `support`),
   classes, search aliases, image paths, `verified: false`, and `source: "seed"`.
-- Champion tags for the eight fully seeded champions. Tags for the remaining
-  champions are a community/P2 follow-up; the contract marks tags optional.
+- Complete tag objects for all 143 champions.
+- 209 champion/role builds and 209 matchup files with five `vs` entries each.
+- Five role tier lists; every champion appears exactly once in each role it can
+  play.
+- The build embeds a coverage gate: a missing tag, build, matchup, or tier entry
+  fails the build before publication.
+
+Seed records are preserved by `tools/generate_seed.py`, which fills missing
+champion/role coverage deterministically. Run `python3 tools/generate_seed.py
+--check` to prove the committed JSON matches the generator. Review notes and
+limits are in `seed/REVIEW.md`.
 - 100 items, 52 runes, and 8 summoner spells with English and Arabic labels.
 - 10 builds across Ahri (mid), Yasuo (mid), Jinx (dragon), Thresh (support),
   Lee Sin (jungle), Garen (baron), Lux (mid + support), and Amumu

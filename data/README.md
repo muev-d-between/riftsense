@@ -2,7 +2,9 @@
 
 This directory will contain the community-curated champion, item, rune, spell, build, matchup, tier, tip, and Arabic-name data consumed by RiftSense.
 
-P1 ships a validated seed snapshot: 143 Wild Rift champion identities, all with Arabic names, plus 10 seeded builds for eight champions, matchups, and tier lists. Seed content is explicitly unverified; champions without a build must render "No data yet" until community data is added. The pipeline and validation rules live in `data-pipeline/`.
+P1 ships a validated seed snapshot: 143 Wild Rift champion identities, all with Arabic names. P2 expands it to 209 champion/role builds, five matchups per champion/role, complete tags, and five role tier lists covering every eligible champion.
+
+Seed content is explicitly unverified and community-labelled. It is a plausible starting point, not a live meta source; the review notes and limits live in `data-pipeline/seed/REVIEW.md`. The pipeline and validation rules live in `data-pipeline/`.
 
 ## Licence
 

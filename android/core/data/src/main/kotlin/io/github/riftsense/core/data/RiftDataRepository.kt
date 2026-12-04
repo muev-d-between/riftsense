@@ -13,14 +13,28 @@ class RiftDataRepository(
     private val store: SnapshotStore,
     private val syncClient: DataSyncClient,
     private val bundledLoader: () -> RiftSnapshot,
+    private val bundledGeneratedAt: () -> String?,
 ) {
     suspend fun load(): RiftSnapshot = withContext(Dispatchers.IO) {
-        store.loadActive() ?: bundledLoader()
+        val active = store.loadActive()
+        selectSnapshot(active, bundledGeneratedAt(), bundledLoader)
     }
 
     suspend fun sync(): SyncResult = syncClient.sync()
 
     fun status(snapshot: RiftSnapshot): DataStatus = snapshot.toStatus()
+}
+
+internal fun selectSnapshot(
+    active: RiftSnapshot?,
+    bundledGeneratedAt: String?,
+    bundled: () -> RiftSnapshot,
+): RiftSnapshot {
+    if (active == null) return bundled()
+    if (bundledGeneratedAt != null && bundledGeneratedAt > active.generatedAt) {
+        return runCatching(bundled).getOrElse { active }
+    }
+    return active
 }
 
 object RiftData {
@@ -42,6 +56,11 @@ object RiftData {
                     store = store,
                 ),
                 bundledLoader = { SnapshotStore.loadBundled(appContext, "rift-data") },
+                bundledGeneratedAt = {
+                    runCatching {
+                        SnapshotStore.loadBundledManifest(appContext, "rift-data").generatedAt
+                    }.getOrNull()
+                },
             )
         }
     }

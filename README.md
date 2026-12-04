@@ -28,16 +28,30 @@ The bundled snapshot loads offline with no network or cache:
 
 ![Offline data status](docs/screenshots/p1/offline-data-status.png)
 
+## P2 champions preview
+
+F1 and F2 are live: searchable champion database, per-role detail pages, and role tier lists.
+
+| Champions | Champion detail |
+|---|---|
+| ![Champion list](docs/screenshots/p2/p2_champions_en.png) | ![Ahri detail](docs/screenshots/p2/p2_champion_detail_en.png) |
+
+| Tier list | Arabic tier list |
+|---|---|
+| ![Tier list](docs/screenshots/p2/p2_tier_list_en.png) | ![Arabic tier list](docs/screenshots/p2/p2_tier_list_ar.png) |
+
+Device captures are in [`docs/screenshots/p2/`](docs/screenshots/p2/).
+
 ## Project status
 
-**P1 — Data pipeline is complete.** The app bundles a validated 143-champion snapshot, verifies downloaded snapshots by SHA-256, installs them atomically, and keeps the previous data on any failure. The seed build coverage is intentionally limited and labelled unverified.
+**P2 — Champions and tier list are complete.** All 143 champions are searchable in English and Arabic, every champion/role has a build and five matchups, and each role has a complete S+→D tier list. The seed content remains clearly labelled community / unverified.
 
 | Phase | Scope | Status |
 |---|---|---|
 | P0 | Repository, modules, CI, localization skeleton | Complete |
 | P0.5 | Material 3 design system and design catalog | Complete |
 | P1 | Data pipeline, validation, publishing, bundled snapshot | Complete |
-| P2 | Champions and tier list | Planned |
+| P2 | Champions and tier list | Complete |
 | P3 | Draft and adaptive-build engine | Planned |
 | P4 | In-app draft UI | Planned |
 | P5 | Android floating overlay and permissions | Planned |
@@ -89,13 +103,13 @@ When a visual change is intentional, regenerate goldens with `./gradlew recordRo
 
 ### Data pipeline
 
-The Python 3.12 pipeline fetches champion identities, merges seed files, validates schemas and sanity rules, and emits a versioned snapshot. It does not scrape fan sites at runtime and the app never calls the upstream sources.
+The Python 3.12 pipeline fetches champion identities, merges seed files, validates schemas and sanity rules, enforces full champion/role coverage, and emits a versioned snapshot. It does not scrape fan sites at runtime and the app never calls the upstream sources.
 
 ```bash
 cd data-pipeline
 python3 -m pip install -r requirements.txt
 python3 -m unittest discover -s tests -v
-python3 -m riftsense_pipeline build --output dist --assets-dir ../android/app/src/main/assets/rift-data --generated-at 2026-12-04T00:00:00Z
+python3 -m riftsense_pipeline build --output dist --assets-dir ../android/app/src/main/assets/rift-data --generated-at 2026-12-04T17:30:00Z
 python3 -m riftsense_pipeline validate --data-dir dist/v1/7.3g
 ```
 

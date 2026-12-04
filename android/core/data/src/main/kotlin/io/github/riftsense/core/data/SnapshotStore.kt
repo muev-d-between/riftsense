@@ -123,6 +123,15 @@ class SnapshotStore(
                 context.assets.open("$assetPath/$path").use { it.readBytes() }
             }
         }
+
+        fun loadBundledManifest(
+            context: Context,
+            assetPath: String = "rift-data",
+            json: Json = SnapshotJson,
+        ): DataManifest {
+            val manifestBytes = context.assets.open("$assetPath/$MANIFEST_FILE").use { it.readBytes() }
+            return SnapshotCodec.decodeManifest(manifestBytes, json)
+        }
     }
 }
 

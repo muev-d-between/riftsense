@@ -8,13 +8,13 @@ import androidx.activity.compose.setContent
 import androidx.activity.enableEdgeToEdge
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import io.github.riftsense.core.data.RiftData
-import io.github.riftsense.core.data.toStatus
 import io.github.riftsense.core.designsystem.theme.RiftTheme
-import io.github.riftsense.core.model.DataStatus
+import io.github.riftsense.core.model.RiftSnapshot
 
 class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
@@ -24,14 +24,24 @@ class MainActivity : ComponentActivity() {
             navigationBarStyle = SystemBarStyle.dark(Color.TRANSPARENT),
         )
         setContent {
-            var dataStatus by remember { mutableStateOf<DataStatus?>(null) }
-            LaunchedEffect(Unit) {
-                dataStatus = runCatching {
-                    RiftData.repository().load().toStatus()
-                }.getOrNull()
+            var attempt by remember { mutableIntStateOf(0) }
+            var snapshot by remember { mutableStateOf<RiftSnapshot?>(null) }
+            var loadError by remember { mutableStateOf<String?>(null) }
+
+            LaunchedEffect(attempt) {
+                loadError = null
+                snapshot = null
+                runCatching { RiftData.repository().load() }
+                    .onSuccess { snapshot = it }
+                    .onFailure { loadError = it.message ?: it::class.java.simpleName }
             }
+
             RiftTheme {
-                RiftSenseApp(dataStatus = dataStatus)
+                RiftRoot(
+                    snapshot = snapshot,
+                    loadError = loadError,
+                    onRetry = { attempt += 1 },
+                )
             }
         }
     }

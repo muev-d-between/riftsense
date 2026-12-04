@@ -6,4 +6,16 @@
         <item quantity="one">Patch %1$s · %2$d champion · Community</item>
         <item quantity="other">Patch %1$s · %2$d champions · Community</item>
     </plurals>
+    <string name="nav_home">Home</string>
+    <string name="nav_champions">Champions</string>
+    <string name="nav_tier_list">Tier list</string>
+    <string name="home_hero_title">Draft with confidence</string>
+    <string name="home_hero_body">Champion builds, matchups and role tiers — offline first.</string>
+    <string name="home_quick_actions">Quick actions</string>
+    <string name="home_champions_body">Browse every champion, build and matchup.</string>
+    <string name="home_tier_body">See the current role tiers.</string>
+    <string name="home_draft_title">Draft analyzer</string>
+    <string name="home_draft_body">Coming in the draft update.</string>
+    <string name="data_load_error">Data could not be loaded.</string>
+    <string name="retry">Retry</string>
 </resources>

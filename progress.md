@@ -26,9 +26,15 @@
 
 **Live device sync proven:** after clearing app data, the Android 17 device downloaded the Pages snapshot into `files/rift-data/snapshots/7.3g-8e986006c047/`, and `active.txt` points at it. The device manifest SHA-256 is `8e986006c047...`, identical to the live manifest. Screenshot refreshed at `docs/screenshots/p1/offline-data-status.png` showing `Patch 7.3g · 143 champions · Community`.
 
-**Next:** P1 is complete and hosted. Before P2: owner accepts the 8-champion seed coverage limitation; then P2 can start. Do not begin P2 automatically.
+**P2 data complete:** 209 champion/role builds, 209 five-entry matchup files, complete tags for 143 champions, and five complete role tier lists. Ten P1 builds are preserved; the rest come from deterministic role archetypes plus champion-identifying items. No third-party guide site was scraped. `data-pipeline/seed/REVIEW.md` records the method and limits; all records remain unverified.
 
-**Pending:** Branch protection remains recommended but not enabled. Full build coverage for all 143 champions is still a content task before P2 F1 sign-off; only 8 champions have seed builds. Runtime review on API 26–34 is deferred to the P5 device matrix. GitHub Actions run lists on the public repo may retain old private-run links; the final verified runs are `47370630653` (Android) and `47370630674` (Data).
+**P2 F1/F2 complete:** searchable champion list (English/Arabic/aliases, role and class filters), per-role detail with builds/runes/spells/skill order/matchups, and complete S+→D tier lists. App navigation uses the adaptive NavigationSuite with a saveable back stack. Snapshot selection now prefers a newer bundled snapshot over a stale active download, with a fallback test.
+
+**P2 local gate passed:** 24 pipeline tests + snapshot validation; 80 Android tests; 20 Roborazzi goldens (14 catalog + 6 P2); lint 0; debug APKs built. Device proof on Android 17: `docs/screenshots/p2/device_home.png`, `device_champions.png`, `device_champion_detail.png`, `device_tier_list.png`; the device shows expanded data after an in-place update.
+
+**Next:** Push P2 and verify Android + Data workflows; Data must publish the 428-file snapshot and the live latest manifest. Then stop at P2; do not start P3 automatically.
+
+**Pending:** Seed build quality is plausible but not champion-optimal; community verification remains. Branch protection remains recommended but not enabled. Runtime review on API 26–34 is deferred to the P5 device matrix.
 
 ## End-of-day status — 2026-12-03
 

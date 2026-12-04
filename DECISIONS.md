@@ -2,6 +2,15 @@
 
 Autonomous decisions made where the specification leaves a choice, as required by §0.6.
 
+## 2026-12-04
+
+- **P2 seed coverage:** 209 champion/role builds, 209 five-entry matchup files, complete tags for 143 champions, and five complete role tier lists. The ten hand-curated P1 builds are preserved; the rest are deterministic role archetypes plus a champion-identifying item. No guide site was scraped; the checked sites forbid copying.
+- **P2 seed review:** `data-pipeline/tools/generate_seed.py` preserves curated records and fills gaps. `seed/REVIEW.md` records the method and limits; every record stays community/unverified.
+- **P2 coverage gate:** The pipeline rejects a snapshot when a champion lacks tags or has a role without a build, matchup file, or tier entry. A generator `--check` test prevents committed seed drift.
+- **P2 app navigation:** Navigation uses a small saveable state machine with the adaptive `RiftNavigationSuite`; no navigation-compose dependency was added. Champion detail hides the bottom bar and uses the system back action.
+- **P2 snapshot precedence:** The repository prefers the bundled snapshot when its `generatedAt` is newer than the active download, so an app update can deliver expanded data offline. A failed bundled read falls back to the active snapshot.
+- **P2 search:** English/Arabic aliases are indexed once and normalized for Arabic alef/ya/ta-marbuta variants; filtering 143 champions stays far below the 50 ms acceptance budget.
+
 ## 2026-12-03
 
 - **Repository identity supplied:** The repository is `muev-d-between/riftsense`, public since the P1 hosting decision to match the spec's open-source distribution. The public application ID is `io.github.muev_d_between.riftsense`; the internal namespace remains `io.github.riftsense`.
@@ -16,7 +25,7 @@ Autonomous decisions made where the specification leaves a choice, as required b
 - **P0.5 progress direction:** The score bar is drawn from the layout-direction start, so RTL fills from the right and LTR from the left.
 - **P1 pipeline language:** Python 3.12 with `jsonschema`; it is the smallest reproducible toolchain available locally and in GitHub Actions.
 - **P1 snapshot distribution:** The repo stores validated JSON in `data-pipeline/dist/v1/7.3g/` plus the exact bundled copy in `android/app/src/main/assets/rift-data/`. Images remain external; no Riot binary is committed.
-- **P1 seed coverage:** All 143 Wild Rift champion identities and Arabic names are seeded. Only eight champions have 10 unverified builds, and only those appear in tier/matchup seed files; missing builds must show "No data yet" until community data expands coverage.
+- **P1 seed coverage:** All 143 Wild Rift champion identities and Arabic names are seeded. P2 expands the seed set to full champion/role coverage.
 - **P1 runtime sync:** Ktor downloads `v1/latest/manifest.json`, verifies every file’s size and SHA-256, parses the complete snapshot, then installs it under `filesDir/rift-data/snapshots/<patch>-<hash>` and atomically switches `active.txt`. A failed sync leaves the previous snapshot untouched.
 - **P1 sync scheduling:** WorkManager runs one startup sync and a 24-hour periodic sync, both network-constrained. Wi-Fi-only preference remains a P6 settings integration.
 - **P0 app shell:** The shell includes the exact dark color roles, an original adaptive/monochrome draft mark, per-app English/Arabic locale configuration, and an Android 17 screenshot check. Full typography, shape, spacing, component catalog, and screenshot goldens remain P0.5.

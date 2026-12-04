@@ -2,19 +2,26 @@ package io.github.riftsense
 
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.PaddingValues
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.IntrinsicSize
+import androidx.compose.foundation.layout.fillMaxHeight
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.safeDrawingPadding
+import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
-import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.pluralStringResource
 import androidx.compose.ui.res.stringResource
-import androidx.compose.ui.text.style.TextAlign
+import io.github.riftsense.core.designsystem.component.RiftCard
+import io.github.riftsense.core.designsystem.component.RiftSectionHeader
 import io.github.riftsense.core.designsystem.theme.LocalRiftSpacing
 import io.github.riftsense.core.model.DataStatus
 
@@ -22,46 +29,128 @@ import io.github.riftsense.core.model.DataStatus
 fun RiftSenseApp(
     modifier: Modifier = Modifier,
     dataStatus: DataStatus? = null,
+    onOpenChampions: (() -> Unit)? = null,
+    onOpenTierList: (() -> Unit)? = null,
 ) {
+    val spacing = LocalRiftSpacing.current
     Surface(
         modifier = modifier.fillMaxSize(),
         color = MaterialTheme.colorScheme.background,
     ) {
-        Column(
+        LazyColumn(
             modifier = Modifier
                 .fillMaxSize()
-                .safeDrawingPadding(),
-            verticalArrangement = Arrangement.Center,
-            horizontalAlignment = Alignment.CenterHorizontally,
+                .safeDrawingPadding()
+                .testTag("home_list"),
+            contentPadding = PaddingValues(
+                start = spacing.lg,
+                end = spacing.lg,
+                top = spacing.xl,
+                bottom = spacing.xl,
+            ),
+            verticalArrangement = Arrangement.spacedBy(spacing.md),
         ) {
-            Text(
-                text = stringResource(R.string.app_name),
-                style = MaterialTheme.typography.headlineMedium,
-                color = MaterialTheme.colorScheme.onBackground,
-                textAlign = TextAlign.Center,
-            )
-            Text(
-                text = stringResource(R.string.app_tagline),
-                style = MaterialTheme.typography.bodyLarge,
-                color = MaterialTheme.colorScheme.onSurfaceVariant,
-                textAlign = TextAlign.Center,
-            )
-            if (dataStatus != null) {
+            item {
                 Text(
-                    text = pluralStringResource(
-                        R.plurals.data_status,
-                        dataStatus.championCount,
-                        dataStatus.patch,
-                        dataStatus.championCount,
-                    ),
-                    style = MaterialTheme.typography.bodySmall,
-                    color = MaterialTheme.colorScheme.onSurfaceVariant,
-                    textAlign = TextAlign.Center,
-                    modifier = Modifier
-                        .fillMaxWidth()
-                        .padding(top = LocalRiftSpacing.current.lg),
+                    text = stringResource(R.string.app_name),
+                    style = MaterialTheme.typography.headlineMedium,
+                    color = MaterialTheme.colorScheme.onBackground,
                 )
             }
+            item {
+                Text(
+                    text = stringResource(R.string.app_tagline),
+                    style = MaterialTheme.typography.bodyLarge,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant,
+                )
+            }
+            item {
+                RiftCard {
+                    RiftSectionHeader(
+                        title = stringResource(R.string.home_hero_title),
+                        supportingText = stringResource(R.string.home_hero_body),
+                    )
+                }
+            }
+            item {
+                Text(
+                    text = stringResource(R.string.home_quick_actions),
+                    style = MaterialTheme.typography.titleMedium,
+                    modifier = Modifier.padding(top = spacing.sm),
+                )
+            }
+            item {
+                Row(
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .height(IntrinsicSize.Min),
+                    horizontalArrangement = Arrangement.spacedBy(spacing.sm),
+                ) {
+                    HomeActionCard(
+                        title = stringResource(R.string.nav_champions),
+                        body = stringResource(R.string.home_champions_body),
+                        onClick = onOpenChampions,
+                        modifier = Modifier
+                            .weight(1f)
+                            .fillMaxHeight(),
+                    )
+                    HomeActionCard(
+                        title = stringResource(R.string.nav_tier_list),
+                        body = stringResource(R.string.home_tier_body),
+                        onClick = onOpenTierList,
+                        modifier = Modifier
+                            .weight(1f)
+                            .fillMaxHeight(),
+                    )
+                }
+            }
+            item {
+                RiftCard {
+                    RiftSectionHeader(
+                        title = stringResource(R.string.home_draft_title),
+                        supportingText = stringResource(R.string.home_draft_body),
+                    )
+                }
+            }
+            if (dataStatus != null) {
+                item {
+                    Text(
+                        text = pluralStringResource(
+                            R.plurals.data_status,
+                            dataStatus.championCount,
+                            dataStatus.patch,
+                            dataStatus.championCount,
+                        ),
+                        style = MaterialTheme.typography.bodySmall,
+                        color = MaterialTheme.colorScheme.onSurfaceVariant,
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .padding(top = spacing.sm),
+                    )
+                }
+            }
+        }
+    }
+}
+
+@Composable
+private fun HomeActionCard(
+    title: String,
+    body: String,
+    onClick: (() -> Unit)?,
+    modifier: Modifier = Modifier,
+) {
+    Column(modifier = modifier) {
+        RiftCard(onClick = onClick, modifier = Modifier.fillMaxHeight()) {
+            Text(
+                text = title,
+                style = MaterialTheme.typography.titleMedium,
+            )
+            Text(
+                text = body,
+                style = MaterialTheme.typography.bodySmall,
+                color = MaterialTheme.colorScheme.onSurfaceVariant,
+            )
         }
     }
 }

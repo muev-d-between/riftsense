@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="champions_title">Champions</string>
+    <string name="champions_search_hint">Search champions</string>
+    <string name="filter_all">All</string>
+
+    <string name="role_baron">Baron</string>
+    <string name="role_jungle">Jungle</string>
+    <string name="role_mid">Mid</string>
+    <string name="role_dragon">Dragon</string>
+    <string name="role_support">Support</string>
+
+    <string name="class_assassin">Assassin</string>
+    <string name="class_fighter">Fighter</string>
+    <string name="class_mage">Mage</string>
+    <string name="class_marksman">Marksman</string>
+    <string name="class_support">Support</string>
+    <string name="class_tank">Tank</string>
+
+    <string name="no_champions_title">No champions found</string>
+    <string name="no_champions_message">Try a different name or clear a filter.</string>
+    <string name="clear_filters">Clear filters</string>
+
+    <string name="champion_unverified">Community · unverified</string>
+    <string name="tier_format">Tier %1$s</string>
+    <string name="patch_format">Patch %1$s</string>
+    <string name="updated_format">Updated %1$s</string>
+    <string name="tier_list_title">Tier list</string>
+    <string name="tier_list_footer">Patch %1$s · updated %2$s</string>
+
+    <string name="build_tab">Build</string>
+    <string name="matchups_tab">Matchups</string>
+    <string name="tips_tab">Tips</string>
+
+    <string name="section_runes">Runes</string>
+    <string name="section_core_items">Core items</string>
+    <string name="section_boots_enchant">Boots / Enchant</string>
+    <string name="section_situational">Situational</string>
+    <string name="section_skill_order">Skill order</string>
+    <string name="section_spells">Summoner spells</string>
+
+    <string name="core_item_format">%1$d. %2$s</string>
+    <string name="boots_format">Boots: %1$s</string>
+    <string name="enchant_none">No enchantment</string>
+    <string name="enchant_format">Enchant: %1$s</string>
+    <string name="first_three_format">First 3: %1$s</string>
+    <string name="max_order_format">Max: %1$s</string>
+    <string name="spells_format">%1$s + %2$s</string>
+    <string name="runes_value">%1$s · %2$s</string>
+
+    <string name="best_against">Strong against</string>
+    <string name="worst_against">Weak against</string>
+    <string name="rating_strong">Strong</string>
+    <string name="rating_favored">Favored</string>
+    <string name="rating_even">Even</string>
+    <string name="rating_hard">Hard</string>
+    <string name="rating_very_hard">Very hard</string>
+
+    <string name="no_build_title">No build yet</string>
+    <string name="no_build_message">This role does not have a community build yet.</string>
+    <string name="no_matchups_title">No matchups yet</string>
+    <string name="no_matchups_message">Community matchup data will appear here.</string>
+    <string name="no_tips_title">No tips yet</string>
+    <string name="no_tips_message">Community tips for this champion will appear here.</string>
+
+    <string name="back_description">Back</string>
+    <string name="no_data_label">No data</string>
+    <string name="champion_detail_title">Champion</string>
+</resources>

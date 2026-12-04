@@ -19,7 +19,7 @@ FIXTURES = Path(__file__).resolve().parent / "fixtures"
 DIST = PIPELINE_ROOT / "dist" / "v1" / "7.3g"
 ASSETS = REPO_ROOT / "android" / "app" / "src" / "main" / "assets" / "rift-data"
 PATCH = "7.3g"
-GENERATED_AT = "2026-12-04T00:00:00Z"
+GENERATED_AT = "2026-12-04T17:30:00Z"
 
 ROLE_ORDER = ("baron", "jungle", "mid", "dragon", "support")
 
