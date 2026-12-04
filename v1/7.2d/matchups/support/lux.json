@@ -1,0 +1,37 @@
+{
+  "id": "lux",
+  "patch": "7.2d",
+  "role": "support",
+  "synergy": [
+    {
+      "id": "jinx",
+      "rating": 2
+    },
+    {
+      "id": "ezreal",
+      "rating": 1
+    }
+  ],
+  "vs": [
+    {
+      "id": "leona",
+      "rating": -1
+    },
+    {
+      "id": "thresh",
+      "rating": 0
+    },
+    {
+      "id": "blitzcrank",
+      "rating": -1
+    },
+    {
+      "id": "sona",
+      "rating": 1
+    },
+    {
+      "id": "lulu",
+      "rating": 1
+    }
+  ]
+}

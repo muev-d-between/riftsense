@@ -1,0 +1,37 @@
+{
+  "id": "thresh",
+  "patch": "7.2d",
+  "role": "support",
+  "synergy": [
+    {
+      "id": "jinx",
+      "rating": 2
+    },
+    {
+      "id": "kaisa",
+      "rating": 1
+    }
+  ],
+  "vs": [
+    {
+      "id": "blitzcrank",
+      "rating": 0
+    },
+    {
+      "id": "leona",
+      "rating": -1
+    },
+    {
+      "id": "lulu",
+      "rating": 1
+    },
+    {
+      "id": "nami",
+      "rating": 1
+    },
+    {
+      "id": "pyke",
+      "rating": -1
+    }
+  ]
+}

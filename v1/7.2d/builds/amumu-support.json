@@ -1,0 +1,46 @@
+{
+  "id": "amumu",
+  "items": {
+    "boots": "ionian-boots-of-lucidity",
+    "core": [
+      "locket-of-the-iron-solari",
+      "zekes-convergence",
+      "abyssal-mask"
+    ],
+    "enchant": "",
+    "situational": [
+      "thornmail",
+      "frozen-heart",
+      "redemption"
+    ]
+  },
+  "patch": "7.2d",
+  "role": "support",
+  "runes": {
+    "keystone": "guardian",
+    "secondary": [
+      "font-of-life",
+      "bone-plating",
+      "overgrowth",
+      "hexflash"
+    ]
+  },
+  "skillOrder": {
+    "first3": [
+      "Q",
+      "E",
+      "W"
+    ],
+    "max": [
+      "Q",
+      "E",
+      "W"
+    ]
+  },
+  "source": "seed",
+  "spells": [
+    "flash",
+    "ignite"
+  ],
+  "verified": false
+}

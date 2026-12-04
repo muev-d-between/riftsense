@@ -1,0 +1,473 @@
+{
+  "patch": "7.2d",
+  "runes": [
+    {
+      "id": "absolute-focus",
+      "name": {
+        "ar": "التركيز المطلق",
+        "en": "Absolute Focus"
+      },
+      "source": "seed",
+      "verified": false
+    },
+    {
+      "id": "aery",
+      "name": {
+        "ar": "آيري",
+        "en": "Aery"
+      },
+      "source": "seed",
+      "verified": false
+    },
+    {
+      "id": "arcane-comet",
+      "name": {
+        "ar": "المذنب الغامض",
+        "en": "Arcane Comet"
+      },
+      "source": "seed",
+      "verified": false
+    },
+    {
+      "id": "axiom-arcanist",
+      "name": {
+        "ar": "سحر الأسرار المبدئي",
+        "en": "Axiom Arcanist"
+      },
+      "source": "seed",
+      "verified": false
+    },
+    {
+      "id": "battle-zeal",
+      "name": {
+        "ar": "حماس القتال",
+        "en": "Battle Zeal"
+      },
+      "source": "seed",
+      "verified": false
+    },
+    {
+      "id": "bone-plating",
+      "name": {
+        "ar": "تصفيح العظام",
+        "en": "Bone Plating"
+      },
+      "source": "seed",
+      "verified": false
+    },
+    {
+      "id": "botanist",
+      "name": {
+        "ar": "عالم النبات",
+        "en": "Botanist"
+      },
+      "source": "seed",
+      "verified": false
+    },
+    {
+      "id": "brutal",
+      "name": {
+        "ar": "وحشي",
+        "en": "Brutal"
+      },
+      "source": "seed",
+      "verified": false
+    },
+    {
+      "id": "celerity",
+      "name": {
+        "ar": "السرعة",
+        "en": "Celerity"
+      },
+      "source": "seed",
+      "verified": false
+    },
+    {
+      "id": "chain-assault",
+      "name": {
+        "ar": "هجوم متسلسل",
+        "en": "Chain Assault"
+      },
+      "source": "seed",
+      "verified": false
+    },
+    {
+      "id": "cheap-shot",
+      "name": {
+        "ar": "تصرف رخيص",
+        "en": "Cheap Shot"
+      },
+      "source": "seed",
+      "verified": false
+    },
+    {
+      "id": "conqueror",
+      "name": {
+        "ar": "الغازي",
+        "en": "Conqueror"
+      },
+      "source": "seed",
+      "verified": false
+    },
+    {
+      "id": "coup-de-grace",
+      "name": {
+        "ar": "رصاصة الرحمة",
+        "en": "Coup de Grace"
+      },
+      "source": "seed",
+      "verified": false
+    },
+    {
+      "id": "courage-of-the-colossus",
+      "name": {
+        "ar": "شجاعة العملاق",
+        "en": "Courage of the Colossus"
+      },
+      "source": "seed",
+      "verified": false
+    },
+    {
+      "id": "cut-down",
+      "name": {
+        "ar": "القاطع",
+        "en": "Cut Down"
+      },
+      "source": "seed",
+      "verified": false
+    },
+    {
+      "id": "dark-harvest",
+      "name": {
+        "ar": "حصاد الظلام",
+        "en": "Dark Harvest"
+      },
+      "source": "seed",
+      "verified": false
+    },
+    {
+      "id": "demolish",
+      "name": {
+        "ar": "الهدم",
+        "en": "Demolish"
+      },
+      "source": "seed",
+      "verified": false
+    },
+    {
+      "id": "electrocute",
+      "name": {
+        "ar": "الصعقة الكهربائية",
+        "en": "Electrocute"
+      },
+      "source": "seed",
+      "verified": false
+    },
+    {
+      "id": "empowered-attack",
+      "name": {
+        "ar": "هجوم معزز",
+        "en": "Empowered Attack"
+      },
+      "source": "seed",
+      "verified": false
+    },
+    {
+      "id": "empowerment",
+      "name": {
+        "ar": "التمكين",
+        "en": "Empowerment"
+      },
+      "source": "seed",
+      "verified": false
+    },
+    {
+      "id": "eyeball-collector",
+      "name": {
+        "ar": "تذكارات مروّعة",
+        "en": "Eyeball Collection"
+      },
+      "source": "seed",
+      "verified": false
+    },
+    {
+      "id": "first-strike",
+      "name": {
+        "ar": "الضربة الأولى",
+        "en": "First Strike"
+      },
+      "source": "seed",
+      "verified": false
+    },
+    {
+      "id": "fleet-footwork",
+      "name": {
+        "ar": "حركة الأقدام الرشيقة",
+        "en": "Fleet Footwork"
+      },
+      "source": "seed",
+      "verified": false
+    },
+    {
+      "id": "font-of-life",
+      "name": {
+        "ar": "بئر الحياة",
+        "en": "Font of Life"
+      },
+      "source": "seed",
+      "verified": false
+    },
+    {
+      "id": "gathering-storm",
+      "name": {
+        "ar": "بوادر العاصفة",
+        "en": "Gathering Storm"
+      },
+      "source": "seed",
+      "verified": false
+    },
+    {
+      "id": "grasp-of-the-undying",
+      "name": {
+        "ar": "قبضة الخالدين",
+        "en": "Grasp of the Undying"
+      },
+      "source": "seed",
+      "verified": false
+    },
+    {
+      "id": "guardian",
+      "name": {
+        "ar": "الحارس",
+        "en": "Guardian"
+      },
+      "source": "seed",
+      "verified": false
+    },
+    {
+      "id": "hexflash",
+      "name": {
+        "ar": "وميض الهيكستيك",
+        "en": "Hexflash"
+      },
+      "source": "seed",
+      "verified": false
+    },
+    {
+      "id": "hubris",
+      "name": {
+        "ar": "الغرور",
+        "en": "Hubris"
+      },
+      "source": "seed",
+      "verified": false
+    },
+    {
+      "id": "ice-overlord",
+      "name": {
+        "ar": "سيد الجليد",
+        "en": "Ice Overlord"
+      },
+      "source": "seed",
+      "verified": false
+    },
+    {
+      "id": "ixtali-seedjar",
+      "name": {
+        "ar": "جرة بذور إكستال",
+        "en": "Ixtali Seedjar"
+      },
+      "source": "seed",
+      "verified": false
+    },
+    {
+      "id": "last-stand",
+      "name": {
+        "ar": "الصمود الأخير",
+        "en": "Last Stand"
+      },
+      "source": "seed",
+      "verified": false
+    },
+    {
+      "id": "legend-alacrity",
+      "name": {
+        "ar": "الأسطورة: الهمة",
+        "en": "Legend: Alacrity"
+      },
+      "source": "seed",
+      "verified": false
+    },
+    {
+      "id": "legend-bloodline",
+      "name": {
+        "ar": "الأسطورة: السلالة",
+        "en": "Legend: Bloodline"
+      },
+      "source": "seed",
+      "verified": false
+    },
+    {
+      "id": "legend-haste",
+      "name": {
+        "ar": "الأسطورة: العجلة",
+        "en": "Legend: Haste"
+      },
+      "source": "seed",
+      "verified": false
+    },
+    {
+      "id": "lethal-tempo",
+      "name": {
+        "ar": "الإيقاع الفتاك",
+        "en": "Lethal Tempo"
+      },
+      "source": "seed",
+      "verified": false
+    },
+    {
+      "id": "manaflow-band",
+      "name": {
+        "ar": "حزام تدفق المانا",
+        "en": "Manaflow Band"
+      },
+      "source": "seed",
+      "verified": false
+    },
+    {
+      "id": "nimbus-cloak",
+      "name": {
+        "ar": "عباءة السحاب القاتم",
+        "en": "Nimbus Cloak"
+      },
+      "source": "seed",
+      "verified": false
+    },
+    {
+      "id": "nullifying-orb",
+      "name": {
+        "ar": "كرة الإبطال",
+        "en": "Nullifying Orb"
+      },
+      "source": "seed",
+      "verified": false
+    },
+    {
+      "id": "overgrowth",
+      "name": {
+        "ar": "النمو الزائد",
+        "en": "Overgrowth"
+      },
+      "source": "seed",
+      "verified": false
+    },
+    {
+      "id": "perseverance",
+      "name": {
+        "ar": "المثابرة",
+        "en": "Perseverance"
+      },
+      "source": "seed",
+      "verified": false
+    },
+    {
+      "id": "phase-rush",
+      "name": {
+        "ar": "اندفاع مُغير العاصفة",
+        "en": "Phase Rush"
+      },
+      "source": "seed",
+      "verified": false
+    },
+    {
+      "id": "relentless-hunter",
+      "name": {
+        "ar": "الصياد الجبار",
+        "en": "Relentless Hunter"
+      },
+      "source": "seed",
+      "verified": false
+    },
+    {
+      "id": "revitalize",
+      "name": {
+        "ar": "تجديد الحيوية",
+        "en": "Revitalize"
+      },
+      "source": "seed",
+      "verified": false
+    },
+    {
+      "id": "scorch",
+      "name": {
+        "ar": "الإحراق",
+        "en": "Scorch"
+      },
+      "source": "seed",
+      "verified": false
+    },
+    {
+      "id": "second-wind",
+      "name": {
+        "ar": "النوبة الثانية",
+        "en": "Second Wind"
+      },
+      "source": "seed",
+      "verified": false
+    },
+    {
+      "id": "sudden-impact",
+      "name": {
+        "ar": "الصدمة المفاجئة",
+        "en": "Sudden Impact"
+      },
+      "source": "seed",
+      "verified": false
+    },
+    {
+      "id": "transcendence",
+      "name": {
+        "ar": "التسامي",
+        "en": "Transcendence"
+      },
+      "source": "seed",
+      "verified": false
+    },
+    {
+      "id": "triumph",
+      "name": {
+        "ar": "الانتصار",
+        "en": "Triumph"
+      },
+      "source": "seed",
+      "verified": false
+    },
+    {
+      "id": "tyrant",
+      "name": {
+        "ar": "الطاغية",
+        "en": "Tyrant"
+      },
+      "source": "seed",
+      "verified": false
+    },
+    {
+      "id": "unshakeable",
+      "name": {
+        "ar": "الراسخ",
+        "en": "Unshakeable"
+      },
+      "source": "seed",
+      "verified": false
+    },
+    {
+      "id": "zombie-ward",
+      "name": {
+        "ar": "كاشف الأعماق",
+        "en": "Zombie Ward"
+      },
+      "source": "seed",
+      "verified": false
+    }
+  ]
+}
