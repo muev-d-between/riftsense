@@ -1,0 +1,77 @@
+{
+  "patch": "7.3g",
+  "spells": [
+    {
+      "id": "barrier",
+      "name": {
+        "ar": "الحاجز",
+        "en": "Barrier"
+      },
+      "source": "seed",
+      "verified": false
+    },
+    {
+      "id": "exhaust",
+      "name": {
+        "ar": "الإجهاد",
+        "en": "Exhaust"
+      },
+      "source": "seed",
+      "verified": false
+    },
+    {
+      "id": "flash",
+      "name": {
+        "ar": "الانتقال الخاطف",
+        "en": "Flash"
+      },
+      "source": "seed",
+      "verified": false
+    },
+    {
+      "id": "ghost",
+      "name": {
+        "ar": "الشبح",
+        "en": "Ghost"
+      },
+      "source": "seed",
+      "verified": false
+    },
+    {
+      "id": "heal",
+      "name": {
+        "ar": "العلاج",
+        "en": "Heal"
+      },
+      "source": "seed",
+      "verified": false
+    },
+    {
+      "id": "ignite",
+      "name": {
+        "ar": "الإشعال",
+        "en": "Ignite"
+      },
+      "source": "seed",
+      "verified": false
+    },
+    {
+      "id": "smite",
+      "name": {
+        "ar": "صاعقة السماء",
+        "en": "Smite"
+      },
+      "source": "seed",
+      "verified": false
+    },
+    {
+      "id": "teleport",
+      "name": {
+        "ar": "الانتقال السريع",
+        "en": "Teleport"
+      },
+      "source": "seed",
+      "verified": false
+    }
+  ]
+}

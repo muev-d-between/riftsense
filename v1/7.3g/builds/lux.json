@@ -1,0 +1,46 @@
+{
+  "id": "lux",
+  "items": {
+    "boots": "sorcerers-shoes",
+    "core": [
+      "ludens-echo",
+      "horizon-focus",
+      "rabadons-deathcap"
+    ],
+    "enchant": "",
+    "situational": [
+      "zhonyas-hourglass",
+      "morellonomicon",
+      "void-staff"
+    ]
+  },
+  "patch": "7.3g",
+  "role": "mid",
+  "runes": {
+    "keystone": "first-strike",
+    "secondary": [
+      "axiom-arcanist",
+      "transcendence",
+      "scorch",
+      "cheap-shot"
+    ]
+  },
+  "skillOrder": {
+    "first3": [
+      "Q",
+      "E",
+      "W"
+    ],
+    "max": [
+      "Q",
+      "E",
+      "W"
+    ]
+  },
+  "source": "seed",
+  "spells": [
+    "flash",
+    "ignite"
+  ],
+  "verified": false
+}

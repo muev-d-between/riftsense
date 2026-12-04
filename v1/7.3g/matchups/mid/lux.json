@@ -1,0 +1,37 @@
+{
+  "id": "lux",
+  "patch": "7.3g",
+  "role": "mid",
+  "synergy": [
+    {
+      "id": "garen",
+      "rating": 1
+    },
+    {
+      "id": "amumu",
+      "rating": 1
+    }
+  ],
+  "vs": [
+    {
+      "id": "zed",
+      "rating": -2
+    },
+    {
+      "id": "yasuo",
+      "rating": -1
+    },
+    {
+      "id": "ahri",
+      "rating": 0
+    },
+    {
+      "id": "veigar",
+      "rating": 1
+    },
+    {
+      "id": "syndra",
+      "rating": 1
+    }
+  ]
+}

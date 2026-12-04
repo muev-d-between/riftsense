@@ -1,0 +1,46 @@
+{
+  "id": "lux",
+  "items": {
+    "boots": "ionian-boots-of-lucidity",
+    "core": [
+      "echoes-of-helia",
+      "staff-of-flowing-water",
+      "imperial-mandate"
+    ],
+    "enchant": "",
+    "situational": [
+      "redemption",
+      "mikaels-blessing",
+      "zhonyas-hourglass"
+    ]
+  },
+  "patch": "7.3g",
+  "role": "support",
+  "runes": {
+    "keystone": "aery",
+    "secondary": [
+      "manaflow-band",
+      "transcendence",
+      "scorch",
+      "font-of-life"
+    ]
+  },
+  "skillOrder": {
+    "first3": [
+      "Q",
+      "E",
+      "W"
+    ],
+    "max": [
+      "Q",
+      "E",
+      "W"
+    ]
+  },
+  "source": "seed",
+  "spells": [
+    "flash",
+    "exhaust"
+  ],
+  "verified": false
+}

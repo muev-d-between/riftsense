@@ -1,0 +1,37 @@
+{
+  "id": "jinx",
+  "patch": "7.3g",
+  "role": "dragon",
+  "synergy": [
+    {
+      "id": "thresh",
+      "rating": 1
+    },
+    {
+      "id": "lulu",
+      "rating": 1
+    }
+  ],
+  "vs": [
+    {
+      "id": "caitlyn",
+      "rating": -1
+    },
+    {
+      "id": "draven",
+      "rating": -1
+    },
+    {
+      "id": "vayne",
+      "rating": 1
+    },
+    {
+      "id": "ezreal",
+      "rating": 1
+    },
+    {
+      "id": "ashe",
+      "rating": 0
+    }
+  ]
+}

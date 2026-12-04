@@ -1,0 +1,37 @@
+{
+  "id": "garen",
+  "patch": "7.3g",
+  "role": "baron",
+  "synergy": [
+    {
+      "id": "lux",
+      "rating": 1
+    },
+    {
+      "id": "thresh",
+      "rating": 1
+    }
+  ],
+  "vs": [
+    {
+      "id": "darius",
+      "rating": -1
+    },
+    {
+      "id": "fiora",
+      "rating": -1
+    },
+    {
+      "id": "malphite",
+      "rating": 1
+    },
+    {
+      "id": "teemo",
+      "rating": -2
+    },
+    {
+      "id": "renekton",
+      "rating": 0
+    }
+  ]
+}

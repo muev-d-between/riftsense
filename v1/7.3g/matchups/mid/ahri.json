@@ -1,0 +1,37 @@
+{
+  "id": "ahri",
+  "patch": "7.3g",
+  "role": "mid",
+  "synergy": [
+    {
+      "id": "amumu",
+      "rating": 1
+    },
+    {
+      "id": "vi",
+      "rating": 1
+    }
+  ],
+  "vs": [
+    {
+      "id": "yasuo",
+      "rating": -1
+    },
+    {
+      "id": "zed",
+      "rating": -1
+    },
+    {
+      "id": "katarina",
+      "rating": 1
+    },
+    {
+      "id": "syndra",
+      "rating": 1
+    },
+    {
+      "id": "vex",
+      "rating": -1
+    }
+  ]
+}
