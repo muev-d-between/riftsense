@@ -19,13 +19,13 @@ The private repository exists at `https://github.com/muev-d-between/riftsense`, 
 
 ## 3. Enable GitHub Pages for data
 
-The P1 data pipeline will publish to the `gh-pages` branch. In **Settings → Pages**, select **Deploy from a branch**, then choose `gh-pages` and `/ (root)`. The expected data base URL is:
+The P1 data workflow publishes to the `gh-pages` branch. In **Settings → Pages**, select **Deploy from a branch**, then choose `gh-pages` and `/ (root)`. The expected base URL is:
 
 ```text
-https://<OWNER_GITHUB>.github.io/<REPO_NAME>/v1/
+https://muev-d-between.github.io/riftsense/v1/
 ```
 
-Do not enable Pages before the first data workflow exists; the branch will be created by P1.
+The first push to `main` that touches `data/` or `data-pipeline/` creates the branch. Verify `v1/latest/manifest.json` resolves after Pages is enabled.
 
 ## 4. Create the release signing key once
 

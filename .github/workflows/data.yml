@@ -1,0 +1,80 @@
+name: Data
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "data/**"
+      - "data-pipeline/**"
+      - ".github/workflows/data.yml"
+  schedule:
+    - cron: "0 2 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: riftsense-data
+  cancel-in-progress: false
+
+jobs:
+  validate-and-build:
+    name: Validate and build data
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v7
+
+      - name: Set up Python
+        uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+
+      - name: Install pipeline dependencies
+        working-directory: data-pipeline
+        run: python3 -m pip install --requirement requirements.txt
+
+      - name: Run pipeline tests
+        working-directory: data-pipeline
+        run: python3 -m unittest discover -s tests -v
+
+      - name: Build and validate snapshot
+        working-directory: data-pipeline
+        run: |
+          python3 -m riftsense_pipeline build \
+            --output dist \
+            --generated-at "$(date -u +%Y-%m-%dT%H:%M:%SZ)"
+          python3 -m riftsense_pipeline validate --data-dir dist/v1/7.2d
+
+      - name: Upload data snapshot
+        uses: actions/upload-artifact@v7
+        with:
+          name: riftsense-data
+          path: data-pipeline/dist/
+          retention-days: 7
+
+  publish:
+    name: Publish to GitHub Pages
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    needs: validate-and-build
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+      - name: Download validated snapshot
+        uses: actions/download-artifact@v7
+        with:
+          name: riftsense-data
+          path: dist
+
+      - name: Publish gh-pages
+        uses: peaceiris/actions-gh-pages@v4
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_branch: gh-pages
+          publish_dir: ./dist
+          keep_files: true
+          commit_message: "data: publish ${{ github.sha }}"

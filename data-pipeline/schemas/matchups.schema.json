@@ -1,0 +1,85 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://riftsense.example/schemas/matchups.schema.json",
+  "title": "RiftSense curated matchups",
+  "type": "object",
+  "required": [
+    "id",
+    "role",
+    "patch",
+    "vs",
+    "synergy"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+    },
+    "role": {
+      "enum": [
+        "baron",
+        "jungle",
+        "mid",
+        "dragon",
+        "support"
+      ]
+    },
+    "patch": {
+      "type": "string",
+      "minLength": 1
+    },
+    "vs": {
+      "type": "array",
+      "minItems": 5,
+      "items": {
+        "$ref": "#/$defs/matchupEntry"
+      }
+    },
+    "synergy": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/matchupEntry"
+      }
+    }
+  },
+  "$defs": {
+    "matchupEntry": {
+      "type": "object",
+      "required": [
+        "id",
+        "rating"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+        },
+        "rating": {
+          "type": "integer",
+          "minimum": -2,
+          "maximum": 2
+        },
+        "note": {
+          "type": "object",
+          "required": [
+            "en",
+            "ar"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "en": {
+              "type": "string",
+              "minLength": 1
+            },
+            "ar": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        }
+      }
+    }
+  }
+}

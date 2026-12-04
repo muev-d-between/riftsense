@@ -1,0 +1,577 @@
+{
+  "patch": "7.2d",
+  "runes": [
+    {
+      "id": "electrocute",
+      "name": {
+        "ar": "الصعقة الكهربائية",
+        "en": "Electrocute"
+      },
+      "path": "Domination",
+      "source": "seed",
+      "type": "keystone",
+      "verified": false
+    },
+    {
+      "id": "dark-harvest",
+      "name": {
+        "ar": "حصاد الظلام",
+        "en": "Dark Harvest"
+      },
+      "path": "Domination",
+      "source": "seed",
+      "type": "keystone",
+      "verified": false
+    },
+    {
+      "id": "empowerment",
+      "name": {
+        "ar": "التمكين",
+        "en": "Empowerment"
+      },
+      "path": "Precision",
+      "source": "seed",
+      "type": "keystone",
+      "verified": false
+    },
+    {
+      "id": "lethal-tempo",
+      "name": {
+        "ar": "الإيقاع الفتاك",
+        "en": "Lethal Tempo"
+      },
+      "path": "Precision",
+      "source": "seed",
+      "type": "keystone",
+      "verified": false
+    },
+    {
+      "id": "fleet-footwork",
+      "name": {
+        "ar": "حركة الأقدام الرشيقة",
+        "en": "Fleet Footwork"
+      },
+      "path": "Precision",
+      "source": "seed",
+      "type": "keystone",
+      "verified": false
+    },
+    {
+      "id": "conqueror",
+      "name": {
+        "ar": "الغازي",
+        "en": "Conqueror"
+      },
+      "path": "Precision",
+      "source": "seed",
+      "type": "keystone",
+      "verified": false
+    },
+    {
+      "id": "grasp-of-the-undying",
+      "name": {
+        "ar": "قبضة الخالدين",
+        "en": "Grasp of the Undying"
+      },
+      "path": "Resolve",
+      "source": "seed",
+      "type": "keystone",
+      "verified": false
+    },
+    {
+      "id": "guardian",
+      "name": {
+        "ar": "الحارس",
+        "en": "Guardian"
+      },
+      "path": "Resolve",
+      "source": "seed",
+      "type": "keystone",
+      "verified": false
+    },
+    {
+      "id": "aery",
+      "name": {
+        "ar": "آيري",
+        "en": "Aery"
+      },
+      "path": "Sorcery",
+      "source": "seed",
+      "type": "keystone",
+      "verified": false
+    },
+    {
+      "id": "arcane-comet",
+      "name": {
+        "ar": "المذنب الغامض",
+        "en": "Arcane Comet"
+      },
+      "path": "Sorcery",
+      "source": "seed",
+      "type": "keystone",
+      "verified": false
+    },
+    {
+      "id": "phase-rush",
+      "name": {
+        "ar": "اندفاع مُغير العاصفة",
+        "en": "Phase Rush"
+      },
+      "path": "Sorcery",
+      "source": "seed",
+      "type": "keystone",
+      "verified": false
+    },
+    {
+      "id": "first-strike",
+      "name": {
+        "ar": "الضربة الأولى",
+        "en": "First Strike"
+      },
+      "path": "Sorcery",
+      "source": "seed",
+      "type": "keystone",
+      "verified": false
+    },
+    {
+      "id": "ice-overlord",
+      "name": {
+        "ar": "سيد الجليد",
+        "en": "Ice Overlord"
+      },
+      "path": "Resolve",
+      "source": "seed",
+      "type": "keystone",
+      "verified": false
+    },
+    {
+      "id": "cheap-shot",
+      "name": {
+        "ar": "تصرف رخيص",
+        "en": "Cheap Shot"
+      },
+      "path": "Domination",
+      "source": "seed",
+      "type": "minor",
+      "verified": false
+    },
+    {
+      "id": "sudden-impact",
+      "name": {
+        "ar": "الصدمة المفاجئة",
+        "en": "Sudden Impact"
+      },
+      "path": "Domination",
+      "source": "seed",
+      "type": "minor",
+      "verified": false
+    },
+    {
+      "id": "empowered-attack",
+      "name": {
+        "ar": "هجوم معزز",
+        "en": "Empowered Attack"
+      },
+      "path": "Domination",
+      "source": "seed",
+      "type": "minor",
+      "verified": false
+    },
+    {
+      "id": "chain-assault",
+      "name": {
+        "ar": "هجوم متسلسل",
+        "en": "Chain Assault"
+      },
+      "path": "Domination",
+      "source": "seed",
+      "type": "minor",
+      "verified": false
+    },
+    {
+      "id": "tyrant",
+      "name": {
+        "ar": "الطاغية",
+        "en": "Tyrant"
+      },
+      "path": "Domination",
+      "source": "seed",
+      "type": "minor",
+      "verified": false
+    },
+    {
+      "id": "hubris",
+      "name": {
+        "ar": "الغرور",
+        "en": "Hubris"
+      },
+      "path": "Domination",
+      "source": "seed",
+      "type": "minor",
+      "verified": false
+    },
+    {
+      "id": "eyeball-collector",
+      "name": {
+        "ar": "تذكارات مروّعة",
+        "en": "Eyeball Collection"
+      },
+      "path": "Domination",
+      "source": "seed",
+      "type": "minor",
+      "verified": false
+    },
+    {
+      "id": "relentless-hunter",
+      "name": {
+        "ar": "الصياد الجبار",
+        "en": "Relentless Hunter"
+      },
+      "path": "Domination",
+      "source": "seed",
+      "type": "minor",
+      "verified": false
+    },
+    {
+      "id": "zombie-ward",
+      "name": {
+        "ar": "كاشف الأعماق",
+        "en": "Zombie Ward"
+      },
+      "path": "Domination",
+      "source": "seed",
+      "type": "minor",
+      "verified": false
+    },
+    {
+      "id": "brutal",
+      "name": {
+        "ar": "وحشي",
+        "en": "Brutal"
+      },
+      "path": "Precision",
+      "source": "seed",
+      "type": "minor",
+      "verified": false
+    },
+    {
+      "id": "triumph",
+      "name": {
+        "ar": "الانتصار",
+        "en": "Triumph"
+      },
+      "path": "Precision",
+      "source": "seed",
+      "type": "minor",
+      "verified": false
+    },
+    {
+      "id": "battle-zeal",
+      "name": {
+        "ar": "حماس القتال",
+        "en": "Battle Zeal"
+      },
+      "path": "Precision",
+      "source": "seed",
+      "type": "minor",
+      "verified": false
+    },
+    {
+      "id": "last-stand",
+      "name": {
+        "ar": "الصمود الأخير",
+        "en": "Last Stand"
+      },
+      "path": "Precision",
+      "source": "seed",
+      "type": "minor",
+      "verified": false
+    },
+    {
+      "id": "cut-down",
+      "name": {
+        "ar": "القاطع",
+        "en": "Cut Down"
+      },
+      "path": "Precision",
+      "source": "seed",
+      "type": "minor",
+      "verified": false
+    },
+    {
+      "id": "coup-de-grace",
+      "name": {
+        "ar": "رصاصة الرحمة",
+        "en": "Coup de Grace"
+      },
+      "path": "Precision",
+      "source": "seed",
+      "type": "minor",
+      "verified": false
+    },
+    {
+      "id": "legend-alacrity",
+      "name": {
+        "ar": "الأسطورة: الهمة",
+        "en": "Legend: Alacrity"
+      },
+      "path": "Precision",
+      "source": "seed",
+      "type": "minor",
+      "verified": false
+    },
+    {
+      "id": "legend-haste",
+      "name": {
+        "ar": "الأسطورة: العجلة",
+        "en": "Legend: Haste"
+      },
+      "path": "Precision",
+      "source": "seed",
+      "type": "minor",
+      "verified": false
+    },
+    {
+      "id": "legend-bloodline",
+      "name": {
+        "ar": "الأسطورة: السلالة",
+        "en": "Legend: Bloodline"
+      },
+      "path": "Precision",
+      "source": "seed",
+      "type": "minor",
+      "verified": false
+    },
+    {
+      "id": "demolish",
+      "name": {
+        "ar": "الهدم",
+        "en": "Demolish"
+      },
+      "path": "Resolve",
+      "source": "seed",
+      "type": "minor",
+      "verified": false
+    },
+    {
+      "id": "font-of-life",
+      "name": {
+        "ar": "بئر الحياة",
+        "en": "Font of Life"
+      },
+      "path": "Resolve",
+      "source": "seed",
+      "type": "minor",
+      "verified": false
+    },
+    {
+      "id": "courage-of-the-colossus",
+      "name": {
+        "ar": "شجاعة العملاق",
+        "en": "Courage of the Colossus"
+      },
+      "path": "Resolve",
+      "source": "seed",
+      "type": "minor",
+      "verified": false
+    },
+    {
+      "id": "unshakeable",
+      "name": {
+        "ar": "الراسخ",
+        "en": "Unshakeable"
+      },
+      "path": "Resolve",
+      "source": "seed",
+      "type": "minor",
+      "verified": false
+    },
+    {
+      "id": "second-wind",
+      "name": {
+        "ar": "النوبة الثانية",
+        "en": "Second Wind"
+      },
+      "path": "Resolve",
+      "source": "seed",
+      "type": "minor",
+      "verified": false
+    },
+    {
+      "id": "nullifying-orb",
+      "name": {
+        "ar": "كرة الإبطال",
+        "en": "Nullifying Orb"
+      },
+      "path": "Resolve",
+      "source": "seed",
+      "type": "minor",
+      "verified": false
+    },
+    {
+      "id": "bone-plating",
+      "name": {
+        "ar": "تصفيح العظام",
+        "en": "Bone Plating"
+      },
+      "path": "Resolve",
+      "source": "seed",
+      "type": "minor",
+      "verified": false
+    },
+    {
+      "id": "overgrowth",
+      "name": {
+        "ar": "النمو الزائد",
+        "en": "Overgrowth"
+      },
+      "path": "Resolve",
+      "source": "seed",
+      "type": "minor",
+      "verified": false
+    },
+    {
+      "id": "revitalize",
+      "name": {
+        "ar": "تجديد الحيوية",
+        "en": "Revitalize"
+      },
+      "path": "Resolve",
+      "source": "seed",
+      "type": "minor",
+      "verified": false
+    },
+    {
+      "id": "perseverance",
+      "name": {
+        "ar": "المثابرة",
+        "en": "Perseverance"
+      },
+      "path": "Resolve",
+      "source": "seed",
+      "type": "minor",
+      "verified": false
+    },
+    {
+      "id": "axiom-arcanist",
+      "name": {
+        "ar": "سحر الأسرار المبدئي",
+        "en": "Axiom Arcanist"
+      },
+      "path": "Sorcery",
+      "source": "seed",
+      "type": "minor",
+      "verified": false
+    },
+    {
+      "id": "manaflow-band",
+      "name": {
+        "ar": "حزام تدفق المانا",
+        "en": "Manaflow Band"
+      },
+      "path": "Sorcery",
+      "source": "seed",
+      "type": "minor",
+      "verified": false
+    },
+    {
+      "id": "botanist",
+      "name": {
+        "ar": "عالم النبات",
+        "en": "Botanist"
+      },
+      "path": "Sorcery",
+      "source": "seed",
+      "type": "minor",
+      "verified": false
+    },
+    {
+      "id": "hexflash",
+      "name": {
+        "ar": "وميض الهيكستيك",
+        "en": "Hexflash"
+      },
+      "path": "Sorcery",
+      "source": "seed",
+      "type": "minor",
+      "verified": false
+    },
+    {
+      "id": "transcendence",
+      "name": {
+        "ar": "التسامي",
+        "en": "Transcendence"
+      },
+      "path": "Sorcery",
+      "source": "seed",
+      "type": "minor",
+      "verified": false
+    },
+    {
+      "id": "celerity",
+      "name": {
+        "ar": "السرعة",
+        "en": "Celerity"
+      },
+      "path": "Sorcery",
+      "source": "seed",
+      "type": "minor",
+      "verified": false
+    },
+    {
+      "id": "absolute-focus",
+      "name": {
+        "ar": "التركيز المطلق",
+        "en": "Absolute Focus"
+      },
+      "path": "Sorcery",
+      "source": "seed",
+      "type": "minor",
+      "verified": false
+    },
+    {
+      "id": "scorch",
+      "name": {
+        "ar": "الإحراق",
+        "en": "Scorch"
+      },
+      "path": "Sorcery",
+      "source": "seed",
+      "type": "minor",
+      "verified": false
+    },
+    {
+      "id": "nimbus-cloak",
+      "name": {
+        "ar": "عباءة السحاب القاتم",
+        "en": "Nimbus Cloak"
+      },
+      "path": "Sorcery",
+      "source": "seed",
+      "type": "minor",
+      "verified": false
+    },
+    {
+      "id": "gathering-storm",
+      "name": {
+        "ar": "بوادر العاصفة",
+        "en": "Gathering Storm"
+      },
+      "path": "Sorcery",
+      "source": "seed",
+      "type": "minor",
+      "verified": false
+    },
+    {
+      "id": "ixtali-seedjar",
+      "name": {
+        "ar": "جرة بذور إكستال",
+        "en": "Ixtali Seedjar"
+      },
+      "path": "Sorcery",
+      "source": "seed",
+      "type": "minor",
+      "verified": false
+    }
+  ]
+}

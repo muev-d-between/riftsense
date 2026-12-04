@@ -1,0 +1,37 @@
+{
+  "id": "yasuo",
+  "patch": "7.2d",
+  "role": "mid",
+  "synergy": [
+    {
+      "id": "malphite",
+      "rating": 2
+    },
+    {
+      "id": "amumu",
+      "rating": 1
+    }
+  ],
+  "vs": [
+    {
+      "id": "ahri",
+      "rating": 1
+    },
+    {
+      "id": "vex",
+      "rating": -2
+    },
+    {
+      "id": "annie",
+      "rating": -1
+    },
+    {
+      "id": "zed",
+      "rating": 0
+    },
+    {
+      "id": "lux",
+      "rating": 1
+    }
+  ]
+}

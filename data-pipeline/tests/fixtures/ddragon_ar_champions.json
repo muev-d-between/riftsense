@@ -1,0 +1,720 @@
+{
+  "data": {
+    "Aatrox": {
+      "id": "Aatrox",
+      "name": "آتروكس",
+      "title": "نصل الداركن"
+    },
+    "Ahri": {
+      "id": "Ahri",
+      "name": "آري",
+      "title": "الثعلبة ذات التسعة ذيول"
+    },
+    "Akali": {
+      "id": "Akali",
+      "name": "أكالي",
+      "title": "القاتلة المارقة"
+    },
+    "Akshan": {
+      "id": "Akshan",
+      "name": "أكشان",
+      "title": "الحارس المارق"
+    },
+    "Alistar": {
+      "id": "Alistar",
+      "name": "أليستار",
+      "title": "المينوتور"
+    },
+    "Ambessa": {
+      "id": "Ambessa",
+      "name": "أمبيسا",
+      "title": "سيدة الحرب"
+    },
+    "Amumu": {
+      "id": "Amumu",
+      "name": "أمومو",
+      "title": "المومياء الحزينة"
+    },
+    "Annie": {
+      "id": "Annie",
+      "name": "آني",
+      "title": "طفلة الظلام"
+    },
+    "Ashe": {
+      "id": "Ashe",
+      "name": "آش",
+      "title": "رامية الصقيع"
+    },
+    "AurelionSol": {
+      "id": "AurelionSol",
+      "name": "أوريليون سول",
+      "title": "طارق النجم"
+    },
+    "Aurora": {
+      "id": "Aurora",
+      "name": "أورورا",
+      "title": "الساحرة بين العوالم"
+    },
+    "Bard": {
+      "id": "Bard",
+      "name": "بارد",
+      "title": "الناظر الهائم"
+    },
+    "Blitzcrank": {
+      "id": "Blitzcrank",
+      "name": "بليتزكرانك",
+      "title": "الغولم البخاري العظيم"
+    },
+    "Brand": {
+      "id": "Brand",
+      "name": "براند",
+      "title": "الانتقام الملتهب"
+    },
+    "Braum": {
+      "id": "Braum",
+      "name": "بروم",
+      "title": "قلب الفريليورد"
+    },
+    "Caitlyn": {
+      "id": "Caitlyn",
+      "name": "كايتلين",
+      "title": "مأمورة بيلتوفر"
+    },
+    "Camille": {
+      "id": "Camille",
+      "name": "كاميل",
+      "title": "ظل الفولاذ"
+    },
+    "Chogath": {
+      "id": "Chogath",
+      "name": "تشوغاث",
+      "title": "رعب الفويد"
+    },
+    "Corki": {
+      "id": "Corki",
+      "name": "كوركي",
+      "title": "المدفعي الجسور"
+    },
+    "Darius": {
+      "id": "Darius",
+      "name": "داريوس",
+      "title": "يد نوكسوس"
+    },
+    "Diana": {
+      "id": "Diana",
+      "name": "ديانا",
+      "title": "احتقار القمر"
+    },
+    "DrMundo": {
+      "id": "DrMundo",
+      "name": "د. موندو",
+      "title": "مجنون زون"
+    },
+    "Draven": {
+      "id": "Draven",
+      "name": "درايفن",
+      "title": "الجلاد المجيد"
+    },
+    "Ekko": {
+      "id": "Ekko",
+      "name": "إيكو",
+      "title": "الفتى الذي فتت الزمن"
+    },
+    "Evelynn": {
+      "id": "Evelynn",
+      "name": "إيفلين",
+      "title": "حضن الآلام"
+    },
+    "Ezreal": {
+      "id": "Ezreal",
+      "name": "إزريال",
+      "title": "المستكشف الضال"
+    },
+    "Fiddlesticks": {
+      "id": "Fiddlesticks",
+      "name": "فيدل ستيكس",
+      "title": "الخوف القديم"
+    },
+    "Fiora": {
+      "id": "Fiora",
+      "name": "فيورا",
+      "title": "المبارزة المهيبة"
+    },
+    "Fizz": {
+      "id": "Fizz",
+      "name": "فيز",
+      "title": "مخادع الأمواج"
+    },
+    "Galio": {
+      "id": "Galio",
+      "name": "غاليو",
+      "title": "العملاق"
+    },
+    "Garen": {
+      "id": "Garen",
+      "name": "غارين",
+      "title": "جبروت ديماسيا"
+    },
+    "Gnar": {
+      "id": "Gnar",
+      "name": "غنار",
+      "title": "الحلقة المفقودة"
+    },
+    "Gragas": {
+      "id": "Gragas",
+      "name": "غراغاس",
+      "title": "محرض الغوغاء"
+    },
+    "Graves": {
+      "id": "Graves",
+      "name": "غرايفز",
+      "title": "الخارج عن القانون"
+    },
+    "Gwen": {
+      "id": "Gwen",
+      "name": "غوين",
+      "title": "الخيّاطة المبجلة"
+    },
+    "Hecarim": {
+      "id": "Hecarim",
+      "name": "هيكاريم",
+      "title": "شبح الحرب"
+    },
+    "Heimerdinger": {
+      "id": "Heimerdinger",
+      "name": "هايمردينغر",
+      "title": "المخترع الموقر"
+    },
+    "Hwei": {
+      "id": "Hwei",
+      "name": "هواي",
+      "title": "صاحب الرؤية"
+    },
+    "Irelia": {
+      "id": "Irelia",
+      "name": "إيريليا",
+      "title": "راقصة النصل"
+    },
+    "Janna": {
+      "id": "Janna",
+      "name": "جانا",
+      "title": "غضب العاصفة"
+    },
+    "JarvanIV": {
+      "id": "JarvanIV",
+      "name": "جارفان الرابع",
+      "title": "نموذج ديماسيا"
+    },
+    "Jax": {
+      "id": "Jax",
+      "name": "جاكس",
+      "title": "سيد الأسلحة الأعطم"
+    },
+    "Jayce": {
+      "id": "Jayce",
+      "name": "جايس",
+      "title": "المدافع عن الغد"
+    },
+    "Jhin": {
+      "id": "Jhin",
+      "name": "جين",
+      "title": "المبدع"
+    },
+    "Jinx": {
+      "id": "Jinx",
+      "name": "جينكس",
+      "title": "المدفع المنفلت"
+    },
+    "KSante": {
+      "id": "KSante",
+      "name": "كاسانتي",
+      "title": "شموخ نازومة"
+    },
+    "Kaisa": {
+      "id": "Kaisa",
+      "name": "كايسا",
+      "title": "ابنة الفويد"
+    },
+    "Kalista": {
+      "id": "Kalista",
+      "name": "كاليستا",
+      "title": "رمح الانتقام"
+    },
+    "Karma": {
+      "id": "Karma",
+      "name": "كارما",
+      "title": "المستنيرة"
+    },
+    "Kassadin": {
+      "id": "Kassadin",
+      "name": "كاسادين",
+      "title": "سائر الفويد"
+    },
+    "Katarina": {
+      "id": "Katarina",
+      "name": "كاتارينا",
+      "title": "النصل المشؤوم"
+    },
+    "Kayle": {
+      "id": "Kayle",
+      "name": "كايل",
+      "title": "المستقيمة"
+    },
+    "Kayn": {
+      "id": "Kayn",
+      "name": "كاين",
+      "title": "حاصد الظل"
+    },
+    "Kennen": {
+      "id": "Kennen",
+      "name": "كينين",
+      "title": "قلب العاصفة"
+    },
+    "Khazix": {
+      "id": "Khazix",
+      "name": "كازيكس",
+      "title": "ناهب الفويد"
+    },
+    "Kindred": {
+      "id": "Kindred",
+      "name": "كيندريد",
+      "title": "الصيادان الخالدان"
+    },
+    "KogMaw": {
+      "id": "KogMaw",
+      "name": "كوغ ماو",
+      "title": "فم الهاوية"
+    },
+    "LeeSin": {
+      "id": "LeeSin",
+      "name": "لي سين",
+      "title": "الراهب الأعمى"
+    },
+    "Leona": {
+      "id": "Leona",
+      "name": "ليونا",
+      "title": "الفجر المشع"
+    },
+    "Lillia": {
+      "id": "Lillia",
+      "name": "ليليا",
+      "title": "الزهرة الخجولة"
+    },
+    "Lissandra": {
+      "id": "Lissandra",
+      "name": "ليساندرا",
+      "title": "مشعوذة الجليد"
+    },
+    "Lucian": {
+      "id": "Lucian",
+      "name": "لوشيان",
+      "title": "المطهر"
+    },
+    "Lulu": {
+      "id": "Lulu",
+      "name": "لولو",
+      "title": "ساحرة المخلوقات الجنية"
+    },
+    "Lux": {
+      "id": "Lux",
+      "name": "لكس",
+      "title": "سيدة السطوع"
+    },
+    "Malphite": {
+      "id": "Malphite",
+      "name": "مالفايت",
+      "title": "شظية المونوليث"
+    },
+    "Maokai": {
+      "id": "Maokai",
+      "name": "ماوكاي",
+      "title": "الشجرة المتلوية"
+    },
+    "MasterYi": {
+      "id": "MasterYi",
+      "name": "ماستر يي",
+      "title": "سياف الووجو"
+    },
+    "Mel": {
+      "id": "Mel",
+      "name": "ميل",
+      "title": "انعكاس الروح"
+    },
+    "Milio": {
+      "id": "Milio",
+      "name": "ميليو",
+      "title": "الشعلة اللطيفة"
+    },
+    "MissFortune": {
+      "id": "MissFortune",
+      "name": "ميس فورتشن",
+      "title": "صيادة الجوائز"
+    },
+    "MonkeyKing": {
+      "id": "MonkeyKing",
+      "name": "ووكونغ",
+      "title": "ملك القرود"
+    },
+    "Mordekaiser": {
+      "id": "Mordekaiser",
+      "name": "مورديكايزر",
+      "title": "شبح الحديد العائد"
+    },
+    "Morgana": {
+      "id": "Morgana",
+      "name": "مورغانا",
+      "title": "الهاوية"
+    },
+    "Nami": {
+      "id": "Nami",
+      "name": "نامي",
+      "title": "مناجية الأمواج"
+    },
+    "Nasus": {
+      "id": "Nasus",
+      "name": "ناسوس",
+      "title": "خازن الرمال"
+    },
+    "Nautilus": {
+      "id": "Nautilus",
+      "name": "نوتيلوس",
+      "title": "عملاق الأعماق"
+    },
+    "Nidalee": {
+      "id": "Nidalee",
+      "name": "نيدالي",
+      "title": "الصيادة الوحشية"
+    },
+    "Nilah": {
+      "id": "Nilah",
+      "name": "نيلا",
+      "title": "متعة بلا حدود"
+    },
+    "Nocturne": {
+      "id": "Nocturne",
+      "name": "نوكتورن",
+      "title": "الكابوس الأبدي"
+    },
+    "Nunu": {
+      "id": "Nunu",
+      "name": "نونو وويلامب",
+      "title": "الفتى ووحش ثلجه"
+    },
+    "Olaf": {
+      "id": "Olaf",
+      "name": "أولاف",
+      "title": "الجامح"
+    },
+    "Orianna": {
+      "id": "Orianna",
+      "name": "أوريانا",
+      "title": "سيدة الساعات"
+    },
+    "Ornn": {
+      "id": "Ornn",
+      "name": "أورن",
+      "title": "النار تحت الجبل"
+    },
+    "Pantheon": {
+      "id": "Pantheon",
+      "name": "بانثيون",
+      "title": "الرمح المضاد للكسر"
+    },
+    "Poppy": {
+      "id": "Poppy",
+      "name": "بوبي",
+      "title": "حافظة المطرقة"
+    },
+    "Pyke": {
+      "id": "Pyke",
+      "name": "بايك",
+      "title": "سفاح ميناء الدم"
+    },
+    "Rakan": {
+      "id": "Rakan",
+      "name": "راكان",
+      "title": "الفاتن"
+    },
+    "Rammus": {
+      "id": "Rammus",
+      "name": "راموس",
+      "title": "المدرع"
+    },
+    "RekSai": {
+      "id": "RekSai",
+      "name": "ريكساي",
+      "title": "منقبة الفويد"
+    },
+    "Rell": {
+      "id": "Rell",
+      "name": "ريل",
+      "title": "العذراء الحديدية"
+    },
+    "Renekton": {
+      "id": "Renekton",
+      "name": "رينيكتون",
+      "title": "جزار الرمال"
+    },
+    "Rengar": {
+      "id": "Rengar",
+      "name": "رينغار",
+      "title": "مطارد الشموخ"
+    },
+    "Riven": {
+      "id": "Riven",
+      "name": "ريفين",
+      "title": "المنفى"
+    },
+    "Rumble": {
+      "id": "Rumble",
+      "name": "رامبل",
+      "title": "الخطر الميكانيكي"
+    },
+    "Ryze": {
+      "id": "Ryze",
+      "name": "رايز",
+      "title": "الساحر"
+    },
+    "Samira": {
+      "id": "Samira",
+      "name": "سميرة",
+      "title": "وردة الصحراء"
+    },
+    "Senna": {
+      "id": "Senna",
+      "name": "سينا",
+      "title": "المخلّص"
+    },
+    "Seraphine": {
+      "id": "Seraphine",
+      "name": "سيرافين",
+      "title": "المغنية الحالمة"
+    },
+    "Sett": {
+      "id": "Sett",
+      "name": "سيت",
+      "title": "الزعيم"
+    },
+    "Shen": {
+      "id": "Shen",
+      "name": "شين",
+      "title": "عين الغسق"
+    },
+    "Shyvana": {
+      "id": "Shyvana",
+      "name": "شيفانا",
+      "title": "نصف التنينة"
+    },
+    "Singed": {
+      "id": "Singed",
+      "name": "سينجد",
+      "title": "الكيميائي المجنون"
+    },
+    "Sion": {
+      "id": "Sion",
+      "name": "سايون",
+      "title": "عملاق الموتى الأحياء"
+    },
+    "Sivir": {
+      "id": "Sivir",
+      "name": "سيفير",
+      "title": "سيدة المعارك"
+    },
+    "Skarner": {
+      "id": "Skarner",
+      "name": "سكارنر",
+      "title": "المتسيد الأزلي"
+    },
+    "Smolder": {
+      "id": "Smolder",
+      "name": "سمولدر",
+      "title": "التنين الناري الصغير"
+    },
+    "Sona": {
+      "id": "Sona",
+      "name": "سونا",
+      "title": "خبيرة الأوتار"
+    },
+    "Soraka": {
+      "id": "Soraka",
+      "name": "سوراكا",
+      "title": "طفلة النجم"
+    },
+    "Swain": {
+      "id": "Swain",
+      "name": "سواين",
+      "title": "جنرال نوكسوس العظيم"
+    },
+    "Sylas": {
+      "id": "Sylas",
+      "name": "سايلاس",
+      "title": "منزوع القيود"
+    },
+    "Syndra": {
+      "id": "Syndra",
+      "name": "سيندرا",
+      "title": "حاكمة الظلام"
+    },
+    "Taliyah": {
+      "id": "Taliyah",
+      "name": "تاليا",
+      "title": "حائكة الصخر"
+    },
+    "Talon": {
+      "id": "Talon",
+      "name": "تالون",
+      "title": "ظل النصل"
+    },
+    "Teemo": {
+      "id": "Teemo",
+      "name": "تيمو",
+      "title": "الكشاف الرشيق"
+    },
+    "Thresh": {
+      "id": "Thresh",
+      "name": "ثريش",
+      "title": "مأمور السلسلة"
+    },
+    "Tristana": {
+      "id": "Tristana",
+      "name": "تريستانا",
+      "title": "مدفعية اليوردل"
+    },
+    "Tryndamere": {
+      "id": "Tryndamere",
+      "name": "تريندامير",
+      "title": "الملك البربري"
+    },
+    "TwistedFate": {
+      "id": "TwistedFate",
+      "name": "تويستد فايت",
+      "title": "سيد أوراق اللعب"
+    },
+    "Twitch": {
+      "id": "Twitch",
+      "name": "تويتش",
+      "title": "فأر الطاعون"
+    },
+    "Urgot": {
+      "id": "Urgot",
+      "name": "أورغوت",
+      "title": "المدرع"
+    },
+    "Varus": {
+      "id": "Varus",
+      "name": "فاروس",
+      "title": "سهم الانتقام"
+    },
+    "Vayne": {
+      "id": "Vayne",
+      "name": "فاين",
+      "title": "صيادة الليل"
+    },
+    "Veigar": {
+      "id": "Veigar",
+      "name": "فيغار",
+      "title": "سيد الشر القزم"
+    },
+    "Velkoz": {
+      "id": "Velkoz",
+      "name": "فيلكوز",
+      "title": "عين الفويد"
+    },
+    "Vex": {
+      "id": "Vex",
+      "name": "فيكس",
+      "title": "المتشائمة"
+    },
+    "Vi": {
+      "id": "Vi",
+      "name": "فاي",
+      "title": "شرطية بيلتوفر"
+    },
+    "Viego": {
+      "id": "Viego",
+      "name": "فييغو",
+      "title": "الملك المحطّم"
+    },
+    "Viktor": {
+      "id": "Viktor",
+      "name": "فيكتور",
+      "title": "مبعوث الآركين"
+    },
+    "Vladimir": {
+      "id": "Vladimir",
+      "name": "فلاديمير",
+      "title": "الحاصد القرمزي"
+    },
+    "Volibear": {
+      "id": "Volibear",
+      "name": "فوليبير",
+      "title": "عاصفة بلا هوادة"
+    },
+    "Warwick": {
+      "id": "Warwick",
+      "name": "وارويك",
+      "title": "غضب زون المتحرر"
+    },
+    "Xayah": {
+      "id": "Xayah",
+      "name": "زايا",
+      "title": "المتمردة"
+    },
+    "XinZhao": {
+      "id": "XinZhao",
+      "name": "شين جاو",
+      "title": "سينيشل ديماسيا"
+    },
+    "Yasuo": {
+      "id": "Yasuo",
+      "name": "ياسو",
+      "title": "فاقد الغفران"
+    },
+    "Yone": {
+      "id": "Yone",
+      "name": "يوني",
+      "title": "خالد الذكرى"
+    },
+    "Yunara": {
+      "id": "Yunara",
+      "name": "يونارا",
+      "title": "الإيمان الراسخ"
+    },
+    "Yuumi": {
+      "id": "Yuumi",
+      "name": "يومي",
+      "title": "القطة السحرية"
+    },
+    "Zed": {
+      "id": "Zed",
+      "name": "زيد",
+      "title": "سيد الظلال"
+    },
+    "Zeri": {
+      "id": "Zeri",
+      "name": "زيري",
+      "title": "شرارة زون"
+    },
+    "Ziggs": {
+      "id": "Ziggs",
+      "name": "زيغز",
+      "title": "خبير متفجرات الهيكستيك"
+    },
+    "Zilean": {
+      "id": "Zilean",
+      "name": "زيليان",
+      "title": "حافظ الزمن"
+    },
+    "Zoe": {
+      "id": "Zoe",
+      "name": "زوي",
+      "title": "هيئة الغسق"
+    },
+    "Zyra": {
+      "id": "Zyra",
+      "name": "زايرا",
+      "title": "قيام الأشواك"
+    }
+  },
+  "version": "16.23.1"
+}

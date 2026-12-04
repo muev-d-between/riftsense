@@ -1,0 +1,46 @@
+{
+  "id": "thresh",
+  "items": {
+    "boots": "ionian-boots-of-lucidity",
+    "core": [
+      "locket-of-the-iron-solari",
+      "zekes-convergence",
+      "knights-vow"
+    ],
+    "enchant": "",
+    "situational": [
+      "redemption",
+      "mikaels-blessing",
+      "thornmail"
+    ]
+  },
+  "patch": "7.2d",
+  "role": "support",
+  "runes": {
+    "keystone": "guardian",
+    "secondary": [
+      "font-of-life",
+      "bone-plating",
+      "overgrowth",
+      "hexflash"
+    ]
+  },
+  "skillOrder": {
+    "first3": [
+      "Q",
+      "E",
+      "W"
+    ],
+    "max": [
+      "Q",
+      "E",
+      "W"
+    ]
+  },
+  "source": "seed",
+  "spells": [
+    "flash",
+    "exhaust"
+  ],
+  "verified": false
+}

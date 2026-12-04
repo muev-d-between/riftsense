@@ -1,0 +1,44 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://riftsense.example/schemas/items.schema.json",
+  "title": "RiftSense items snapshot",
+  "type": "object",
+  "required": ["patch", "items"],
+  "additionalProperties": false,
+  "properties": {
+    "patch": { "type": "string", "minLength": 1 },
+    "items": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/item" }
+    }
+  },
+  "$defs": {
+    "item": {
+      "type": "object",
+      "required": ["id", "name", "verified", "source"],
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+        },
+        "name": { "$ref": "#/$defs/localizedName" },
+        "image": {
+          "type": "string",
+          "pattern": "^items/[a-z0-9]+(?:-[a-z0-9]+)*\\.(webp|png)$"
+        },
+        "verified": { "type": "boolean" },
+        "source": { "type": "string", "minLength": 1 }
+      }
+    },
+    "localizedName": {
+      "type": "object",
+      "required": ["en", "ar"],
+      "additionalProperties": false,
+      "properties": {
+        "en": { "type": "string", "minLength": 1 },
+        "ar": { "type": "string", "minLength": 1 }
+      }
+    }
+  }
+}

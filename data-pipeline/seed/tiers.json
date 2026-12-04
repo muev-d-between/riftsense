@@ -1,0 +1,94 @@
+{
+  "tiers": [
+    {
+      "patch": "7.2d",
+      "role": "baron",
+      "source": "seed",
+      "tiers": {
+        "A": [],
+        "B": [],
+        "C": [],
+        "D": [],
+        "S": [
+          "garen"
+        ],
+        "S+": []
+      },
+      "verified": false
+    },
+    {
+      "patch": "7.2d",
+      "role": "jungle",
+      "source": "seed",
+      "tiers": {
+        "A": [
+          "amumu"
+        ],
+        "B": [],
+        "C": [],
+        "D": [],
+        "S": [
+          "lee-sin"
+        ],
+        "S+": []
+      },
+      "verified": false
+    },
+    {
+      "patch": "7.2d",
+      "role": "mid",
+      "source": "seed",
+      "tiers": {
+        "A": [
+          "lux"
+        ],
+        "B": [],
+        "C": [],
+        "D": [],
+        "S": [
+          "yasuo"
+        ],
+        "S+": [
+          "ahri"
+        ]
+      },
+      "verified": false
+    },
+    {
+      "patch": "7.2d",
+      "role": "dragon",
+      "source": "seed",
+      "tiers": {
+        "A": [],
+        "B": [],
+        "C": [],
+        "D": [],
+        "S": [],
+        "S+": [
+          "jinx"
+        ]
+      },
+      "verified": false
+    },
+    {
+      "patch": "7.2d",
+      "role": "support",
+      "source": "seed",
+      "tiers": {
+        "A": [
+          "amumu"
+        ],
+        "B": [],
+        "C": [],
+        "D": [],
+        "S": [
+          "lux"
+        ],
+        "S+": [
+          "thresh"
+        ]
+      },
+      "verified": false
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "id": "amumu",
+  "items": {
+    "boots": "plated-steelcaps",
+    "core": [
+      "sunfire-aegis",
+      "thornmail",
+      "abyssal-mask"
+    ],
+    "enchant": "",
+    "situational": [
+      "frozen-heart",
+      "force-of-nature",
+      "randuins-omen"
+    ]
+  },
+  "patch": "7.2d",
+  "role": "jungle",
+  "runes": {
+    "keystone": "conqueror",
+    "secondary": [
+      "triumph",
+      "legend-haste",
+      "last-stand",
+      "bone-plating"
+    ]
+  },
+  "skillOrder": {
+    "first3": [
+      "Q",
+      "E",
+      "W"
+    ],
+    "max": [
+      "Q",
+      "E",
+      "W"
+    ]
+  },
+  "source": "seed",
+  "spells": [
+    "flash",
+    "smite"
+  ],
+  "verified": false
+}

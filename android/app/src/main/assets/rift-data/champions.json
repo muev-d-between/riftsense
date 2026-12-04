@@ -1,0 +1,2757 @@
+{
+  "champions": [
+    {
+      "aliases": [
+        "aatrox"
+      ],
+      "arabicName": "آتروكس",
+      "classes": [
+        "fighter"
+      ],
+      "id": "aatrox",
+      "image": "champions/aatrox.webp",
+      "name": "Aatrox",
+      "roles": [
+        "baron",
+        "jungle"
+      ],
+      "source": "seed",
+      "verified": false
+    },
+    {
+      "aliases": [
+        "ahri"
+      ],
+      "arabicName": "آري",
+      "classes": [
+        "mage",
+        "assassin"
+      ],
+      "id": "ahri",
+      "image": "champions/ahri.webp",
+      "name": "Ahri",
+      "roles": [
+        "mid"
+      ],
+      "source": "seed",
+      "tags": {
+        "cc": 2,
+        "damage": "AP",
+        "engage": 1,
+        "frontline": 0,
+        "healing": 0,
+        "mobility": 3,
+        "peel": 0,
+        "range": "ranged",
+        "scaling": "mid",
+        "tankiness": 0,
+        "waveclear": 3
+      },
+      "verified": false
+    },
+    {
+      "aliases": [
+        "akali"
+      ],
+      "arabicName": "أكالي",
+      "classes": [
+        "assassin"
+      ],
+      "id": "akali",
+      "image": "champions/akali.webp",
+      "name": "Akali",
+      "roles": [
+        "baron",
+        "mid"
+      ],
+      "source": "seed",
+      "verified": false
+    },
+    {
+      "aliases": [
+        "akshan"
+      ],
+      "arabicName": "أكشان",
+      "classes": [
+        "marksman",
+        "assassin"
+      ],
+      "id": "akshan",
+      "image": "champions/akshan.webp",
+      "name": "Akshan",
+      "roles": [
+        "mid"
+      ],
+      "source": "seed",
+      "verified": false
+    },
+    {
+      "aliases": [
+        "alistar"
+      ],
+      "arabicName": "أليستار",
+      "classes": [
+        "tank",
+        "support"
+      ],
+      "id": "alistar",
+      "image": "champions/alistar.webp",
+      "name": "Alistar",
+      "roles": [
+        "support"
+      ],
+      "source": "seed",
+      "verified": false
+    },
+    {
+      "aliases": [
+        "ambessa"
+      ],
+      "arabicName": "أمبيسا",
+      "classes": [
+        "fighter",
+        "assassin"
+      ],
+      "id": "ambessa",
+      "image": "champions/ambessa.webp",
+      "name": "Ambessa",
+      "roles": [
+        "baron",
+        "jungle"
+      ],
+      "source": "seed",
+      "verified": false
+    },
+    {
+      "aliases": [
+        "amumu"
+      ],
+      "arabicName": "أمومو",
+      "classes": [
+        "tank",
+        "support"
+      ],
+      "id": "amumu",
+      "image": "champions/amumu.webp",
+      "name": "Amumu",
+      "roles": [
+        "jungle",
+        "support"
+      ],
+      "source": "seed",
+      "tags": {
+        "cc": 3,
+        "damage": "AP",
+        "engage": 3,
+        "frontline": 2,
+        "healing": 0,
+        "mobility": 1,
+        "peel": 2,
+        "range": "melee",
+        "scaling": "late",
+        "tankiness": 3,
+        "waveclear": 2
+      },
+      "verified": false
+    },
+    {
+      "aliases": [
+        "annie"
+      ],
+      "arabicName": "آني",
+      "classes": [
+        "mage",
+        "support"
+      ],
+      "id": "annie",
+      "image": "champions/annie.webp",
+      "name": "Annie",
+      "roles": [
+        "mid"
+      ],
+      "source": "seed",
+      "verified": false
+    },
+    {
+      "aliases": [
+        "ashe"
+      ],
+      "arabicName": "آش",
+      "classes": [
+        "marksman",
+        "support"
+      ],
+      "id": "ashe",
+      "image": "champions/ashe.webp",
+      "name": "Ashe",
+      "roles": [
+        "dragon"
+      ],
+      "source": "seed",
+      "verified": false
+    },
+    {
+      "aliases": [
+        "aurelion-sol",
+        "aurelion sol",
+        "aurelionsol",
+        "asol"
+      ],
+      "arabicName": "أوريليون سول",
+      "classes": [
+        "mage"
+      ],
+      "id": "aurelion-sol",
+      "image": "champions/aurelion-sol.webp",
+      "name": "Aurelion Sol",
+      "roles": [
+        "mid"
+      ],
+      "source": "seed",
+      "verified": false
+    },
+    {
+      "aliases": [
+        "aurora"
+      ],
+      "arabicName": "أورورا",
+      "classes": [
+        "mage",
+        "assassin"
+      ],
+      "id": "aurora",
+      "image": "champions/aurora.webp",
+      "name": "Aurora",
+      "roles": [
+        "baron",
+        "mid"
+      ],
+      "source": "seed",
+      "verified": false
+    },
+    {
+      "aliases": [
+        "bard"
+      ],
+      "arabicName": "بارد",
+      "classes": [
+        "support",
+        "mage"
+      ],
+      "id": "bard",
+      "image": "champions/bard.webp",
+      "name": "Bard",
+      "roles": [
+        "support"
+      ],
+      "source": "seed",
+      "verified": false
+    },
+    {
+      "aliases": [
+        "blitzcrank"
+      ],
+      "arabicName": "بليتزكرانك",
+      "classes": [
+        "tank",
+        "support"
+      ],
+      "id": "blitzcrank",
+      "image": "champions/blitzcrank.webp",
+      "name": "Blitzcrank",
+      "roles": [
+        "support"
+      ],
+      "source": "seed",
+      "verified": false
+    },
+    {
+      "aliases": [
+        "brand"
+      ],
+      "arabicName": "براند",
+      "classes": [
+        "mage",
+        "support"
+      ],
+      "id": "brand",
+      "image": "champions/brand.webp",
+      "name": "Brand",
+      "roles": [
+        "mid",
+        "support"
+      ],
+      "source": "seed",
+      "verified": false
+    },
+    {
+      "aliases": [
+        "braum"
+      ],
+      "arabicName": "بروم",
+      "classes": [
+        "tank",
+        "support"
+      ],
+      "id": "braum",
+      "image": "champions/braum.webp",
+      "name": "Braum",
+      "roles": [
+        "support"
+      ],
+      "source": "seed",
+      "verified": false
+    },
+    {
+      "aliases": [
+        "caitlyn"
+      ],
+      "arabicName": "كايتلين",
+      "classes": [
+        "marksman"
+      ],
+      "id": "caitlyn",
+      "image": "champions/caitlyn.webp",
+      "name": "Caitlyn",
+      "roles": [
+        "dragon"
+      ],
+      "source": "seed",
+      "verified": false
+    },
+    {
+      "aliases": [
+        "camille"
+      ],
+      "arabicName": "كاميل",
+      "classes": [
+        "fighter",
+        "assassin"
+      ],
+      "id": "camille",
+      "image": "champions/camille.webp",
+      "name": "Camille",
+      "roles": [
+        "baron",
+        "jungle"
+      ],
+      "source": "seed",
+      "verified": false
+    },
+    {
+      "aliases": [
+        "chogath",
+        "cho'gath"
+      ],
+      "arabicName": "تشوغاث",
+      "classes": [
+        "tank",
+        "mage"
+      ],
+      "id": "chogath",
+      "image": "champions/chogath.webp",
+      "name": "Cho'Gath",
+      "roles": [
+        "baron",
+        "jungle"
+      ],
+      "source": "seed",
+      "verified": false
+    },
+    {
+      "aliases": [
+        "corki"
+      ],
+      "arabicName": "كوركي",
+      "classes": [
+        "marksman",
+        "mage"
+      ],
+      "id": "corki",
+      "image": "champions/corki.webp",
+      "name": "Corki",
+      "roles": [
+        "mid",
+        "dragon"
+      ],
+      "source": "seed",
+      "verified": false
+    },
+    {
+      "aliases": [
+        "darius"
+      ],
+      "arabicName": "داريوس",
+      "classes": [
+        "fighter",
+        "tank"
+      ],
+      "id": "darius",
+      "image": "champions/darius.webp",
+      "name": "Darius",
+      "roles": [
+        "baron",
+        "jungle"
+      ],
+      "source": "seed",
+      "verified": false
+    },
+    {
+      "aliases": [
+        "diana"
+      ],
+      "arabicName": "ديانا",
+      "classes": [
+        "fighter",
+        "assassin"
+      ],
+      "id": "diana",
+      "image": "champions/diana.webp",
+      "name": "Diana",
+      "roles": [
+        "jungle",
+        "mid"
+      ],
+      "source": "seed",
+      "verified": false
+    },
+    {
+      "aliases": [
+        "dr-mundo",
+        "dr. mundo",
+        "drmundo",
+        "mundo"
+      ],
+      "arabicName": "د. موندو",
+      "classes": [
+        "tank",
+        "fighter"
+      ],
+      "id": "dr-mundo",
+      "image": "champions/dr-mundo.webp",
+      "name": "Dr. Mundo",
+      "roles": [
+        "baron",
+        "jungle"
+      ],
+      "source": "seed",
+      "verified": false
+    },
+    {
+      "aliases": [
+        "draven"
+      ],
+      "arabicName": "درايفن",
+      "classes": [
+        "marksman"
+      ],
+      "id": "draven",
+      "image": "champions/draven.webp",
+      "name": "Draven",
+      "roles": [
+        "dragon"
+      ],
+      "source": "seed",
+      "verified": false
+    },
+    {
+      "aliases": [
+        "ekko"
+      ],
+      "arabicName": "إيكو",
+      "classes": [
+        "assassin",
+        "mage"
+      ],
+      "id": "ekko",
+      "image": "champions/ekko.webp",
+      "name": "Ekko",
+      "roles": [
+        "jungle",
+        "mid"
+      ],
+      "source": "seed",
+      "verified": false
+    },
+    {
+      "aliases": [
+        "evelynn"
+      ],
+      "arabicName": "إيفلين",
+      "classes": [
+        "assassin",
+        "mage"
+      ],
+      "id": "evelynn",
+      "image": "champions/evelynn.webp",
+      "name": "Evelynn",
+      "roles": [
+        "jungle"
+      ],
+      "source": "seed",
+      "verified": false
+    },
+    {
+      "aliases": [
+        "ezreal"
+      ],
+      "arabicName": "إزريال",
+      "classes": [
+        "marksman",
+        "mage"
+      ],
+      "id": "ezreal",
+      "image": "champions/ezreal.webp",
+      "name": "Ezreal",
+      "roles": [
+        "dragon"
+      ],
+      "source": "seed",
+      "verified": false
+    },
+    {
+      "aliases": [
+        "fiddlesticks"
+      ],
+      "arabicName": "فيدل ستيكس",
+      "classes": [
+        "mage",
+        "support"
+      ],
+      "id": "fiddlesticks",
+      "image": "champions/fiddlesticks.webp",
+      "name": "Fiddlesticks",
+      "roles": [
+        "jungle"
+      ],
+      "source": "seed",
+      "verified": false
+    },
+    {
+      "aliases": [
+        "fiora"
+      ],
+      "arabicName": "فيورا",
+      "classes": [
+        "fighter",
+        "assassin"
+      ],
+      "id": "fiora",
+      "image": "champions/fiora.webp",
+      "name": "Fiora",
+      "roles": [
+        "baron"
+      ],
+      "source": "seed",
+      "verified": false
+    },
+    {
+      "aliases": [
+        "fizz"
+      ],
+      "arabicName": "فيز",
+      "classes": [
+        "assassin",
+        "fighter"
+      ],
+      "id": "fizz",
+      "image": "champions/fizz.webp",
+      "name": "Fizz",
+      "roles": [
+        "jungle",
+        "mid"
+      ],
+      "source": "seed",
+      "verified": false
+    },
+    {
+      "aliases": [
+        "galio"
+      ],
+      "arabicName": "غاليو",
+      "classes": [
+        "tank",
+        "mage"
+      ],
+      "id": "galio",
+      "image": "champions/galio.webp",
+      "name": "Galio",
+      "roles": [
+        "mid",
+        "support"
+      ],
+      "source": "seed",
+      "verified": false
+    },
+    {
+      "aliases": [
+        "garen"
+      ],
+      "arabicName": "غارين",
+      "classes": [
+        "fighter",
+        "tank"
+      ],
+      "id": "garen",
+      "image": "champions/garen.webp",
+      "name": "Garen",
+      "roles": [
+        "baron"
+      ],
+      "source": "seed",
+      "tags": {
+        "cc": 1,
+        "damage": "AD",
+        "engage": 1,
+        "frontline": 2,
+        "healing": 1,
+        "mobility": 1,
+        "peel": 0,
+        "range": "melee",
+        "scaling": "mid",
+        "tankiness": 2,
+        "waveclear": 2
+      },
+      "verified": false
+    },
+    {
+      "aliases": [
+        "gnar"
+      ],
+      "arabicName": "غنار",
+      "classes": [
+        "fighter",
+        "tank"
+      ],
+      "id": "gnar",
+      "image": "champions/gnar.webp",
+      "name": "Gnar",
+      "roles": [
+        "baron"
+      ],
+      "source": "seed",
+      "verified": false
+    },
+    {
+      "aliases": [
+        "gragas"
+      ],
+      "arabicName": "غراغاس",
+      "classes": [
+        "fighter",
+        "mage"
+      ],
+      "id": "gragas",
+      "image": "champions/gragas.webp",
+      "name": "Gragas",
+      "roles": [
+        "baron",
+        "jungle"
+      ],
+      "source": "seed",
+      "verified": false
+    },
+    {
+      "aliases": [
+        "graves"
+      ],
+      "arabicName": "غرايفز",
+      "classes": [
+        "marksman"
+      ],
+      "id": "graves",
+      "image": "champions/graves.webp",
+      "name": "Graves",
+      "roles": [
+        "jungle"
+      ],
+      "source": "seed",
+      "verified": false
+    },
+    {
+      "aliases": [
+        "gwen"
+      ],
+      "arabicName": "غوين",
+      "classes": [
+        "fighter"
+      ],
+      "id": "gwen",
+      "image": "champions/gwen.webp",
+      "name": "Gwen",
+      "roles": [
+        "baron",
+        "jungle"
+      ],
+      "source": "seed",
+      "verified": false
+    },
+    {
+      "aliases": [
+        "hecarim"
+      ],
+      "arabicName": "هيكاريم",
+      "classes": [
+        "fighter",
+        "tank"
+      ],
+      "id": "hecarim",
+      "image": "champions/hecarim.webp",
+      "name": "Hecarim",
+      "roles": [
+        "jungle"
+      ],
+      "source": "seed",
+      "verified": false
+    },
+    {
+      "aliases": [
+        "heimerdinger"
+      ],
+      "arabicName": "هايمردينغر",
+      "classes": [
+        "mage",
+        "support"
+      ],
+      "id": "heimerdinger",
+      "image": "champions/heimerdinger.webp",
+      "name": "Heimerdinger",
+      "roles": [
+        "mid"
+      ],
+      "source": "seed",
+      "verified": false
+    },
+    {
+      "aliases": [
+        "hwei"
+      ],
+      "arabicName": "هواي",
+      "classes": [
+        "mage",
+        "support"
+      ],
+      "id": "hwei",
+      "image": "champions/hwei.webp",
+      "name": "Hwei",
+      "roles": [
+        "mid",
+        "support"
+      ],
+      "source": "seed",
+      "verified": false
+    },
+    {
+      "aliases": [
+        "irelia"
+      ],
+      "arabicName": "إيريليا",
+      "classes": [
+        "fighter",
+        "assassin"
+      ],
+      "id": "irelia",
+      "image": "champions/irelia.webp",
+      "name": "Irelia",
+      "roles": [
+        "baron",
+        "mid"
+      ],
+      "source": "seed",
+      "verified": false
+    },
+    {
+      "aliases": [
+        "janna"
+      ],
+      "arabicName": "جانا",
+      "classes": [
+        "support",
+        "mage"
+      ],
+      "id": "janna",
+      "image": "champions/janna.webp",
+      "name": "Janna",
+      "roles": [
+        "support"
+      ],
+      "source": "seed",
+      "verified": false
+    },
+    {
+      "aliases": [
+        "jarvan-iv",
+        "jarvan iv",
+        "jarvaniv",
+        "j4",
+        "jarvan"
+      ],
+      "arabicName": "جارفان الرابع",
+      "classes": [
+        "fighter",
+        "tank"
+      ],
+      "id": "jarvan-iv",
+      "image": "champions/jarvan-iv.webp",
+      "name": "Jarvan IV",
+      "roles": [
+        "baron",
+        "jungle"
+      ],
+      "source": "seed",
+      "verified": false
+    },
+    {
+      "aliases": [
+        "jax"
+      ],
+      "arabicName": "جاكس",
+      "classes": [
+        "fighter"
+      ],
+      "id": "jax",
+      "image": "champions/jax.webp",
+      "name": "Jax",
+      "roles": [
+        "baron",
+        "jungle"
+      ],
+      "source": "seed",
+      "verified": false
+    },
+    {
+      "aliases": [
+        "jayce"
+      ],
+      "arabicName": "جايس",
+      "classes": [
+        "fighter",
+        "marksman"
+      ],
+      "id": "jayce",
+      "image": "champions/jayce.webp",
+      "name": "Jayce",
+      "roles": [
+        "baron",
+        "mid"
+      ],
+      "source": "seed",
+      "verified": false
+    },
+    {
+      "aliases": [
+        "jhin"
+      ],
+      "arabicName": "جين",
+      "classes": [
+        "marksman",
+        "mage"
+      ],
+      "id": "jhin",
+      "image": "champions/jhin.webp",
+      "name": "Jhin",
+      "roles": [
+        "dragon"
+      ],
+      "source": "seed",
+      "verified": false
+    },
+    {
+      "aliases": [
+        "jinx"
+      ],
+      "arabicName": "جينكس",
+      "classes": [
+        "marksman"
+      ],
+      "id": "jinx",
+      "image": "champions/jinx.webp",
+      "name": "Jinx",
+      "roles": [
+        "dragon"
+      ],
+      "source": "seed",
+      "tags": {
+        "cc": 2,
+        "damage": "AD",
+        "engage": 0,
+        "frontline": 0,
+        "healing": 0,
+        "mobility": 1,
+        "peel": 1,
+        "range": "ranged",
+        "scaling": "late",
+        "tankiness": 0,
+        "waveclear": 3
+      },
+      "verified": false
+    },
+    {
+      "aliases": [
+        "k-sante",
+        "k'sante",
+        "ksante"
+      ],
+      "arabicName": "كاسانتي",
+      "classes": [
+        "tank",
+        "fighter"
+      ],
+      "id": "k-sante",
+      "image": "champions/k-sante.webp",
+      "name": "K'Sante",
+      "roles": [
+        "baron"
+      ],
+      "source": "seed",
+      "verified": false
+    },
+    {
+      "aliases": [
+        "kaisa",
+        "kai'sa"
+      ],
+      "arabicName": "كايسا",
+      "classes": [
+        "marksman",
+        "mage"
+      ],
+      "id": "kaisa",
+      "image": "champions/kaisa.webp",
+      "name": "Kai'Sa",
+      "roles": [
+        "dragon"
+      ],
+      "source": "seed",
+      "verified": false
+    },
+    {
+      "aliases": [
+        "kalista"
+      ],
+      "arabicName": "كاليستا",
+      "classes": [
+        "marksman"
+      ],
+      "id": "kalista",
+      "image": "champions/kalista.webp",
+      "name": "Kalista",
+      "roles": [
+        "dragon"
+      ],
+      "source": "seed",
+      "verified": false
+    },
+    {
+      "aliases": [
+        "karma"
+      ],
+      "arabicName": "كارما",
+      "classes": [
+        "mage",
+        "support"
+      ],
+      "id": "karma",
+      "image": "champions/karma.webp",
+      "name": "Karma",
+      "roles": [
+        "mid",
+        "support"
+      ],
+      "source": "seed",
+      "verified": false
+    },
+    {
+      "aliases": [
+        "kassadin"
+      ],
+      "arabicName": "كاسادين",
+      "classes": [
+        "assassin",
+        "mage"
+      ],
+      "id": "kassadin",
+      "image": "champions/kassadin.webp",
+      "name": "Kassadin",
+      "roles": [
+        "mid"
+      ],
+      "source": "seed",
+      "verified": false
+    },
+    {
+      "aliases": [
+        "katarina"
+      ],
+      "arabicName": "كاتارينا",
+      "classes": [
+        "assassin",
+        "mage"
+      ],
+      "id": "katarina",
+      "image": "champions/katarina.webp",
+      "name": "Katarina",
+      "roles": [
+        "mid"
+      ],
+      "source": "seed",
+      "verified": false
+    },
+    {
+      "aliases": [
+        "kayle"
+      ],
+      "arabicName": "كايل",
+      "classes": [
+        "marksman",
+        "mage"
+      ],
+      "id": "kayle",
+      "image": "champions/kayle.webp",
+      "name": "Kayle",
+      "roles": [
+        "baron",
+        "mid"
+      ],
+      "source": "seed",
+      "verified": false
+    },
+    {
+      "aliases": [
+        "kayn"
+      ],
+      "arabicName": "كاين",
+      "classes": [
+        "fighter",
+        "assassin"
+      ],
+      "id": "kayn",
+      "image": "champions/kayn.webp",
+      "name": "Kayn",
+      "roles": [
+        "jungle"
+      ],
+      "source": "seed",
+      "verified": false
+    },
+    {
+      "aliases": [
+        "kennen"
+      ],
+      "arabicName": "كينين",
+      "classes": [
+        "mage"
+      ],
+      "id": "kennen",
+      "image": "champions/kennen.webp",
+      "name": "Kennen",
+      "roles": [
+        "baron",
+        "mid"
+      ],
+      "source": "seed",
+      "verified": false
+    },
+    {
+      "aliases": [
+        "khazix",
+        "kha'zix"
+      ],
+      "arabicName": "كازيكس",
+      "classes": [
+        "assassin"
+      ],
+      "id": "khazix",
+      "image": "champions/khazix.webp",
+      "name": "Kha'Zix",
+      "roles": [
+        "jungle"
+      ],
+      "source": "seed",
+      "verified": false
+    },
+    {
+      "aliases": [
+        "kindred"
+      ],
+      "arabicName": "كيندريد",
+      "classes": [
+        "marksman"
+      ],
+      "id": "kindred",
+      "image": "champions/kindred.webp",
+      "name": "Kindred",
+      "roles": [
+        "jungle"
+      ],
+      "source": "seed",
+      "verified": false
+    },
+    {
+      "aliases": [
+        "kog-maw",
+        "kog'maw",
+        "kogmaw"
+      ],
+      "arabicName": "كوغ ماو",
+      "classes": [
+        "marksman",
+        "mage"
+      ],
+      "id": "kog-maw",
+      "image": "champions/kog-maw.webp",
+      "name": "Kog'Maw",
+      "roles": [
+        "dragon"
+      ],
+      "source": "seed",
+      "verified": false
+    },
+    {
+      "aliases": [
+        "lee-sin",
+        "lee sin",
+        "leesin"
+      ],
+      "arabicName": "لي سين",
+      "classes": [
+        "fighter",
+        "assassin"
+      ],
+      "id": "lee-sin",
+      "image": "champions/lee-sin.webp",
+      "name": "Lee Sin",
+      "roles": [
+        "jungle"
+      ],
+      "source": "seed",
+      "tags": {
+        "cc": 1,
+        "damage": "AD",
+        "engage": 2,
+        "frontline": 1,
+        "healing": 1,
+        "mobility": 3,
+        "peel": 1,
+        "range": "melee",
+        "scaling": "early",
+        "tankiness": 1,
+        "waveclear": 2
+      },
+      "verified": false
+    },
+    {
+      "aliases": [
+        "leona"
+      ],
+      "arabicName": "ليونا",
+      "classes": [
+        "tank",
+        "support"
+      ],
+      "id": "leona",
+      "image": "champions/leona.webp",
+      "name": "Leona",
+      "roles": [
+        "support"
+      ],
+      "source": "seed",
+      "verified": false
+    },
+    {
+      "aliases": [
+        "lillia"
+      ],
+      "arabicName": "ليليا",
+      "classes": [
+        "fighter",
+        "mage"
+      ],
+      "id": "lillia",
+      "image": "champions/lillia.webp",
+      "name": "Lillia",
+      "roles": [
+        "jungle"
+      ],
+      "source": "seed",
+      "verified": false
+    },
+    {
+      "aliases": [
+        "lissandra"
+      ],
+      "arabicName": "ليساندرا",
+      "classes": [
+        "mage"
+      ],
+      "id": "lissandra",
+      "image": "champions/lissandra.webp",
+      "name": "Lissandra",
+      "roles": [
+        "mid"
+      ],
+      "source": "seed",
+      "verified": false
+    },
+    {
+      "aliases": [
+        "lucian"
+      ],
+      "arabicName": "لوشيان",
+      "classes": [
+        "marksman",
+        "assassin"
+      ],
+      "id": "lucian",
+      "image": "champions/lucian.webp",
+      "name": "Lucian",
+      "roles": [
+        "dragon"
+      ],
+      "source": "seed",
+      "verified": false
+    },
+    {
+      "aliases": [
+        "lulu"
+      ],
+      "arabicName": "لولو",
+      "classes": [
+        "support",
+        "mage"
+      ],
+      "id": "lulu",
+      "image": "champions/lulu.webp",
+      "name": "Lulu",
+      "roles": [
+        "support"
+      ],
+      "source": "seed",
+      "verified": false
+    },
+    {
+      "aliases": [
+        "lux"
+      ],
+      "arabicName": "لكس",
+      "classes": [
+        "mage",
+        "support"
+      ],
+      "id": "lux",
+      "image": "champions/lux.webp",
+      "name": "Lux",
+      "roles": [
+        "mid",
+        "support"
+      ],
+      "source": "seed",
+      "tags": {
+        "cc": 2,
+        "damage": "AP",
+        "engage": 1,
+        "frontline": 0,
+        "healing": 0,
+        "mobility": 1,
+        "peel": 1,
+        "range": "ranged",
+        "scaling": "mid",
+        "tankiness": 0,
+        "waveclear": 3
+      },
+      "verified": false
+    },
+    {
+      "aliases": [
+        "malphite"
+      ],
+      "arabicName": "مالفايت",
+      "classes": [
+        "tank",
+        "mage"
+      ],
+      "id": "malphite",
+      "image": "champions/malphite.webp",
+      "name": "Malphite",
+      "roles": [
+        "baron",
+        "support"
+      ],
+      "source": "seed",
+      "verified": false
+    },
+    {
+      "aliases": [
+        "maokai"
+      ],
+      "arabicName": "ماوكاي",
+      "classes": [
+        "tank",
+        "support"
+      ],
+      "id": "maokai",
+      "image": "champions/maokai.webp",
+      "name": "Maokai",
+      "roles": [
+        "baron",
+        "jungle",
+        "support"
+      ],
+      "source": "seed",
+      "verified": false
+    },
+    {
+      "aliases": [
+        "master-yi",
+        "master yi",
+        "masteryi"
+      ],
+      "arabicName": "ماستر يي",
+      "classes": [
+        "fighter",
+        "assassin"
+      ],
+      "id": "master-yi",
+      "image": "champions/master-yi.webp",
+      "name": "Master Yi",
+      "roles": [
+        "jungle"
+      ],
+      "source": "seed",
+      "verified": false
+    },
+    {
+      "aliases": [
+        "mel"
+      ],
+      "arabicName": "ميل",
+      "classes": [
+        "mage",
+        "support"
+      ],
+      "id": "mel",
+      "image": "champions/mel.webp",
+      "name": "Mel",
+      "roles": [
+        "mid"
+      ],
+      "source": "seed",
+      "verified": false
+    },
+    {
+      "aliases": [
+        "milio"
+      ],
+      "arabicName": "ميليو",
+      "classes": [
+        "support",
+        "mage"
+      ],
+      "id": "milio",
+      "image": "champions/milio.webp",
+      "name": "Milio",
+      "roles": [
+        "support"
+      ],
+      "source": "seed",
+      "verified": false
+    },
+    {
+      "aliases": [
+        "miss-fortune",
+        "miss fortune",
+        "missfortune",
+        "mf"
+      ],
+      "arabicName": "ميس فورتشن",
+      "classes": [
+        "marksman",
+        "mage"
+      ],
+      "id": "miss-fortune",
+      "image": "champions/miss-fortune.webp",
+      "name": "Miss Fortune",
+      "roles": [
+        "dragon"
+      ],
+      "source": "seed",
+      "verified": false
+    },
+    {
+      "aliases": [
+        "monkey-king",
+        "wukong",
+        "monkeyking",
+        "monkey king"
+      ],
+      "arabicName": "ووكونغ",
+      "classes": [
+        "fighter",
+        "tank"
+      ],
+      "id": "monkey-king",
+      "image": "champions/monkey-king.webp",
+      "name": "Wukong",
+      "roles": [
+        "baron",
+        "jungle"
+      ],
+      "source": "seed",
+      "verified": false
+    },
+    {
+      "aliases": [
+        "mordekaiser"
+      ],
+      "arabicName": "مورديكايزر",
+      "classes": [
+        "fighter",
+        "mage"
+      ],
+      "id": "mordekaiser",
+      "image": "champions/mordekaiser.webp",
+      "name": "Mordekaiser",
+      "roles": [
+        "baron"
+      ],
+      "source": "seed",
+      "verified": false
+    },
+    {
+      "aliases": [
+        "morgana"
+      ],
+      "arabicName": "مورغانا",
+      "classes": [
+        "support",
+        "mage"
+      ],
+      "id": "morgana",
+      "image": "champions/morgana.webp",
+      "name": "Morgana",
+      "roles": [
+        "jungle",
+        "mid",
+        "support"
+      ],
+      "source": "seed",
+      "verified": false
+    },
+    {
+      "aliases": [
+        "nami"
+      ],
+      "arabicName": "نامي",
+      "classes": [
+        "support",
+        "mage"
+      ],
+      "id": "nami",
+      "image": "champions/nami.webp",
+      "name": "Nami",
+      "roles": [
+        "support"
+      ],
+      "source": "seed",
+      "verified": false
+    },
+    {
+      "aliases": [
+        "nasus"
+      ],
+      "arabicName": "ناسوس",
+      "classes": [
+        "fighter",
+        "tank"
+      ],
+      "id": "nasus",
+      "image": "champions/nasus.webp",
+      "name": "Nasus",
+      "roles": [
+        "baron"
+      ],
+      "source": "seed",
+      "verified": false
+    },
+    {
+      "aliases": [
+        "nautilus"
+      ],
+      "arabicName": "نوتيلوس",
+      "classes": [
+        "tank",
+        "support"
+      ],
+      "id": "nautilus",
+      "image": "champions/nautilus.webp",
+      "name": "Nautilus",
+      "roles": [
+        "baron",
+        "jungle",
+        "support"
+      ],
+      "source": "seed",
+      "verified": false
+    },
+    {
+      "aliases": [
+        "nidalee"
+      ],
+      "arabicName": "نيدالي",
+      "classes": [
+        "assassin",
+        "mage"
+      ],
+      "id": "nidalee",
+      "image": "champions/nidalee.webp",
+      "name": "Nidalee",
+      "roles": [
+        "baron",
+        "jungle"
+      ],
+      "source": "seed",
+      "verified": false
+    },
+    {
+      "aliases": [
+        "nilah"
+      ],
+      "arabicName": "نيلا",
+      "classes": [
+        "fighter",
+        "assassin"
+      ],
+      "id": "nilah",
+      "image": "champions/nilah.webp",
+      "name": "Nilah",
+      "roles": [
+        "jungle"
+      ],
+      "source": "seed",
+      "verified": false
+    },
+    {
+      "aliases": [
+        "nocturne"
+      ],
+      "arabicName": "نوكتورن",
+      "classes": [
+        "fighter",
+        "assassin"
+      ],
+      "id": "nocturne",
+      "image": "champions/nocturne.webp",
+      "name": "Nocturne",
+      "roles": [
+        "jungle"
+      ],
+      "source": "seed",
+      "verified": false
+    },
+    {
+      "aliases": [
+        "nunu",
+        "nunu & willump",
+        "nunuwillump",
+        "nunu-willump",
+        "nunu and willump"
+      ],
+      "arabicName": "نونو وويلامب",
+      "classes": [
+        "tank",
+        "mage"
+      ],
+      "id": "nunu",
+      "image": "champions/nunu.webp",
+      "name": "Nunu & Willump",
+      "roles": [
+        "jungle"
+      ],
+      "source": "seed",
+      "verified": false
+    },
+    {
+      "aliases": [
+        "olaf"
+      ],
+      "arabicName": "أولاف",
+      "classes": [
+        "fighter",
+        "tank"
+      ],
+      "id": "olaf",
+      "image": "champions/olaf.webp",
+      "name": "Olaf",
+      "roles": [
+        "baron",
+        "jungle"
+      ],
+      "source": "seed",
+      "verified": false
+    },
+    {
+      "aliases": [
+        "orianna"
+      ],
+      "arabicName": "أوريانا",
+      "classes": [
+        "mage",
+        "support"
+      ],
+      "id": "orianna",
+      "image": "champions/orianna.webp",
+      "name": "Orianna",
+      "roles": [
+        "mid"
+      ],
+      "source": "seed",
+      "verified": false
+    },
+    {
+      "aliases": [
+        "ornn"
+      ],
+      "arabicName": "أورن",
+      "classes": [
+        "tank"
+      ],
+      "id": "ornn",
+      "image": "champions/ornn.webp",
+      "name": "Ornn",
+      "roles": [
+        "baron",
+        "support"
+      ],
+      "source": "seed",
+      "verified": false
+    },
+    {
+      "aliases": [
+        "pantheon"
+      ],
+      "arabicName": "بانثيون",
+      "classes": [
+        "fighter",
+        "assassin"
+      ],
+      "id": "pantheon",
+      "image": "champions/pantheon.webp",
+      "name": "Pantheon",
+      "roles": [
+        "baron",
+        "jungle"
+      ],
+      "source": "seed",
+      "verified": false
+    },
+    {
+      "aliases": [
+        "poppy"
+      ],
+      "arabicName": "بوبي",
+      "classes": [
+        "tank",
+        "fighter"
+      ],
+      "id": "poppy",
+      "image": "champions/poppy.webp",
+      "name": "Poppy",
+      "roles": [
+        "baron",
+        "jungle"
+      ],
+      "source": "seed",
+      "verified": false
+    },
+    {
+      "aliases": [
+        "pyke"
+      ],
+      "arabicName": "بايك",
+      "classes": [
+        "support",
+        "assassin"
+      ],
+      "id": "pyke",
+      "image": "champions/pyke.webp",
+      "name": "Pyke",
+      "roles": [
+        "support"
+      ],
+      "source": "seed",
+      "verified": false
+    },
+    {
+      "aliases": [
+        "rakan"
+      ],
+      "arabicName": "راكان",
+      "classes": [
+        "support"
+      ],
+      "id": "rakan",
+      "image": "champions/rakan.webp",
+      "name": "Rakan",
+      "roles": [
+        "support"
+      ],
+      "source": "seed",
+      "verified": false
+    },
+    {
+      "aliases": [
+        "rammus"
+      ],
+      "arabicName": "راموس",
+      "classes": [
+        "tank"
+      ],
+      "id": "rammus",
+      "image": "champions/rammus.webp",
+      "name": "Rammus",
+      "roles": [
+        "jungle"
+      ],
+      "source": "seed",
+      "verified": false
+    },
+    {
+      "aliases": [
+        "rek-sai",
+        "rek'sai",
+        "reksai"
+      ],
+      "arabicName": "ريكساي",
+      "classes": [
+        "fighter",
+        "tank"
+      ],
+      "id": "rek-sai",
+      "image": "champions/rek-sai.webp",
+      "name": "Rek'Sai",
+      "roles": [
+        "baron",
+        "jungle"
+      ],
+      "source": "seed",
+      "verified": false
+    },
+    {
+      "aliases": [
+        "rell"
+      ],
+      "arabicName": "ريل",
+      "classes": [
+        "tank",
+        "support"
+      ],
+      "id": "rell",
+      "image": "champions/rell.webp",
+      "name": "Rell",
+      "roles": [
+        "support"
+      ],
+      "source": "seed",
+      "verified": false
+    },
+    {
+      "aliases": [
+        "renekton"
+      ],
+      "arabicName": "رينيكتون",
+      "classes": [
+        "fighter",
+        "tank"
+      ],
+      "id": "renekton",
+      "image": "champions/renekton.webp",
+      "name": "Renekton",
+      "roles": [
+        "baron"
+      ],
+      "source": "seed",
+      "verified": false
+    },
+    {
+      "aliases": [
+        "rengar"
+      ],
+      "arabicName": "رينغار",
+      "classes": [
+        "assassin",
+        "fighter"
+      ],
+      "id": "rengar",
+      "image": "champions/rengar.webp",
+      "name": "Rengar",
+      "roles": [
+        "jungle"
+      ],
+      "source": "seed",
+      "verified": false
+    },
+    {
+      "aliases": [
+        "riven"
+      ],
+      "arabicName": "ريفين",
+      "classes": [
+        "fighter",
+        "assassin"
+      ],
+      "id": "riven",
+      "image": "champions/riven.webp",
+      "name": "Riven",
+      "roles": [
+        "baron",
+        "jungle"
+      ],
+      "source": "seed",
+      "verified": false
+    },
+    {
+      "aliases": [
+        "rumble"
+      ],
+      "arabicName": "رامبل",
+      "classes": [
+        "fighter",
+        "mage"
+      ],
+      "id": "rumble",
+      "image": "champions/rumble.webp",
+      "name": "Rumble",
+      "roles": [
+        "baron",
+        "mid"
+      ],
+      "source": "seed",
+      "verified": false
+    },
+    {
+      "aliases": [
+        "ryze"
+      ],
+      "arabicName": "رايز",
+      "classes": [
+        "mage"
+      ],
+      "id": "ryze",
+      "image": "champions/ryze.webp",
+      "name": "Ryze",
+      "roles": [
+        "baron",
+        "mid"
+      ],
+      "source": "seed",
+      "verified": false
+    },
+    {
+      "aliases": [
+        "samira"
+      ],
+      "arabicName": "سميرة",
+      "classes": [
+        "marksman",
+        "assassin"
+      ],
+      "id": "samira",
+      "image": "champions/samira.webp",
+      "name": "Samira",
+      "roles": [
+        "dragon"
+      ],
+      "source": "seed",
+      "verified": false
+    },
+    {
+      "aliases": [
+        "senna"
+      ],
+      "arabicName": "سينا",
+      "classes": [
+        "support",
+        "marksman"
+      ],
+      "id": "senna",
+      "image": "champions/senna.webp",
+      "name": "Senna",
+      "roles": [
+        "dragon",
+        "support"
+      ],
+      "source": "seed",
+      "verified": false
+    },
+    {
+      "aliases": [
+        "seraphine"
+      ],
+      "arabicName": "سيرافين",
+      "classes": [
+        "support",
+        "mage"
+      ],
+      "id": "seraphine",
+      "image": "champions/seraphine.webp",
+      "name": "Seraphine",
+      "roles": [
+        "mid",
+        "support"
+      ],
+      "source": "seed",
+      "verified": false
+    },
+    {
+      "aliases": [
+        "sett"
+      ],
+      "arabicName": "سيت",
+      "classes": [
+        "fighter",
+        "tank"
+      ],
+      "id": "sett",
+      "image": "champions/sett.webp",
+      "name": "Sett",
+      "roles": [
+        "baron"
+      ],
+      "source": "seed",
+      "verified": false
+    },
+    {
+      "aliases": [
+        "shen"
+      ],
+      "arabicName": "شين",
+      "classes": [
+        "tank"
+      ],
+      "id": "shen",
+      "image": "champions/shen.webp",
+      "name": "Shen",
+      "roles": [
+        "baron",
+        "jungle"
+      ],
+      "source": "seed",
+      "verified": false
+    },
+    {
+      "aliases": [
+        "shyvana"
+      ],
+      "arabicName": "شيفانا",
+      "classes": [
+        "fighter",
+        "tank"
+      ],
+      "id": "shyvana",
+      "image": "champions/shyvana.webp",
+      "name": "Shyvana",
+      "roles": [
+        "jungle"
+      ],
+      "source": "seed",
+      "verified": false
+    },
+    {
+      "aliases": [
+        "singed"
+      ],
+      "arabicName": "سينجد",
+      "classes": [
+        "tank",
+        "mage"
+      ],
+      "id": "singed",
+      "image": "champions/singed.webp",
+      "name": "Singed",
+      "roles": [
+        "baron"
+      ],
+      "source": "seed",
+      "verified": false
+    },
+    {
+      "aliases": [
+        "sion"
+      ],
+      "arabicName": "سايون",
+      "classes": [
+        "tank",
+        "fighter"
+      ],
+      "id": "sion",
+      "image": "champions/sion.webp",
+      "name": "Sion",
+      "roles": [
+        "baron"
+      ],
+      "source": "seed",
+      "verified": false
+    },
+    {
+      "aliases": [
+        "sivir"
+      ],
+      "arabicName": "سيفير",
+      "classes": [
+        "marksman"
+      ],
+      "id": "sivir",
+      "image": "champions/sivir.webp",
+      "name": "Sivir",
+      "roles": [
+        "dragon"
+      ],
+      "source": "seed",
+      "verified": false
+    },
+    {
+      "aliases": [
+        "skarner"
+      ],
+      "arabicName": "سكارنر",
+      "classes": [
+        "tank",
+        "fighter"
+      ],
+      "id": "skarner",
+      "image": "champions/skarner.webp",
+      "name": "Skarner",
+      "roles": [
+        "baron",
+        "jungle"
+      ],
+      "source": "seed",
+      "verified": false
+    },
+    {
+      "aliases": [
+        "smolder"
+      ],
+      "arabicName": "سمولدر",
+      "classes": [
+        "marksman",
+        "mage"
+      ],
+      "id": "smolder",
+      "image": "champions/smolder.webp",
+      "name": "Smolder",
+      "roles": [
+        "dragon"
+      ],
+      "source": "seed",
+      "verified": false
+    },
+    {
+      "aliases": [
+        "sona"
+      ],
+      "arabicName": "سونا",
+      "classes": [
+        "support",
+        "mage"
+      ],
+      "id": "sona",
+      "image": "champions/sona.webp",
+      "name": "Sona",
+      "roles": [
+        "support"
+      ],
+      "source": "seed",
+      "verified": false
+    },
+    {
+      "aliases": [
+        "soraka"
+      ],
+      "arabicName": "سوراكا",
+      "classes": [
+        "support",
+        "mage"
+      ],
+      "id": "soraka",
+      "image": "champions/soraka.webp",
+      "name": "Soraka",
+      "roles": [
+        "support"
+      ],
+      "source": "seed",
+      "verified": false
+    },
+    {
+      "aliases": [
+        "swain"
+      ],
+      "arabicName": "سواين",
+      "classes": [
+        "mage",
+        "support"
+      ],
+      "id": "swain",
+      "image": "champions/swain.webp",
+      "name": "Swain",
+      "roles": [
+        "baron",
+        "mid",
+        "support"
+      ],
+      "source": "seed",
+      "verified": false
+    },
+    {
+      "aliases": [
+        "sylas"
+      ],
+      "arabicName": "سايلاس",
+      "classes": [
+        "mage",
+        "assassin"
+      ],
+      "id": "sylas",
+      "image": "champions/sylas.webp",
+      "name": "Sylas",
+      "roles": [
+        "baron",
+        "jungle",
+        "mid"
+      ],
+      "source": "seed",
+      "verified": false
+    },
+    {
+      "aliases": [
+        "syndra"
+      ],
+      "arabicName": "سيندرا",
+      "classes": [
+        "mage"
+      ],
+      "id": "syndra",
+      "image": "champions/syndra.webp",
+      "name": "Syndra",
+      "roles": [
+        "mid"
+      ],
+      "source": "seed",
+      "verified": false
+    },
+    {
+      "aliases": [
+        "taliyah"
+      ],
+      "arabicName": "تاليا",
+      "classes": [
+        "mage",
+        "support"
+      ],
+      "id": "taliyah",
+      "image": "champions/taliyah.webp",
+      "name": "Taliyah",
+      "roles": [
+        "jungle",
+        "mid"
+      ],
+      "source": "seed",
+      "verified": false
+    },
+    {
+      "aliases": [
+        "talon"
+      ],
+      "arabicName": "تالون",
+      "classes": [
+        "assassin"
+      ],
+      "id": "talon",
+      "image": "champions/talon.webp",
+      "name": "Talon",
+      "roles": [
+        "jungle",
+        "mid"
+      ],
+      "source": "seed",
+      "verified": false
+    },
+    {
+      "aliases": [
+        "teemo"
+      ],
+      "arabicName": "تيمو",
+      "classes": [
+        "marksman",
+        "mage"
+      ],
+      "id": "teemo",
+      "image": "champions/teemo.webp",
+      "name": "Teemo",
+      "roles": [
+        "baron",
+        "mid"
+      ],
+      "source": "seed",
+      "verified": false
+    },
+    {
+      "aliases": [
+        "thresh"
+      ],
+      "arabicName": "ثريش",
+      "classes": [
+        "support",
+        "tank"
+      ],
+      "id": "thresh",
+      "image": "champions/thresh.webp",
+      "name": "Thresh",
+      "roles": [
+        "support"
+      ],
+      "source": "seed",
+      "tags": {
+        "cc": 3,
+        "damage": "AP",
+        "engage": 2,
+        "frontline": 2,
+        "healing": 0,
+        "mobility": 1,
+        "peel": 3,
+        "range": "ranged",
+        "scaling": "mid",
+        "tankiness": 2,
+        "waveclear": 1
+      },
+      "verified": false
+    },
+    {
+      "aliases": [
+        "tristana"
+      ],
+      "arabicName": "تريستانا",
+      "classes": [
+        "marksman",
+        "assassin"
+      ],
+      "id": "tristana",
+      "image": "champions/tristana.webp",
+      "name": "Tristana",
+      "roles": [
+        "dragon"
+      ],
+      "source": "seed",
+      "verified": false
+    },
+    {
+      "aliases": [
+        "tryndamere"
+      ],
+      "arabicName": "تريندامير",
+      "classes": [
+        "fighter",
+        "assassin"
+      ],
+      "id": "tryndamere",
+      "image": "champions/tryndamere.webp",
+      "name": "Tryndamere",
+      "roles": [
+        "baron",
+        "jungle"
+      ],
+      "source": "seed",
+      "verified": false
+    },
+    {
+      "aliases": [
+        "twisted-fate",
+        "twisted fate",
+        "twistedfate",
+        "tf"
+      ],
+      "arabicName": "تويستد فايت",
+      "classes": [
+        "mage",
+        "marksman"
+      ],
+      "id": "twisted-fate",
+      "image": "champions/twisted-fate.webp",
+      "name": "Twisted Fate",
+      "roles": [
+        "mid"
+      ],
+      "source": "seed",
+      "verified": false
+    },
+    {
+      "aliases": [
+        "twitch"
+      ],
+      "arabicName": "تويتش",
+      "classes": [
+        "marksman",
+        "assassin"
+      ],
+      "id": "twitch",
+      "image": "champions/twitch.webp",
+      "name": "Twitch",
+      "roles": [
+        "dragon"
+      ],
+      "source": "seed",
+      "verified": false
+    },
+    {
+      "aliases": [
+        "urgot"
+      ],
+      "arabicName": "أورغوت",
+      "classes": [
+        "fighter",
+        "tank"
+      ],
+      "id": "urgot",
+      "image": "champions/urgot.webp",
+      "name": "Urgot",
+      "roles": [
+        "baron"
+      ],
+      "source": "seed",
+      "verified": false
+    },
+    {
+      "aliases": [
+        "varus"
+      ],
+      "arabicName": "فاروس",
+      "classes": [
+        "marksman",
+        "mage"
+      ],
+      "id": "varus",
+      "image": "champions/varus.webp",
+      "name": "Varus",
+      "roles": [
+        "dragon"
+      ],
+      "source": "seed",
+      "verified": false
+    },
+    {
+      "aliases": [
+        "vayne"
+      ],
+      "arabicName": "فاين",
+      "classes": [
+        "marksman",
+        "assassin"
+      ],
+      "id": "vayne",
+      "image": "champions/vayne.webp",
+      "name": "Vayne",
+      "roles": [
+        "dragon"
+      ],
+      "source": "seed",
+      "verified": false
+    },
+    {
+      "aliases": [
+        "veigar"
+      ],
+      "arabicName": "فيغار",
+      "classes": [
+        "mage"
+      ],
+      "id": "veigar",
+      "image": "champions/veigar.webp",
+      "name": "Veigar",
+      "roles": [
+        "mid",
+        "support"
+      ],
+      "source": "seed",
+      "verified": false
+    },
+    {
+      "aliases": [
+        "velkoz",
+        "vel'koz"
+      ],
+      "arabicName": "فيلكوز",
+      "classes": [
+        "mage",
+        "support"
+      ],
+      "id": "velkoz",
+      "image": "champions/velkoz.webp",
+      "name": "Vel'Koz",
+      "roles": [
+        "mid",
+        "support"
+      ],
+      "source": "seed",
+      "verified": false
+    },
+    {
+      "aliases": [
+        "vex"
+      ],
+      "arabicName": "فيكس",
+      "classes": [
+        "mage"
+      ],
+      "id": "vex",
+      "image": "champions/vex.webp",
+      "name": "Vex",
+      "roles": [
+        "mid"
+      ],
+      "source": "seed",
+      "verified": false
+    },
+    {
+      "aliases": [
+        "vi"
+      ],
+      "arabicName": "فاي",
+      "classes": [
+        "fighter",
+        "assassin"
+      ],
+      "id": "vi",
+      "image": "champions/vi.webp",
+      "name": "Vi",
+      "roles": [
+        "jungle"
+      ],
+      "source": "seed",
+      "verified": false
+    },
+    {
+      "aliases": [
+        "viego"
+      ],
+      "arabicName": "فييغو",
+      "classes": [
+        "fighter",
+        "assassin"
+      ],
+      "id": "viego",
+      "image": "champions/viego.webp",
+      "name": "Viego",
+      "roles": [
+        "baron",
+        "jungle"
+      ],
+      "source": "seed",
+      "verified": false
+    },
+    {
+      "aliases": [
+        "viktor"
+      ],
+      "arabicName": "فيكتور",
+      "classes": [
+        "mage"
+      ],
+      "id": "viktor",
+      "image": "champions/viktor.webp",
+      "name": "Viktor",
+      "roles": [
+        "mid"
+      ],
+      "source": "seed",
+      "verified": false
+    },
+    {
+      "aliases": [
+        "vladimir"
+      ],
+      "arabicName": "فلاديمير",
+      "classes": [
+        "mage",
+        "fighter"
+      ],
+      "id": "vladimir",
+      "image": "champions/vladimir.webp",
+      "name": "Vladimir",
+      "roles": [
+        "baron",
+        "mid"
+      ],
+      "source": "seed",
+      "verified": false
+    },
+    {
+      "aliases": [
+        "volibear"
+      ],
+      "arabicName": "فوليبير",
+      "classes": [
+        "fighter",
+        "tank"
+      ],
+      "id": "volibear",
+      "image": "champions/volibear.webp",
+      "name": "Volibear",
+      "roles": [
+        "baron",
+        "jungle"
+      ],
+      "source": "seed",
+      "verified": false
+    },
+    {
+      "aliases": [
+        "warwick"
+      ],
+      "arabicName": "وارويك",
+      "classes": [
+        "fighter",
+        "tank"
+      ],
+      "id": "warwick",
+      "image": "champions/warwick.webp",
+      "name": "Warwick",
+      "roles": [
+        "baron",
+        "jungle"
+      ],
+      "source": "seed",
+      "verified": false
+    },
+    {
+      "aliases": [
+        "xayah"
+      ],
+      "arabicName": "زايا",
+      "classes": [
+        "marksman"
+      ],
+      "id": "xayah",
+      "image": "champions/xayah.webp",
+      "name": "Xayah",
+      "roles": [
+        "dragon"
+      ],
+      "source": "seed",
+      "verified": false
+    },
+    {
+      "aliases": [
+        "xin-zhao",
+        "xin zhao",
+        "xinzhao"
+      ],
+      "arabicName": "شين جاو",
+      "classes": [
+        "fighter",
+        "tank"
+      ],
+      "id": "xin-zhao",
+      "image": "champions/xin-zhao.webp",
+      "name": "Xin Zhao",
+      "roles": [
+        "jungle"
+      ],
+      "source": "seed",
+      "verified": false
+    },
+    {
+      "aliases": [
+        "yasuo"
+      ],
+      "arabicName": "ياسو",
+      "classes": [
+        "fighter",
+        "assassin"
+      ],
+      "id": "yasuo",
+      "image": "champions/yasuo.webp",
+      "name": "Yasuo",
+      "roles": [
+        "baron",
+        "mid"
+      ],
+      "source": "seed",
+      "tags": {
+        "cc": 2,
+        "damage": "AD",
+        "engage": 1,
+        "frontline": 0,
+        "healing": 0,
+        "mobility": 3,
+        "peel": 1,
+        "range": "melee",
+        "scaling": "late",
+        "tankiness": 1,
+        "waveclear": 2
+      },
+      "verified": false
+    },
+    {
+      "aliases": [
+        "yone"
+      ],
+      "arabicName": "يوني",
+      "classes": [
+        "fighter",
+        "assassin"
+      ],
+      "id": "yone",
+      "image": "champions/yone.webp",
+      "name": "Yone",
+      "roles": [
+        "baron",
+        "jungle",
+        "mid"
+      ],
+      "source": "seed",
+      "verified": false
+    },
+    {
+      "aliases": [
+        "yunara"
+      ],
+      "arabicName": "يونارا",
+      "classes": [
+        "marksman"
+      ],
+      "id": "yunara",
+      "image": "champions/yunara.webp",
+      "name": "Yunara",
+      "roles": [
+        "dragon"
+      ],
+      "source": "seed",
+      "verified": false
+    },
+    {
+      "aliases": [
+        "yuumi"
+      ],
+      "arabicName": "يومي",
+      "classes": [
+        "support",
+        "mage"
+      ],
+      "id": "yuumi",
+      "image": "champions/yuumi.webp",
+      "name": "Yuumi",
+      "roles": [
+        "support"
+      ],
+      "source": "seed",
+      "verified": false
+    },
+    {
+      "aliases": [
+        "zed"
+      ],
+      "arabicName": "زيد",
+      "classes": [
+        "assassin"
+      ],
+      "id": "zed",
+      "image": "champions/zed.webp",
+      "name": "Zed",
+      "roles": [
+        "jungle",
+        "mid"
+      ],
+      "source": "seed",
+      "verified": false
+    },
+    {
+      "aliases": [
+        "zeri"
+      ],
+      "arabicName": "زيري",
+      "classes": [
+        "marksman"
+      ],
+      "id": "zeri",
+      "image": "champions/zeri.webp",
+      "name": "Zeri",
+      "roles": [
+        "dragon"
+      ],
+      "source": "seed",
+      "verified": false
+    },
+    {
+      "aliases": [
+        "ziggs"
+      ],
+      "arabicName": "زيغز",
+      "classes": [
+        "mage"
+      ],
+      "id": "ziggs",
+      "image": "champions/ziggs.webp",
+      "name": "Ziggs",
+      "roles": [
+        "mid"
+      ],
+      "source": "seed",
+      "verified": false
+    },
+    {
+      "aliases": [
+        "zilean"
+      ],
+      "arabicName": "زيليان",
+      "classes": [
+        "support",
+        "mage"
+      ],
+      "id": "zilean",
+      "image": "champions/zilean.webp",
+      "name": "Zilean",
+      "roles": [
+        "support"
+      ],
+      "source": "seed",
+      "verified": false
+    },
+    {
+      "aliases": [
+        "zoe"
+      ],
+      "arabicName": "زوي",
+      "classes": [
+        "mage"
+      ],
+      "id": "zoe",
+      "image": "champions/zoe.webp",
+      "name": "Zoe",
+      "roles": [
+        "mid"
+      ],
+      "source": "seed",
+      "verified": false
+    },
+    {
+      "aliases": [
+        "zyra"
+      ],
+      "arabicName": "زايرا",
+      "classes": [
+        "mage",
+        "support"
+      ],
+      "id": "zyra",
+      "image": "champions/zyra.webp",
+      "name": "Zyra",
+      "roles": [
+        "mid",
+        "support"
+      ],
+      "source": "seed",
+      "verified": false
+    }
+  ],
+  "patch": "7.2d"
+}

@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://riftsense.example/schemas/ar_names.schema.json",
+  "title": "RiftSense Arabic champion names",
+  "type": "object",
+  "required": ["patch", "names"],
+  "additionalProperties": false,
+  "properties": {
+    "patch": { "type": "string", "minLength": 1 },
+    "names": {
+      "type": "object",
+      "propertyNames": {
+        "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+      },
+      "additionalProperties": { "type": "string", "minLength": 1 }
+    }
+  }
+}

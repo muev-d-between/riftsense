@@ -1,0 +1,108 @@
+{
+  "tags": {
+    "ahri": {
+      "cc": 2,
+      "damage": "AP",
+      "engage": 1,
+      "frontline": 0,
+      "healing": 0,
+      "mobility": 3,
+      "peel": 0,
+      "range": "ranged",
+      "scaling": "mid",
+      "tankiness": 0,
+      "waveclear": 3
+    },
+    "amumu": {
+      "cc": 3,
+      "damage": "AP",
+      "engage": 3,
+      "frontline": 2,
+      "healing": 0,
+      "mobility": 1,
+      "peel": 2,
+      "range": "melee",
+      "scaling": "late",
+      "tankiness": 3,
+      "waveclear": 2
+    },
+    "garen": {
+      "cc": 1,
+      "damage": "AD",
+      "engage": 1,
+      "frontline": 2,
+      "healing": 1,
+      "mobility": 1,
+      "peel": 0,
+      "range": "melee",
+      "scaling": "mid",
+      "tankiness": 2,
+      "waveclear": 2
+    },
+    "jinx": {
+      "cc": 2,
+      "damage": "AD",
+      "engage": 0,
+      "frontline": 0,
+      "healing": 0,
+      "mobility": 1,
+      "peel": 1,
+      "range": "ranged",
+      "scaling": "late",
+      "tankiness": 0,
+      "waveclear": 3
+    },
+    "lee-sin": {
+      "cc": 1,
+      "damage": "AD",
+      "engage": 2,
+      "frontline": 1,
+      "healing": 1,
+      "mobility": 3,
+      "peel": 1,
+      "range": "melee",
+      "scaling": "early",
+      "tankiness": 1,
+      "waveclear": 2
+    },
+    "lux": {
+      "cc": 2,
+      "damage": "AP",
+      "engage": 1,
+      "frontline": 0,
+      "healing": 0,
+      "mobility": 1,
+      "peel": 1,
+      "range": "ranged",
+      "scaling": "mid",
+      "tankiness": 0,
+      "waveclear": 3
+    },
+    "thresh": {
+      "cc": 3,
+      "damage": "AP",
+      "engage": 2,
+      "frontline": 2,
+      "healing": 0,
+      "mobility": 1,
+      "peel": 3,
+      "range": "ranged",
+      "scaling": "mid",
+      "tankiness": 2,
+      "waveclear": 1
+    },
+    "yasuo": {
+      "cc": 2,
+      "damage": "AD",
+      "engage": 1,
+      "frontline": 0,
+      "healing": 0,
+      "mobility": 3,
+      "peel": 1,
+      "range": "melee",
+      "scaling": "late",
+      "tankiness": 1,
+      "waveclear": 2
+    }
+  }
+}

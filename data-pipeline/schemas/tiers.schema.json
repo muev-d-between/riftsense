@@ -1,0 +1,69 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://riftsense.example/schemas/tiers.schema.json",
+  "title": "RiftSense role tier list",
+  "type": "object",
+  "required": [
+    "patch",
+    "role",
+    "tiers"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "patch": {
+      "type": "string",
+      "minLength": 1
+    },
+    "role": {
+      "enum": [
+        "baron",
+        "jungle",
+        "mid",
+        "dragon",
+        "support"
+      ]
+    },
+    "tiers": {
+      "type": "object",
+      "required": [
+        "S+",
+        "S",
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "S+": {
+          "$ref": "#/$defs/championList"
+        },
+        "S": {
+          "$ref": "#/$defs/championList"
+        },
+        "A": {
+          "$ref": "#/$defs/championList"
+        },
+        "B": {
+          "$ref": "#/$defs/championList"
+        },
+        "C": {
+          "$ref": "#/$defs/championList"
+        },
+        "D": {
+          "$ref": "#/$defs/championList"
+        }
+      }
+    }
+  },
+  "$defs": {
+    "championList": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+      }
+    }
+  }
+}

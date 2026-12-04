@@ -1,0 +1,453 @@
+{
+  "builds": [
+    {
+      "id": "ahri",
+      "items": {
+        "boots": "sorcerers-shoes",
+        "core": [
+          "ludens-echo",
+          "rabadons-deathcap",
+          "infinity-orb"
+        ],
+        "enchant": "",
+        "situational": [
+          "zhonyas-hourglass",
+          "morellonomicon"
+        ]
+      },
+      "role": "mid",
+      "runes": {
+        "keystone": "electrocute",
+        "secondary": [
+          "sudden-impact",
+          "eyeball-collector",
+          "relentless-hunter",
+          "brutal"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "E",
+          "W"
+        ],
+        "max": [
+          "Q",
+          "W",
+          "E"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "ignite"
+      ],
+      "verified": false
+    },
+    {
+      "id": "yasuo",
+      "items": {
+        "boots": "gluttonous-greaves",
+        "core": [
+          "immortal-shieldbow",
+          "infinity-edge",
+          "bloodthirster"
+        ],
+        "enchant": "",
+        "situational": [
+          "deaths-dance",
+          "guardian-angel",
+          "wits-end"
+        ]
+      },
+      "role": "mid",
+      "runes": {
+        "keystone": "lethal-tempo",
+        "secondary": [
+          "triumph",
+          "legend-alacrity",
+          "last-stand",
+          "bone-plating"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "E",
+          "W"
+        ],
+        "max": [
+          "Q",
+          "E",
+          "W"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "exhaust"
+      ],
+      "verified": false
+    },
+    {
+      "id": "jinx",
+      "items": {
+        "boots": "berserkers-greaves",
+        "core": [
+          "infinity-edge",
+          "runaans-hurricane",
+          "bloodthirster"
+        ],
+        "enchant": "",
+        "situational": [
+          "guardian-angel",
+          "mortal-reminder",
+          "mercurial-scimitar"
+        ]
+      },
+      "role": "dragon",
+      "runes": {
+        "keystone": "lethal-tempo",
+        "secondary": [
+          "brutal",
+          "legend-alacrity",
+          "cut-down",
+          "bone-plating"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "W",
+          "E"
+        ],
+        "max": [
+          "Q",
+          "W",
+          "E"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "heal"
+      ],
+      "verified": false
+    },
+    {
+      "id": "thresh",
+      "items": {
+        "boots": "ionian-boots-of-lucidity",
+        "core": [
+          "locket-of-the-iron-solari",
+          "zekes-convergence",
+          "knights-vow"
+        ],
+        "enchant": "",
+        "situational": [
+          "redemption",
+          "mikaels-blessing",
+          "thornmail"
+        ]
+      },
+      "role": "support",
+      "runes": {
+        "keystone": "guardian",
+        "secondary": [
+          "font-of-life",
+          "bone-plating",
+          "overgrowth",
+          "hexflash"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "E",
+          "W"
+        ],
+        "max": [
+          "Q",
+          "E",
+          "W"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "exhaust"
+      ],
+      "verified": false
+    },
+    {
+      "id": "lee-sin",
+      "items": {
+        "boots": "gluttonous-greaves",
+        "core": [
+          "trinity-force",
+          "eclipse",
+          "steraks-gage"
+        ],
+        "enchant": "",
+        "situational": [
+          "deaths-dance",
+          "guardian-angel",
+          "maw-of-malmortius"
+        ]
+      },
+      "role": "jungle",
+      "runes": {
+        "keystone": "conqueror",
+        "secondary": [
+          "triumph",
+          "legend-haste",
+          "coup-de-grace",
+          "sudden-impact"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "W",
+          "E"
+        ],
+        "max": [
+          "Q",
+          "W",
+          "E"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "smite"
+      ],
+      "verified": false
+    },
+    {
+      "id": "garen",
+      "items": {
+        "boots": "plated-steelcaps",
+        "core": [
+          "black-cleaver",
+          "stridebreaker",
+          "dead-mans-plate"
+        ],
+        "enchant": "",
+        "situational": [
+          "deaths-dance",
+          "steraks-gage",
+          "force-of-nature"
+        ]
+      },
+      "role": "baron",
+      "runes": {
+        "keystone": "conqueror",
+        "secondary": [
+          "triumph",
+          "legend-haste",
+          "last-stand",
+          "second-wind"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "E",
+          "W"
+        ],
+        "max": [
+          "Q",
+          "E",
+          "W"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "ignite"
+      ],
+      "verified": false
+    },
+    {
+      "id": "lux",
+      "items": {
+        "boots": "sorcerers-shoes",
+        "core": [
+          "ludens-echo",
+          "horizon-focus",
+          "rabadons-deathcap"
+        ],
+        "enchant": "",
+        "situational": [
+          "zhonyas-hourglass",
+          "morellonomicon",
+          "void-staff"
+        ]
+      },
+      "role": "mid",
+      "runes": {
+        "keystone": "first-strike",
+        "secondary": [
+          "axiom-arcanist",
+          "transcendence",
+          "scorch",
+          "cheap-shot"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "E",
+          "W"
+        ],
+        "max": [
+          "Q",
+          "E",
+          "W"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "ignite"
+      ],
+      "verified": false
+    },
+    {
+      "id": "lux",
+      "items": {
+        "boots": "ionian-boots-of-lucidity",
+        "core": [
+          "echoes-of-helia",
+          "staff-of-flowing-water",
+          "imperial-mandate"
+        ],
+        "enchant": "",
+        "situational": [
+          "redemption",
+          "mikaels-blessing",
+          "zhonyas-hourglass"
+        ]
+      },
+      "role": "support",
+      "runes": {
+        "keystone": "aery",
+        "secondary": [
+          "manaflow-band",
+          "transcendence",
+          "scorch",
+          "font-of-life"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "E",
+          "W"
+        ],
+        "max": [
+          "Q",
+          "E",
+          "W"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "exhaust"
+      ],
+      "verified": false
+    },
+    {
+      "id": "amumu",
+      "items": {
+        "boots": "plated-steelcaps",
+        "core": [
+          "sunfire-aegis",
+          "thornmail",
+          "abyssal-mask"
+        ],
+        "enchant": "",
+        "situational": [
+          "frozen-heart",
+          "force-of-nature",
+          "randuins-omen"
+        ]
+      },
+      "role": "jungle",
+      "runes": {
+        "keystone": "conqueror",
+        "secondary": [
+          "triumph",
+          "legend-haste",
+          "last-stand",
+          "bone-plating"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "E",
+          "W"
+        ],
+        "max": [
+          "Q",
+          "E",
+          "W"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "smite"
+      ],
+      "verified": false
+    },
+    {
+      "id": "amumu",
+      "items": {
+        "boots": "ionian-boots-of-lucidity",
+        "core": [
+          "locket-of-the-iron-solari",
+          "zekes-convergence",
+          "abyssal-mask"
+        ],
+        "enchant": "",
+        "situational": [
+          "thornmail",
+          "frozen-heart",
+          "redemption"
+        ]
+      },
+      "role": "support",
+      "runes": {
+        "keystone": "guardian",
+        "secondary": [
+          "font-of-life",
+          "bone-plating",
+          "overgrowth",
+          "hexflash"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "E",
+          "W"
+        ],
+        "max": [
+          "Q",
+          "E",
+          "W"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "ignite"
+      ],
+      "verified": false
+    }
+  ]
+}

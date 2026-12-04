@@ -22,15 +22,21 @@ The bilingual catalog is verified in English, Arabic, RTL, 130% font scale, comp
 
 All 14 catalog goldens are in [`docs/screenshots/p0_5/`](docs/screenshots/p0_5/).
 
+## P1 data preview
+
+The bundled snapshot loads offline with no network or cache:
+
+![Offline data status](docs/screenshots/p1/offline-data-status.png)
+
 ## Project status
 
-**P0.5 — Design system is complete.** The app now has the full Material 3 token foundation, shared components, a debug-only bilingual design catalog, and committed Roborazzi goldens.
+**P1 — Data pipeline is complete.** The app bundles a validated 143-champion snapshot, verifies downloaded snapshots by SHA-256, installs them atomically, and keeps the previous data on any failure. The seed build coverage is intentionally limited and labelled unverified.
 
 | Phase | Scope | Status |
 |---|---|---|
 | P0 | Repository, modules, CI, localization skeleton | Complete |
 | P0.5 | Material 3 design system and design catalog | Complete |
-| P1 | Data pipeline, validation, publishing, bundled snapshot | Planned |
+| P1 | Data pipeline, validation, publishing, bundled snapshot | Complete |
 | P2 | Champions and tier list | Planned |
 | P3 | Draft and adaptive-build engine | Planned |
 | P4 | In-app draft UI | Planned |
@@ -81,6 +87,20 @@ The debug APK is written to `android/app/build/outputs/apk/debug/`. A separate d
 
 When a visual change is intentional, regenerate goldens with `./gradlew recordRoborazziDebug` and review the images before committing.
 
+### Data pipeline
+
+The Python 3.12 pipeline fetches champion identities, merges seed files, validates schemas and sanity rules, and emits a versioned snapshot. It does not scrape fan sites at runtime and the app never calls the upstream sources.
+
+```bash
+cd data-pipeline
+python3 -m pip install -r requirements.txt
+python3 -m unittest discover -s tests -v
+python3 -m riftsense_pipeline build --output dist --assets-dir ../android/app/src/main/assets/rift-data --generated-at 2026-12-04T00:00:00Z
+python3 -m riftsense_pipeline validate --data-dir dist/v1/7.2d
+```
+
+Publishing to GitHub Pages is handled by `.github/workflows/data.yml`; the owner must enable Pages for the `gh-pages` branch.
+
 ### Repository identity
 
 The project is configured for:
@@ -96,7 +116,7 @@ These live in `android/gradle.properties`. They determine the public application
 
 - Application code is licensed under the [MIT License](LICENSE).
 - Community data under `data/` is intended to be licensed under [CC BY-SA 4.0](data/LICENSE).
-- Champion, item, and rune images are not committed to this repository. The P1 pipeline will fetch permitted assets at build or publish time and record their source.
+- Champion, item, and rune images are not committed to this repository. Snapshot image paths are placeholders for a separately published asset payload; no Riot image currently ships.
 - Riot Games' names, characters, and assets remain the property of Riot Games.
 
 ## Contributing

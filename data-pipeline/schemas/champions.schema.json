@@ -1,0 +1,102 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://riftsense.example/schemas/champions.schema.json",
+  "title": "RiftSense champions snapshot",
+  "type": "object",
+  "required": ["patch", "champions"],
+  "additionalProperties": false,
+  "properties": {
+    "patch": { "type": "string", "minLength": 1 },
+    "champions": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/champion" }
+    }
+  },
+  "$defs": {
+    "champion": {
+      "type": "object",
+      "required": [
+        "id",
+        "name",
+        "arabicName",
+        "roles",
+        "classes",
+        "aliases",
+        "image",
+        "verified",
+        "source"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+        },
+        "name": { "type": "string", "minLength": 1 },
+        "arabicName": { "type": "string", "minLength": 1 },
+        "roles": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": { "enum": ["baron", "jungle", "mid", "dragon", "support"] }
+        },
+        "classes": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "enum": ["assassin", "fighter", "mage", "marksman", "support", "tank"]
+          }
+        },
+        "aliases": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": { "type": "string", "minLength": 1 }
+        },
+        "image": {
+          "anyOf": [
+            { "type": "null" },
+            {
+              "type": "string",
+              "pattern": "^champions/[a-z0-9]+(?:-[a-z0-9]+)*\\.webp$"
+            }
+          ]
+        },
+        "verified": { "type": "boolean" },
+        "source": { "type": "string", "minLength": 1 },
+        "tags": { "$ref": "#/$defs/tags" }
+      }
+    },
+    "tags": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "damage",
+        "cc",
+        "frontline",
+        "engage",
+        "peel",
+        "waveclear",
+        "mobility",
+        "range",
+        "scaling",
+        "healing",
+        "tankiness"
+      ],
+      "properties": {
+        "damage": { "enum": ["AP", "AD", "Mixed", "True"] },
+        "cc": { "type": "integer", "minimum": 0, "maximum": 3 },
+        "frontline": { "type": "integer", "minimum": 0, "maximum": 3 },
+        "engage": { "type": "integer", "minimum": 0, "maximum": 3 },
+        "peel": { "type": "integer", "minimum": 0, "maximum": 3 },
+        "waveclear": { "type": "integer", "minimum": 0, "maximum": 3 },
+        "mobility": { "type": "integer", "minimum": 0, "maximum": 3 },
+        "range": { "enum": ["melee", "ranged"] },
+        "scaling": { "enum": ["early", "mid", "late"] },
+        "healing": { "type": "integer", "minimum": 0, "maximum": 3 },
+        "tankiness": { "type": "integer", "minimum": 0, "maximum": 3 }
+      }
+    }
+  }
+}

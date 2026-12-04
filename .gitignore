@@ -28,5 +28,11 @@ keystore.properties
 .DS_Store
 Thumbs.db
 
+# Python pipeline
+__pycache__/
+*.py[cod]
+.pytest_cache/
+data-pipeline/.venv/
+
 # Agent scratch
 .superpowers/

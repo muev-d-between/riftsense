@@ -1,0 +1,110 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://riftsense.example/schemas/build.schema.json",
+  "title": "RiftSense champion build",
+  "type": "object",
+  "required": [
+    "id",
+    "role",
+    "patch",
+    "verified",
+    "source",
+    "runes",
+    "spells",
+    "items",
+    "skillOrder"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+    },
+    "role": { "enum": ["baron", "jungle", "mid", "dragon", "support"] },
+    "patch": { "type": "string", "minLength": 1 },
+    "verified": { "type": "boolean" },
+    "source": { "type": "string", "minLength": 1 },
+    "runes": {
+      "type": "object",
+      "required": ["keystone", "secondary"],
+      "additionalProperties": false,
+      "properties": {
+        "keystone": {
+          "type": "string",
+          "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+        },
+        "secondary": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+          }
+        }
+      }
+    },
+    "spells": {
+      "type": "array",
+      "minItems": 2,
+      "maxItems": 2,
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+      }
+    },
+    "items": {
+      "type": "object",
+      "required": ["core", "boots", "enchant", "situational"],
+      "additionalProperties": false,
+      "properties": {
+        "core": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+          }
+        },
+        "boots": {
+          "type": "string",
+          "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+        },
+        "enchant": {
+          "type": "string",
+          "pattern": "^$|^[a-z0-9]+(?:-[a-z0-9]+)*$"
+        },
+        "situational": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+          }
+        }
+      }
+    },
+    "skillOrder": {
+      "type": "object",
+      "required": ["first3", "max"],
+      "additionalProperties": false,
+      "properties": {
+        "first3": {
+          "type": "array",
+          "minItems": 3,
+          "maxItems": 3,
+          "uniqueItems": true,
+          "items": { "enum": ["Q", "W", "E"] }
+        },
+        "max": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 3,
+          "uniqueItems": true,
+          "items": { "enum": ["Q", "W", "E"] }
+        }
+      }
+    }
+  }
+}

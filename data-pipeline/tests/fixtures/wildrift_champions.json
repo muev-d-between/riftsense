@@ -1,0 +1,2631 @@
+[
+  {
+    "hero_id": 10002,
+    "id": "Aatrox",
+    "is_wr": true,
+    "key": 266,
+    "lanes": [
+      "top",
+      "jungle"
+    ],
+    "name": "Aatrox",
+    "roles": [
+      "fighter"
+    ],
+    "title": "the Darkin Blade"
+  },
+  {
+    "hero_id": 10038,
+    "id": "Ahri",
+    "is_wr": true,
+    "key": 103,
+    "lanes": [
+      "mid"
+    ],
+    "name": "Ahri",
+    "roles": [
+      "mage",
+      "assassin"
+    ],
+    "title": "the Nine-Tailed Fox"
+  },
+  {
+    "hero_id": 10031,
+    "id": "Akali",
+    "is_wr": true,
+    "key": 84,
+    "lanes": [
+      "mid",
+      "top"
+    ],
+    "name": "Akali",
+    "roles": [
+      "assassin"
+    ],
+    "title": "the Rogue Assassin"
+  },
+  {
+    "hero_id": 10100,
+    "id": "Akshan",
+    "is_wr": true,
+    "key": 166,
+    "lanes": [
+      "mid"
+    ],
+    "name": "Akshan",
+    "roles": [
+      "marksman",
+      "assassin"
+    ],
+    "title": "the Rogue Sentinel"
+  },
+  {
+    "hero_id": 10081,
+    "id": "Alistar",
+    "is_wr": true,
+    "key": 12,
+    "lanes": [
+      "support"
+    ],
+    "name": "Alistar",
+    "roles": [
+      "tank",
+      "support"
+    ],
+    "title": "the Minotaur"
+  },
+  {
+    "hero_id": 10082,
+    "id": "Ambessa",
+    "is_wr": true,
+    "key": 799,
+    "lanes": [
+      "top",
+      "jungle"
+    ],
+    "name": "Ambessa",
+    "roles": [
+      "fighter",
+      "assassin"
+    ],
+    "title": "Matriarch of War"
+  },
+  {
+    "hero_id": 10004,
+    "id": "Amumu",
+    "is_wr": true,
+    "key": 32,
+    "lanes": [
+      "jungle"
+    ],
+    "name": "Amumu",
+    "roles": [
+      "tank",
+      "support"
+    ],
+    "title": "the Sad Mummy"
+  },
+  {
+    "hero_id": 0,
+    "id": "Anivia",
+    "is_wr": false,
+    "key": 34,
+    "lanes": [
+      "mid"
+    ],
+    "name": "Anivia",
+    "roles": [
+      "mage"
+    ],
+    "title": "the Cryophoenix"
+  },
+  {
+    "hero_id": 10036,
+    "id": "Annie",
+    "is_wr": true,
+    "key": 1,
+    "lanes": [
+      "mid"
+    ],
+    "name": "Annie",
+    "roles": [
+      "mage",
+      "support"
+    ],
+    "title": "the Dark Child"
+  },
+  {
+    "hero_id": 0,
+    "id": "Aphelios",
+    "is_wr": false,
+    "key": 523,
+    "lanes": [
+      "ad"
+    ],
+    "name": "Aphelios",
+    "roles": [
+      "marksman"
+    ],
+    "title": "the Weapon of the Faithful"
+  },
+  {
+    "hero_id": 10079,
+    "id": "Ashe",
+    "is_wr": true,
+    "key": 22,
+    "lanes": [
+      "ad"
+    ],
+    "name": "Ashe",
+    "roles": [
+      "marksman",
+      "support"
+    ],
+    "title": "the Frost Archer"
+  },
+  {
+    "hero_id": 10023,
+    "id": "AurelionSol",
+    "is_wr": true,
+    "key": 136,
+    "lanes": [
+      "mid"
+    ],
+    "name": "Aurelion Sol",
+    "roles": [
+      "mage"
+    ],
+    "title": "The Star Forger"
+  },
+  {
+    "hero_id": 10085,
+    "id": "Aurora",
+    "is_wr": true,
+    "key": 893,
+    "lanes": [
+      "top",
+      "mid"
+    ],
+    "name": "Aurora",
+    "roles": [
+      "mage",
+      "assassin"
+    ],
+    "title": "the Witch Between Worlds"
+  },
+  {
+    "hero_id": 0,
+    "id": "Azir",
+    "is_wr": false,
+    "key": 268,
+    "lanes": [
+      "mid"
+    ],
+    "name": "Azir",
+    "roles": [
+      "mage",
+      "marksman"
+    ],
+    "title": "the Emperor of the Sands"
+  },
+  {
+    "hero_id": 10105,
+    "id": "Bard",
+    "is_wr": true,
+    "key": 432,
+    "lanes": [
+      "support"
+    ],
+    "name": "Bard",
+    "roles": [
+      "support",
+      "mage"
+    ],
+    "title": "the Wandering Caretaker"
+  },
+  {
+    "hero_id": 0,
+    "id": "Belveth",
+    "is_wr": false,
+    "key": 200,
+    "lanes": [
+      "jungle"
+    ],
+    "name": "Bel'Veth",
+    "roles": [
+      "fighter"
+    ],
+    "title": "the Empress of the Void"
+  },
+  {
+    "hero_id": 10033,
+    "id": "Blitzcrank",
+    "is_wr": true,
+    "key": 53,
+    "lanes": [
+      "support"
+    ],
+    "name": "Blitzcrank",
+    "roles": [
+      "tank",
+      "support"
+    ],
+    "title": "the Great Steam Golem"
+  },
+  {
+    "hero_id": 10119,
+    "id": "Brand",
+    "is_wr": true,
+    "key": 63,
+    "lanes": [
+      "mid",
+      "support"
+    ],
+    "name": "Brand",
+    "roles": [
+      "mage",
+      "support"
+    ],
+    "title": "the Burning Vengeance"
+  },
+  {
+    "hero_id": 10021,
+    "id": "Braum",
+    "is_wr": true,
+    "key": 201,
+    "lanes": [
+      "support"
+    ],
+    "name": "Braum",
+    "roles": [
+      "tank",
+      "support"
+    ],
+    "title": "the Heart of the Freljord"
+  },
+  {
+    "hero_id": 0,
+    "id": "Briar",
+    "is_wr": false,
+    "key": 233,
+    "lanes": [
+      "mid",
+      "jungle"
+    ],
+    "name": "Briar",
+    "roles": [
+      "fighter",
+      "assassin"
+    ],
+    "title": "the Restrained Hunger"
+  },
+  {
+    "hero_id": 10112,
+    "id": "Caitlyn",
+    "is_wr": true,
+    "key": 51,
+    "lanes": [
+      "ad"
+    ],
+    "name": "Caitlyn",
+    "roles": [
+      "marksman"
+    ],
+    "title": "the Sheriff of Piltover"
+  },
+  {
+    "hero_id": 10055,
+    "id": "Camille",
+    "is_wr": true,
+    "key": 164,
+    "lanes": [
+      "top",
+      "jungle"
+    ],
+    "name": "Camille",
+    "roles": [
+      "fighter",
+      "assassin"
+    ],
+    "title": "the Steel Shadow"
+  },
+  {
+    "hero_id": 0,
+    "id": "Cassiopeia",
+    "is_wr": false,
+    "key": 69,
+    "lanes": [
+      "mid",
+      "top"
+    ],
+    "name": "Cassiopeia",
+    "roles": [
+      "mage"
+    ],
+    "title": "the Serpent's Embrace"
+  },
+  {
+    "hero_id": 10088,
+    "id": "Chogath",
+    "is_wr": true,
+    "key": 31,
+    "lanes": [
+      "top",
+      "jungle"
+    ],
+    "name": "Cho'Gath",
+    "roles": [
+      "tank",
+      "mage"
+    ],
+    "title": "the Terror of the Void"
+  },
+  {
+    "hero_id": 10060,
+    "id": "Corki",
+    "is_wr": true,
+    "key": 42,
+    "lanes": [
+      "ad",
+      "mid"
+    ],
+    "name": "Corki",
+    "roles": [
+      "marksman",
+      "mage"
+    ],
+    "title": "the Daring Bombardier"
+  },
+  {
+    "hero_id": 10071,
+    "id": "Darius",
+    "is_wr": true,
+    "key": 122,
+    "lanes": [
+      "top",
+      "jungle"
+    ],
+    "name": "Darius",
+    "roles": [
+      "fighter",
+      "tank"
+    ],
+    "title": "the Hand of Noxus"
+  },
+  {
+    "hero_id": 10013,
+    "id": "Diana",
+    "is_wr": true,
+    "key": 131,
+    "lanes": [
+      "mid",
+      "jungle"
+    ],
+    "name": "Diana",
+    "roles": [
+      "fighter",
+      "assassin"
+    ],
+    "title": "Scorn of the Moon"
+  },
+  {
+    "hero_id": 10077,
+    "id": "Draven",
+    "is_wr": true,
+    "key": 119,
+    "lanes": [
+      "ad"
+    ],
+    "name": "Draven",
+    "roles": [
+      "marksman"
+    ],
+    "title": "the Glorious Executioner"
+  },
+  {
+    "hero_id": 10062,
+    "id": "DrMundo",
+    "is_wr": true,
+    "key": 36,
+    "lanes": [
+      "top",
+      "jungle"
+    ],
+    "name": "Dr. Mundo",
+    "roles": [
+      "tank",
+      "fighter"
+    ],
+    "title": "the Madman of Zaun"
+  },
+  {
+    "hero_id": 10011,
+    "id": "Ekko",
+    "is_wr": true,
+    "key": 245,
+    "lanes": [
+      "mid",
+      "jungle"
+    ],
+    "name": "Ekko",
+    "roles": [
+      "assassin",
+      "mage"
+    ],
+    "title": "the Boy Who Shattered Time"
+  },
+  {
+    "hero_id": 0,
+    "id": "Elise",
+    "is_wr": false,
+    "key": 60,
+    "lanes": [
+      "jungle"
+    ],
+    "name": "Elise",
+    "roles": [
+      "assassin",
+      "mage"
+    ],
+    "title": "the Spider Queen"
+  },
+  {
+    "hero_id": 10029,
+    "id": "Evelynn",
+    "is_wr": true,
+    "key": 28,
+    "lanes": [
+      "jungle"
+    ],
+    "name": "Evelynn",
+    "roles": [
+      "assassin",
+      "mage"
+    ],
+    "title": "Agony's Embrace"
+  },
+  {
+    "hero_id": 10098,
+    "id": "Ezreal",
+    "is_wr": true,
+    "key": 81,
+    "lanes": [
+      "ad"
+    ],
+    "name": "Ezreal",
+    "roles": [
+      "marksman",
+      "mage"
+    ],
+    "title": "the Prodigal Explorer"
+  },
+  {
+    "hero_id": 10133,
+    "id": "Fiddlesticks",
+    "is_wr": true,
+    "key": 9,
+    "lanes": [
+      "jungle"
+    ],
+    "name": "Fiddlesticks",
+    "roles": [
+      "mage",
+      "support"
+    ],
+    "title": "the Ancient Fear"
+  },
+  {
+    "hero_id": 10032,
+    "id": "Fiora",
+    "is_wr": true,
+    "key": 114,
+    "lanes": [
+      "top"
+    ],
+    "name": "Fiora",
+    "roles": [
+      "fighter",
+      "assassin"
+    ],
+    "title": "the Grand Duelist"
+  },
+  {
+    "hero_id": 10086,
+    "id": "Fizz",
+    "is_wr": true,
+    "key": 105,
+    "lanes": [
+      "mid",
+      "jungle"
+    ],
+    "name": "Fizz",
+    "roles": [
+      "assassin",
+      "fighter"
+    ],
+    "title": "the Tidal Trickster"
+  },
+  {
+    "hero_id": 10099,
+    "id": "Galio",
+    "is_wr": true,
+    "key": 3,
+    "lanes": [
+      "mid",
+      "support"
+    ],
+    "name": "Galio",
+    "roles": [
+      "tank",
+      "mage"
+    ],
+    "title": "the Colossus"
+  },
+  {
+    "hero_id": 0,
+    "id": "Gangplank",
+    "is_wr": false,
+    "key": 41,
+    "lanes": [
+      "mid",
+      "top"
+    ],
+    "name": "Gangplank",
+    "roles": [
+      "fighter"
+    ],
+    "title": "the Saltwater Scourge"
+  },
+  {
+    "hero_id": 10001,
+    "id": "Garen",
+    "is_wr": true,
+    "key": 86,
+    "lanes": [
+      "top"
+    ],
+    "name": "Garen",
+    "roles": [
+      "fighter",
+      "tank"
+    ],
+    "title": "The Might of Demacia"
+  },
+  {
+    "hero_id": 10078,
+    "id": "Gnar",
+    "is_wr": true,
+    "key": 150,
+    "lanes": [
+      "top"
+    ],
+    "name": "Gnar",
+    "roles": [
+      "fighter",
+      "tank"
+    ],
+    "title": "the Missing Link"
+  },
+  {
+    "hero_id": 10089,
+    "id": "Gragas",
+    "is_wr": true,
+    "key": 79,
+    "lanes": [
+      "jungle",
+      "top"
+    ],
+    "name": "Gragas",
+    "roles": [
+      "fighter",
+      "mage"
+    ],
+    "title": "the Rabble Rouser"
+  },
+  {
+    "hero_id": 10072,
+    "id": "Graves",
+    "is_wr": true,
+    "key": 104,
+    "lanes": [
+      "jungle"
+    ],
+    "name": "Graves",
+    "roles": [
+      "marksman"
+    ],
+    "title": "the Outlaw"
+  },
+  {
+    "hero_id": 10054,
+    "id": "Gwen",
+    "is_wr": true,
+    "key": 887,
+    "lanes": [
+      "top",
+      "jungle"
+    ],
+    "name": "Gwen",
+    "roles": [
+      "fighter"
+    ],
+    "title": "The Hallowed Seamstress"
+  },
+  {
+    "hero_id": 10019,
+    "id": "Hecarim",
+    "is_wr": true,
+    "key": 120,
+    "lanes": [
+      "jungle"
+    ],
+    "name": "Hecarim",
+    "roles": [
+      "fighter",
+      "tank"
+    ],
+    "title": "the Shadow of War"
+  },
+  {
+    "hero_id": 10127,
+    "id": "Heimerdinger",
+    "is_wr": true,
+    "key": 74,
+    "lanes": [
+      "mid"
+    ],
+    "name": "Heimerdinger",
+    "roles": [
+      "mage",
+      "support"
+    ],
+    "title": "the Revered Inventor"
+  },
+  {
+    "hero_id": 10147,
+    "id": "Hwei",
+    "is_wr": true,
+    "key": 910,
+    "lanes": [
+      "mid",
+      "support"
+    ],
+    "name": "Hwei",
+    "roles": [
+      "mage",
+      "support"
+    ],
+    "title": "the Visionary"
+  },
+  {
+    "hero_id": 0,
+    "id": "Illaoi",
+    "is_wr": false,
+    "key": 420,
+    "lanes": [
+      "top"
+    ],
+    "name": "Illaoi",
+    "roles": [
+      "fighter",
+      "tank"
+    ],
+    "title": "the Kraken Priestess"
+  },
+  {
+    "hero_id": 10094,
+    "id": "Irelia",
+    "is_wr": true,
+    "key": 39,
+    "lanes": [
+      "mid",
+      "top"
+    ],
+    "name": "Irelia",
+    "roles": [
+      "fighter",
+      "assassin"
+    ],
+    "title": "the Blade Dancer"
+  },
+  {
+    "hero_id": 0,
+    "id": "Ivern",
+    "is_wr": false,
+    "key": 427,
+    "lanes": [
+      "jungle"
+    ],
+    "name": "Ivern",
+    "roles": [
+      "support",
+      "mage"
+    ],
+    "title": "the Green Father"
+  },
+  {
+    "hero_id": 10075,
+    "id": "Janna",
+    "is_wr": true,
+    "key": 40,
+    "lanes": [
+      "support"
+    ],
+    "name": "Janna",
+    "roles": [
+      "support",
+      "mage"
+    ],
+    "title": "the Storm's Fury"
+  },
+  {
+    "hero_id": 10056,
+    "id": "JarvanIV",
+    "is_wr": true,
+    "key": 59,
+    "lanes": [
+      "jungle",
+      "top"
+    ],
+    "name": "Jarvan IV",
+    "roles": [
+      "fighter",
+      "tank"
+    ],
+    "title": "the Exemplar of Demacia"
+  },
+  {
+    "hero_id": 10040,
+    "id": "Jax",
+    "is_wr": true,
+    "key": 24,
+    "lanes": [
+      "jungle",
+      "top"
+    ],
+    "name": "Jax",
+    "roles": [
+      "fighter"
+    ],
+    "title": "Grandmaster at Arms"
+  },
+  {
+    "hero_id": 10101,
+    "id": "Jayce",
+    "is_wr": true,
+    "key": 126,
+    "lanes": [
+      "top",
+      "mid"
+    ],
+    "name": "Jayce",
+    "roles": [
+      "fighter",
+      "marksman"
+    ],
+    "title": "the Defender of Tomorrow"
+  },
+  {
+    "hero_id": 10022,
+    "id": "Jhin",
+    "is_wr": true,
+    "key": 202,
+    "lanes": [
+      "ad"
+    ],
+    "name": "Jhin",
+    "roles": [
+      "marksman",
+      "mage"
+    ],
+    "title": "the Virtuoso"
+  },
+  {
+    "hero_id": 10018,
+    "id": "Jinx",
+    "is_wr": true,
+    "key": 222,
+    "lanes": [
+      "ad"
+    ],
+    "name": "Jinx",
+    "roles": [
+      "marksman"
+    ],
+    "title": "the Loose Cannon"
+  },
+  {
+    "hero_id": 10026,
+    "id": "Kaisa",
+    "is_wr": true,
+    "key": 145,
+    "lanes": [
+      "ad"
+    ],
+    "name": "Kai'Sa",
+    "roles": [
+      "marksman",
+      "mage"
+    ],
+    "title": "Daughter of the Void"
+  },
+  {
+    "hero_id": 10134,
+    "id": "Kalista",
+    "is_wr": true,
+    "key": 429,
+    "lanes": [
+      "ad"
+    ],
+    "name": "Kalista",
+    "roles": [
+      "marksman"
+    ],
+    "title": "the Spear of Vengeance"
+  },
+  {
+    "hero_id": 10007,
+    "id": "Karma",
+    "is_wr": true,
+    "key": 43,
+    "lanes": [
+      "support",
+      "mid"
+    ],
+    "name": "Karma",
+    "roles": [
+      "mage",
+      "support"
+    ],
+    "title": "the Enlightened One"
+  },
+  {
+    "hero_id": 0,
+    "id": "Karthus",
+    "is_wr": false,
+    "key": 30,
+    "lanes": [
+      "mid",
+      "jungle"
+    ],
+    "name": "Karthus",
+    "roles": [
+      "mage"
+    ],
+    "title": "the Deathsinger"
+  },
+  {
+    "hero_id": 10103,
+    "id": "Kassadin",
+    "is_wr": true,
+    "key": 38,
+    "lanes": [
+      "mid"
+    ],
+    "name": "Kassadin",
+    "roles": [
+      "assassin",
+      "mage"
+    ],
+    "title": "the Void Walker"
+  },
+  {
+    "hero_id": 10095,
+    "id": "Katarina",
+    "is_wr": true,
+    "key": 55,
+    "lanes": [
+      "mid"
+    ],
+    "name": "Katarina",
+    "roles": [
+      "assassin",
+      "mage"
+    ],
+    "title": "the Sinister Blade"
+  },
+  {
+    "hero_id": 10041,
+    "id": "Kayle",
+    "is_wr": true,
+    "key": 10,
+    "lanes": [
+      "top",
+      "mid"
+    ],
+    "name": "Kayle",
+    "roles": [
+      "marksman",
+      "mage"
+    ],
+    "title": "the Righteous"
+  },
+  {
+    "hero_id": 10005,
+    "id": "Kayn",
+    "is_wr": true,
+    "key": 141,
+    "lanes": [
+      "jungle"
+    ],
+    "name": "Kayn",
+    "roles": [
+      "fighter",
+      "assassin"
+    ],
+    "title": "the Shadow Reaper"
+  },
+  {
+    "hero_id": 10061,
+    "id": "Kennen",
+    "is_wr": true,
+    "key": 85,
+    "lanes": [
+      "top",
+      "mid"
+    ],
+    "name": "Kennen",
+    "roles": [
+      "mage"
+    ],
+    "title": "the Heart of the Tempest"
+  },
+  {
+    "hero_id": 10017,
+    "id": "Khazix",
+    "is_wr": true,
+    "key": 121,
+    "lanes": [
+      "jungle"
+    ],
+    "name": "Kha'Zix",
+    "roles": [
+      "assassin"
+    ],
+    "title": "the Voidreaver"
+  },
+  {
+    "hero_id": 10073,
+    "id": "Kindred",
+    "is_wr": true,
+    "key": 203,
+    "lanes": [
+      "jungle"
+    ],
+    "name": "Kindred",
+    "roles": [
+      "marksman"
+    ],
+    "title": "The Eternal Hunters"
+  },
+  {
+    "hero_id": 0,
+    "id": "Kled",
+    "is_wr": false,
+    "key": 240,
+    "lanes": [
+      "top"
+    ],
+    "name": "Kled",
+    "roles": [
+      "fighter"
+    ],
+    "title": "the Cantankerous Cavalier"
+  },
+  {
+    "hero_id": 10110,
+    "id": "KogMaw",
+    "is_wr": true,
+    "key": 96,
+    "lanes": [
+      "ad"
+    ],
+    "name": "Kog'Maw",
+    "roles": [
+      "marksman",
+      "mage"
+    ],
+    "title": "the Mouth of the Abyss"
+  },
+  {
+    "hero_id": 10152,
+    "id": "KSante",
+    "is_wr": true,
+    "key": 897,
+    "lanes": [
+      "top"
+    ],
+    "name": "K'Sante",
+    "roles": [
+      "tank",
+      "fighter"
+    ],
+    "title": "the Pride of Nazumah"
+  },
+  {
+    "hero_id": 0,
+    "id": "Leblanc",
+    "is_wr": false,
+    "key": 7,
+    "lanes": [
+      "mid"
+    ],
+    "name": "LeBlanc",
+    "roles": [
+      "assassin",
+      "mage"
+    ],
+    "title": "the Deceiver"
+  },
+  {
+    "hero_id": 10059,
+    "id": "LeeSin",
+    "is_wr": true,
+    "key": 64,
+    "lanes": [
+      "jungle"
+    ],
+    "name": "Lee Sin",
+    "roles": [
+      "fighter",
+      "assassin"
+    ],
+    "title": "the Blind Monk"
+  },
+  {
+    "hero_id": 10044,
+    "id": "Leona",
+    "is_wr": true,
+    "key": 89,
+    "lanes": [
+      "support"
+    ],
+    "name": "Leona",
+    "roles": [
+      "tank",
+      "support"
+    ],
+    "title": "the Radiant Dawn"
+  },
+  {
+    "hero_id": 10135,
+    "id": "Lillia",
+    "is_wr": true,
+    "key": 876,
+    "lanes": [
+      "jungle"
+    ],
+    "name": "Lillia",
+    "roles": [
+      "fighter",
+      "mage"
+    ],
+    "title": "the Bashful Bloom"
+  },
+  {
+    "hero_id": 10109,
+    "id": "Lissandra",
+    "is_wr": true,
+    "key": 127,
+    "lanes": [
+      "mid"
+    ],
+    "name": "Lissandra",
+    "roles": [
+      "mage"
+    ],
+    "title": "the Ice Witch"
+  },
+  {
+    "hero_id": 0,
+    "id": "Locke",
+    "is_wr": false,
+    "key": 805,
+    "lanes": [],
+    "name": "Locke",
+    "roles": [
+      "assassin",
+      "mage"
+    ],
+    "title": "the Ashen Exorcist"
+  },
+  {
+    "hero_id": 10042,
+    "id": "Lucian",
+    "is_wr": true,
+    "key": 236,
+    "lanes": [
+      "ad"
+    ],
+    "name": "Lucian",
+    "roles": [
+      "marksman",
+      "assassin"
+    ],
+    "title": "the Purifier"
+  },
+  {
+    "hero_id": 10048,
+    "id": "Lulu",
+    "is_wr": true,
+    "key": 117,
+    "lanes": [
+      "support"
+    ],
+    "name": "Lulu",
+    "roles": [
+      "support",
+      "mage"
+    ],
+    "title": "the Fae Sorceress"
+  },
+  {
+    "hero_id": 10003,
+    "id": "Lux",
+    "is_wr": true,
+    "key": 99,
+    "lanes": [
+      "support",
+      "mid"
+    ],
+    "name": "Lux",
+    "roles": [
+      "mage",
+      "support"
+    ],
+    "title": "the Lady of Luminosity"
+  },
+  {
+    "hero_id": 10083,
+    "id": "Malphite",
+    "is_wr": true,
+    "key": 54,
+    "lanes": [
+      "support",
+      "top"
+    ],
+    "name": "Malphite",
+    "roles": [
+      "tank",
+      "mage"
+    ],
+    "title": "Shard of the Monolith"
+  },
+  {
+    "hero_id": 0,
+    "id": "Malzahar",
+    "is_wr": false,
+    "key": 90,
+    "lanes": [
+      "mid"
+    ],
+    "name": "Malzahar",
+    "roles": [
+      "mage"
+    ],
+    "title": "the Prophet of the Void"
+  },
+  {
+    "hero_id": 10074,
+    "id": "Maokai",
+    "is_wr": true,
+    "key": 57,
+    "lanes": [
+      "jungle",
+      "top",
+      "support"
+    ],
+    "name": "Maokai",
+    "roles": [
+      "tank",
+      "support"
+    ],
+    "title": "the Twisted Treant"
+  },
+  {
+    "hero_id": 10070,
+    "id": "MasterYi",
+    "is_wr": true,
+    "key": 11,
+    "lanes": [
+      "jungle"
+    ],
+    "name": "Master Yi",
+    "roles": [
+      "fighter",
+      "assassin"
+    ],
+    "title": "the Wuju Bladesman"
+  },
+  {
+    "hero_id": 10139,
+    "id": "Mel",
+    "is_wr": true,
+    "key": 800,
+    "lanes": [
+      "mid"
+    ],
+    "name": "Mel",
+    "roles": [
+      "mage",
+      "support"
+    ],
+    "title": "the Soul's Reflection"
+  },
+  {
+    "hero_id": 10108,
+    "id": "Milio",
+    "is_wr": true,
+    "key": 902,
+    "lanes": [
+      "support"
+    ],
+    "name": "Milio",
+    "roles": [
+      "support",
+      "mage"
+    ],
+    "title": "The Gentle Flame"
+  },
+  {
+    "hero_id": 10066,
+    "id": "MissFortune",
+    "is_wr": true,
+    "key": 21,
+    "lanes": [
+      "ad"
+    ],
+    "name": "Miss Fortune",
+    "roles": [
+      "marksman",
+      "mage"
+    ],
+    "title": "the Bounty Hunter"
+  },
+  {
+    "hero_id": 10009,
+    "id": "MonkeyKing",
+    "is_wr": true,
+    "key": 62,
+    "lanes": [
+      "jungle",
+      "top"
+    ],
+    "name": "Wukong",
+    "roles": [
+      "fighter",
+      "tank"
+    ],
+    "title": "the Monkey King"
+  },
+  {
+    "hero_id": 10035,
+    "id": "Mordekaiser",
+    "is_wr": true,
+    "key": 82,
+    "lanes": [
+      "top"
+    ],
+    "name": "Mordekaiser",
+    "roles": [
+      "fighter",
+      "mage"
+    ],
+    "title": "the Iron Revenant"
+  },
+  {
+    "hero_id": 10028,
+    "id": "Morgana",
+    "is_wr": true,
+    "key": 25,
+    "lanes": [
+      "support",
+      "mid",
+      "jungle"
+    ],
+    "name": "Morgana",
+    "roles": [
+      "support",
+      "mage"
+    ],
+    "title": "the Fallen"
+  },
+  {
+    "hero_id": 0,
+    "id": "Naafiri",
+    "is_wr": false,
+    "key": 950,
+    "lanes": [
+      "mid",
+      "jungle"
+    ],
+    "name": "Naafiri",
+    "roles": [
+      "assassin",
+      "fighter"
+    ],
+    "title": "the Hound of a Hundred Bites"
+  },
+  {
+    "hero_id": 10091,
+    "id": "Nami",
+    "is_wr": true,
+    "key": 267,
+    "lanes": [
+      "support"
+    ],
+    "name": "Nami",
+    "roles": [
+      "support",
+      "mage"
+    ],
+    "title": "the Tidecaller"
+  },
+  {
+    "hero_id": 10065,
+    "id": "Nasus",
+    "is_wr": true,
+    "key": 75,
+    "lanes": [
+      "top"
+    ],
+    "name": "Nasus",
+    "roles": [
+      "fighter",
+      "tank"
+    ],
+    "title": "the Curator of the Sands"
+  },
+  {
+    "hero_id": 10132,
+    "id": "Nautilus",
+    "is_wr": true,
+    "key": 111,
+    "lanes": [
+      "support",
+      "top",
+      "jungle"
+    ],
+    "name": "Nautilus",
+    "roles": [
+      "tank",
+      "support"
+    ],
+    "title": "the Titan of the Depths"
+  },
+  {
+    "hero_id": 0,
+    "id": "Neeko",
+    "is_wr": false,
+    "key": 518,
+    "lanes": [
+      "mid",
+      "support"
+    ],
+    "name": "Neeko",
+    "roles": [
+      "mage",
+      "support"
+    ],
+    "title": "the Curious Chameleon"
+  },
+  {
+    "hero_id": 10084,
+    "id": "Nidalee",
+    "is_wr": true,
+    "key": 76,
+    "lanes": [
+      "jungle",
+      "top"
+    ],
+    "name": "Nidalee",
+    "roles": [
+      "assassin",
+      "mage"
+    ],
+    "title": "the Bestial Huntress"
+  },
+  {
+    "hero_id": 10027,
+    "id": "Nilah",
+    "is_wr": true,
+    "key": 895,
+    "lanes": [
+      "jungle"
+    ],
+    "name": "Nilah",
+    "roles": [
+      "fighter",
+      "assassin"
+    ],
+    "title": "the Joy Unbound"
+  },
+  {
+    "hero_id": 10151,
+    "id": "Nocturne",
+    "is_wr": true,
+    "key": 56,
+    "lanes": [
+      "jungle"
+    ],
+    "name": "Nocturne",
+    "roles": [
+      "fighter",
+      "assassin"
+    ],
+    "title": "the Eternal Nightmare"
+  },
+  {
+    "hero_id": 10008,
+    "id": "Nunu",
+    "is_wr": true,
+    "key": 20,
+    "lanes": [
+      "jungle"
+    ],
+    "name": "Nunu & Willump",
+    "roles": [
+      "tank",
+      "mage"
+    ],
+    "title": "the Boy and His Yeti"
+  },
+  {
+    "hero_id": 10106,
+    "id": "Olaf",
+    "is_wr": true,
+    "key": 2,
+    "lanes": [
+      "jungle",
+      "top"
+    ],
+    "name": "Olaf",
+    "roles": [
+      "fighter",
+      "tank"
+    ],
+    "title": "the Berserker"
+  },
+  {
+    "hero_id": 10012,
+    "id": "Orianna",
+    "is_wr": true,
+    "key": 61,
+    "lanes": [
+      "mid"
+    ],
+    "name": "Orianna",
+    "roles": [
+      "mage",
+      "support"
+    ],
+    "title": "the Lady of Clockwork"
+  },
+  {
+    "hero_id": 10136,
+    "id": "Ornn",
+    "is_wr": true,
+    "key": 516,
+    "lanes": [
+      "top",
+      "support"
+    ],
+    "name": "Ornn",
+    "roles": [
+      "tank"
+    ],
+    "title": "The Fire below the Mountain"
+  },
+  {
+    "hero_id": 10030,
+    "id": "Pantheon",
+    "is_wr": true,
+    "key": 80,
+    "lanes": [
+      "top",
+      "jungle"
+    ],
+    "name": "Pantheon",
+    "roles": [
+      "fighter",
+      "assassin"
+    ],
+    "title": "the Unbreakable Spear"
+  },
+  {
+    "hero_id": 10076,
+    "id": "Poppy",
+    "is_wr": true,
+    "key": 78,
+    "lanes": [
+      "top",
+      "jungle"
+    ],
+    "name": "Poppy",
+    "roles": [
+      "tank",
+      "fighter"
+    ],
+    "title": "Keeper of the Hammer"
+  },
+  {
+    "hero_id": 10124,
+    "id": "Pyke",
+    "is_wr": true,
+    "key": 555,
+    "lanes": [
+      "support"
+    ],
+    "name": "Pyke",
+    "roles": [
+      "support",
+      "assassin"
+    ],
+    "title": "the Bloodharbor Ripper"
+  },
+  {
+    "hero_id": 0,
+    "id": "Qiyana",
+    "is_wr": false,
+    "key": 246,
+    "lanes": [
+      "mid",
+      "jungle"
+    ],
+    "name": "Qiyana",
+    "roles": [
+      "assassin"
+    ],
+    "title": "Empress of the Elements"
+  },
+  {
+    "hero_id": 0,
+    "id": "Quinn",
+    "is_wr": false,
+    "key": 133,
+    "lanes": [
+      "top",
+      "ad"
+    ],
+    "name": "Quinn",
+    "roles": [
+      "marksman",
+      "assassin"
+    ],
+    "title": "Demacia's Wings"
+  },
+  {
+    "hero_id": 10052,
+    "id": "Rakan",
+    "is_wr": true,
+    "key": 497,
+    "lanes": [
+      "support"
+    ],
+    "name": "Rakan",
+    "roles": [
+      "support"
+    ],
+    "title": "The Charmer"
+  },
+  {
+    "hero_id": 10064,
+    "id": "Rammus",
+    "is_wr": true,
+    "key": 33,
+    "lanes": [
+      "jungle"
+    ],
+    "name": "Rammus",
+    "roles": [
+      "tank"
+    ],
+    "title": "the Armordillo"
+  },
+  {
+    "hero_id": 10145,
+    "id": "RekSai",
+    "is_wr": true,
+    "key": 421,
+    "lanes": [
+      "jungle",
+      "top"
+    ],
+    "name": "Rek'Sai",
+    "roles": [
+      "fighter",
+      "tank"
+    ],
+    "title": "the Void Burrower"
+  },
+  {
+    "hero_id": 10116,
+    "id": "Rell",
+    "is_wr": true,
+    "key": 526,
+    "lanes": [
+      "support"
+    ],
+    "name": "Rell",
+    "roles": [
+      "tank",
+      "support"
+    ],
+    "title": "the Iron Maiden"
+  },
+  {
+    "hero_id": 0,
+    "id": "Renata",
+    "is_wr": false,
+    "key": 888,
+    "lanes": [
+      "support"
+    ],
+    "name": "Renata Glasc",
+    "roles": [
+      "support",
+      "mage"
+    ],
+    "title": "the Chem-Baroness"
+  },
+  {
+    "hero_id": 10121,
+    "id": "Renekton",
+    "is_wr": true,
+    "key": 58,
+    "lanes": [
+      "top"
+    ],
+    "name": "Renekton",
+    "roles": [
+      "fighter",
+      "tank"
+    ],
+    "title": "the Butcher of the Sands"
+  },
+  {
+    "hero_id": 10006,
+    "id": "Rengar",
+    "is_wr": true,
+    "key": 107,
+    "lanes": [
+      "jungle"
+    ],
+    "name": "Rengar",
+    "roles": [
+      "assassin",
+      "fighter"
+    ],
+    "title": "the Pridestalker"
+  },
+  {
+    "hero_id": 10092,
+    "id": "Riven",
+    "is_wr": true,
+    "key": 92,
+    "lanes": [
+      "top",
+      "jungle"
+    ],
+    "name": "Riven",
+    "roles": [
+      "fighter",
+      "assassin"
+    ],
+    "title": "the Exile"
+  },
+  {
+    "hero_id": 10140,
+    "id": "Rumble",
+    "is_wr": true,
+    "key": 68,
+    "lanes": [
+      "top",
+      "mid"
+    ],
+    "name": "Rumble",
+    "roles": [
+      "fighter",
+      "mage"
+    ],
+    "title": "the Mechanized Menace"
+  },
+  {
+    "hero_id": 10137,
+    "id": "Ryze",
+    "is_wr": true,
+    "key": 13,
+    "lanes": [
+      "mid",
+      "top"
+    ],
+    "name": "Ryze",
+    "roles": [
+      "mage"
+    ],
+    "title": "the Rune Mage"
+  },
+  {
+    "hero_id": 10104,
+    "id": "Samira",
+    "is_wr": true,
+    "key": 360,
+    "lanes": [
+      "ad"
+    ],
+    "name": "Samira",
+    "roles": [
+      "marksman",
+      "assassin"
+    ],
+    "title": "the Desert Rose"
+  },
+  {
+    "hero_id": 0,
+    "id": "Sejuani",
+    "is_wr": false,
+    "key": 113,
+    "lanes": [
+      "jungle"
+    ],
+    "name": "Sejuani",
+    "roles": [
+      "tank"
+    ],
+    "title": "Fury of the North"
+  },
+  {
+    "hero_id": 10123,
+    "id": "Senna",
+    "is_wr": true,
+    "key": 235,
+    "lanes": [
+      "ad",
+      "support"
+    ],
+    "name": "Senna",
+    "roles": [
+      "support",
+      "marksman"
+    ],
+    "title": "the Redeemer"
+  },
+  {
+    "hero_id": 10034,
+    "id": "Seraphine",
+    "is_wr": true,
+    "key": 147,
+    "lanes": [
+      "support",
+      "mid"
+    ],
+    "name": "Seraphine",
+    "roles": [
+      "support",
+      "mage"
+    ],
+    "title": "the Starry-Eyed Songstress"
+  },
+  {
+    "hero_id": 10068,
+    "id": "Sett",
+    "is_wr": true,
+    "key": 875,
+    "lanes": [
+      "top"
+    ],
+    "name": "Sett",
+    "roles": [
+      "fighter",
+      "tank"
+    ],
+    "title": "the Boss"
+  },
+  {
+    "hero_id": 0,
+    "id": "Shaco",
+    "is_wr": false,
+    "key": 35,
+    "lanes": [
+      "mid",
+      "top",
+      "jungle"
+    ],
+    "name": "Shaco",
+    "roles": [
+      "assassin"
+    ],
+    "title": "the Demon Jester"
+  },
+  {
+    "hero_id": 10118,
+    "id": "Shen",
+    "is_wr": true,
+    "key": 98,
+    "lanes": [
+      "top",
+      "jungle"
+    ],
+    "name": "Shen",
+    "roles": [
+      "tank"
+    ],
+    "title": "the Eye of Twilight"
+  },
+  {
+    "hero_id": 10049,
+    "id": "Shyvana",
+    "is_wr": true,
+    "key": 102,
+    "lanes": [
+      "jungle"
+    ],
+    "name": "Shyvana",
+    "roles": [
+      "fighter",
+      "tank"
+    ],
+    "title": "the Half-Dragon"
+  },
+  {
+    "hero_id": 10096,
+    "id": "Singed",
+    "is_wr": true,
+    "key": 27,
+    "lanes": [
+      "top"
+    ],
+    "name": "Singed",
+    "roles": [
+      "tank",
+      "mage"
+    ],
+    "title": "the Mad Chemist"
+  },
+  {
+    "hero_id": 10125,
+    "id": "Sion",
+    "is_wr": true,
+    "key": 14,
+    "lanes": [
+      "top"
+    ],
+    "name": "Sion",
+    "roles": [
+      "tank",
+      "fighter"
+    ],
+    "title": "The Undead Juggernaut"
+  },
+  {
+    "hero_id": 10107,
+    "id": "Sivir",
+    "is_wr": true,
+    "key": 15,
+    "lanes": [
+      "ad"
+    ],
+    "name": "Sivir",
+    "roles": [
+      "marksman"
+    ],
+    "title": "the Battle Mistress"
+  },
+  {
+    "hero_id": 10117,
+    "id": "Skarner",
+    "is_wr": true,
+    "key": 72,
+    "lanes": [
+      "top",
+      "jungle"
+    ],
+    "name": "Skarner",
+    "roles": [
+      "tank",
+      "fighter"
+    ],
+    "title": "the Primordial Sovereign"
+  },
+  {
+    "hero_id": 10138,
+    "id": "Smolder",
+    "is_wr": true,
+    "key": 901,
+    "lanes": [
+      "ad"
+    ],
+    "name": "Smolder",
+    "roles": [
+      "marksman",
+      "mage"
+    ],
+    "title": "the Fiery Fledgling"
+  },
+  {
+    "hero_id": 10047,
+    "id": "Sona",
+    "is_wr": true,
+    "key": 37,
+    "lanes": [
+      "support"
+    ],
+    "name": "Sona",
+    "roles": [
+      "support",
+      "mage"
+    ],
+    "title": "Maven of the Strings"
+  },
+  {
+    "hero_id": 10097,
+    "id": "Soraka",
+    "is_wr": true,
+    "key": 16,
+    "lanes": [
+      "support"
+    ],
+    "name": "Soraka",
+    "roles": [
+      "support",
+      "mage"
+    ],
+    "title": "the Starchild"
+  },
+  {
+    "hero_id": 10126,
+    "id": "Swain",
+    "is_wr": true,
+    "key": 50,
+    "lanes": [
+      "mid",
+      "support",
+      "top"
+    ],
+    "name": "Swain",
+    "roles": [
+      "mage",
+      "support"
+    ],
+    "title": "the Noxian Grand General"
+  },
+  {
+    "hero_id": 10120,
+    "id": "Sylas",
+    "is_wr": true,
+    "key": 517,
+    "lanes": [
+      "mid",
+      "jungle",
+      "top"
+    ],
+    "name": "Sylas",
+    "roles": [
+      "mage",
+      "assassin"
+    ],
+    "title": "the Unshackled"
+  },
+  {
+    "hero_id": 10024,
+    "id": "Syndra",
+    "is_wr": true,
+    "key": 134,
+    "lanes": [
+      "mid"
+    ],
+    "name": "Syndra",
+    "roles": [
+      "mage"
+    ],
+    "title": "the Dark Sovereign"
+  },
+  {
+    "hero_id": 0,
+    "id": "TahmKench",
+    "is_wr": false,
+    "key": 223,
+    "lanes": [
+      "top",
+      "support"
+    ],
+    "name": "Tahm Kench",
+    "roles": [
+      "tank",
+      "support"
+    ],
+    "title": "The River King"
+  },
+  {
+    "hero_id": 10146,
+    "id": "Taliyah",
+    "is_wr": true,
+    "key": 163,
+    "lanes": [
+      "mid",
+      "jungle"
+    ],
+    "name": "Taliyah",
+    "roles": [
+      "mage",
+      "support"
+    ],
+    "title": "the Stoneweaver"
+  },
+  {
+    "hero_id": 10128,
+    "id": "Talon",
+    "is_wr": true,
+    "key": 91,
+    "lanes": [
+      "mid",
+      "jungle"
+    ],
+    "name": "Talon",
+    "roles": [
+      "assassin"
+    ],
+    "title": "the Blade's Shadow"
+  },
+  {
+    "hero_id": 0,
+    "id": "Taric",
+    "is_wr": false,
+    "key": 44,
+    "lanes": [
+      "top",
+      "support"
+    ],
+    "name": "Taric",
+    "roles": [
+      "support",
+      "tank"
+    ],
+    "title": "the Shield of Valoran"
+  },
+  {
+    "hero_id": 10046,
+    "id": "Teemo",
+    "is_wr": true,
+    "key": 17,
+    "lanes": [
+      "top",
+      "mid"
+    ],
+    "name": "Teemo",
+    "roles": [
+      "marksman",
+      "mage"
+    ],
+    "title": "the Swift Scout"
+  },
+  {
+    "hero_id": 10130,
+    "id": "Thresh",
+    "is_wr": true,
+    "key": 412,
+    "lanes": [
+      "support"
+    ],
+    "name": "Thresh",
+    "roles": [
+      "support",
+      "tank"
+    ],
+    "title": "the Chain Warden"
+  },
+  {
+    "hero_id": 10045,
+    "id": "Tristana",
+    "is_wr": true,
+    "key": 18,
+    "lanes": [
+      "ad"
+    ],
+    "name": "Tristana",
+    "roles": [
+      "marksman",
+      "assassin"
+    ],
+    "title": "the Yordle Gunner"
+  },
+  {
+    "hero_id": 0,
+    "id": "Trundle",
+    "is_wr": false,
+    "key": 48,
+    "lanes": [
+      "top",
+      "jungle"
+    ],
+    "name": "Trundle",
+    "roles": [
+      "fighter",
+      "tank"
+    ],
+    "title": "the Troll King"
+  },
+  {
+    "hero_id": 10015,
+    "id": "Tryndamere",
+    "is_wr": true,
+    "key": 23,
+    "lanes": [
+      "jungle",
+      "top"
+    ],
+    "name": "Tryndamere",
+    "roles": [
+      "fighter",
+      "assassin"
+    ],
+    "title": "the Barbarian King"
+  },
+  {
+    "hero_id": 10025,
+    "id": "TwistedFate",
+    "is_wr": true,
+    "key": 4,
+    "lanes": [
+      "mid"
+    ],
+    "name": "Twisted Fate",
+    "roles": [
+      "mage",
+      "marksman"
+    ],
+    "title": "the Card Master"
+  },
+  {
+    "hero_id": 10053,
+    "id": "Twitch",
+    "is_wr": true,
+    "key": 29,
+    "lanes": [
+      "ad"
+    ],
+    "name": "Twitch",
+    "roles": [
+      "marksman",
+      "assassin"
+    ],
+    "title": "the Plague Rat"
+  },
+  {
+    "hero_id": 0,
+    "id": "Udyr",
+    "is_wr": false,
+    "key": 77,
+    "lanes": [
+      "top",
+      "jungle"
+    ],
+    "name": "Udyr",
+    "roles": [
+      "fighter",
+      "tank"
+    ],
+    "title": "the Spirit Walker"
+  },
+  {
+    "hero_id": 10102,
+    "id": "Urgot",
+    "is_wr": true,
+    "key": 6,
+    "lanes": [
+      "top"
+    ],
+    "name": "Urgot",
+    "roles": [
+      "fighter",
+      "tank"
+    ],
+    "title": "the Dreadnought"
+  },
+  {
+    "hero_id": 10093,
+    "id": "Varus",
+    "is_wr": true,
+    "key": 110,
+    "lanes": [
+      "ad"
+    ],
+    "name": "Varus",
+    "roles": [
+      "marksman",
+      "mage"
+    ],
+    "title": "the Arrow of Retribution"
+  },
+  {
+    "hero_id": 10010,
+    "id": "Vayne",
+    "is_wr": true,
+    "key": 67,
+    "lanes": [
+      "ad"
+    ],
+    "name": "Vayne",
+    "roles": [
+      "marksman",
+      "assassin"
+    ],
+    "title": "the Night Hunter"
+  },
+  {
+    "hero_id": 10122,
+    "id": "Veigar",
+    "is_wr": true,
+    "key": 45,
+    "lanes": [
+      "mid",
+      "support"
+    ],
+    "name": "Veigar",
+    "roles": [
+      "mage"
+    ],
+    "title": "the Tiny Master of Evil"
+  },
+  {
+    "hero_id": 10129,
+    "id": "Velkoz",
+    "is_wr": true,
+    "key": 161,
+    "lanes": [
+      "mid",
+      "support"
+    ],
+    "name": "Vel'Koz",
+    "roles": [
+      "mage",
+      "support"
+    ],
+    "title": "the Eye of the Void"
+  },
+  {
+    "hero_id": 10141,
+    "id": "Vex",
+    "is_wr": true,
+    "key": 711,
+    "lanes": [
+      "mid"
+    ],
+    "name": "Vex",
+    "roles": [
+      "mage"
+    ],
+    "title": "the Gloomist"
+  },
+  {
+    "hero_id": 10050,
+    "id": "Vi",
+    "is_wr": true,
+    "key": 254,
+    "lanes": [
+      "jungle"
+    ],
+    "name": "Vi",
+    "roles": [
+      "fighter",
+      "assassin"
+    ],
+    "title": "the Piltover Enforcer"
+  },
+  {
+    "hero_id": 10057,
+    "id": "Viego",
+    "is_wr": true,
+    "key": 234,
+    "lanes": [
+      "jungle",
+      "top"
+    ],
+    "name": "Viego",
+    "roles": [
+      "fighter",
+      "assassin"
+    ],
+    "title": "The Ruined King"
+  },
+  {
+    "hero_id": 10144,
+    "id": "Viktor",
+    "is_wr": true,
+    "key": 112,
+    "lanes": [
+      "mid"
+    ],
+    "name": "Viktor",
+    "roles": [
+      "mage"
+    ],
+    "title": "the Herald of the Arcane"
+  },
+  {
+    "hero_id": 10090,
+    "id": "Vladimir",
+    "is_wr": true,
+    "key": 8,
+    "lanes": [
+      "mid",
+      "top"
+    ],
+    "name": "Vladimir",
+    "roles": [
+      "mage",
+      "fighter"
+    ],
+    "title": "the Crimson Reaper"
+  },
+  {
+    "hero_id": 10058,
+    "id": "Volibear",
+    "is_wr": true,
+    "key": 106,
+    "lanes": [
+      "top",
+      "jungle"
+    ],
+    "name": "Volibear",
+    "roles": [
+      "fighter",
+      "tank"
+    ],
+    "title": "the Relentless Storm"
+  },
+  {
+    "hero_id": 10131,
+    "id": "Warwick",
+    "is_wr": true,
+    "key": 19,
+    "lanes": [
+      "jungle",
+      "top"
+    ],
+    "name": "Warwick",
+    "roles": [
+      "fighter",
+      "tank"
+    ],
+    "title": "the Uncaged Wrath of Zaun"
+  },
+  {
+    "hero_id": 10051,
+    "id": "Xayah",
+    "is_wr": true,
+    "key": 498,
+    "lanes": [
+      "ad"
+    ],
+    "name": "Xayah",
+    "roles": [
+      "marksman"
+    ],
+    "title": "the Rebel"
+  },
+  {
+    "hero_id": 0,
+    "id": "Xerath",
+    "is_wr": false,
+    "key": 101,
+    "lanes": [
+      "mid",
+      "support"
+    ],
+    "name": "Xerath",
+    "roles": [
+      "mage",
+      "support"
+    ],
+    "title": "the Magus Ascendant"
+  },
+  {
+    "hero_id": 10016,
+    "id": "XinZhao",
+    "is_wr": true,
+    "key": 5,
+    "lanes": [
+      "jungle"
+    ],
+    "name": "Xin Zhao",
+    "roles": [
+      "fighter",
+      "tank"
+    ],
+    "title": "the Seneschal of Demacia"
+  },
+  {
+    "hero_id": 10037,
+    "id": "Yasuo",
+    "is_wr": true,
+    "key": 157,
+    "lanes": [
+      "mid",
+      "top"
+    ],
+    "name": "Yasuo",
+    "roles": [
+      "fighter",
+      "assassin"
+    ],
+    "title": "the Unforgiven"
+  },
+  {
+    "hero_id": 10069,
+    "id": "Yone",
+    "is_wr": true,
+    "key": 777,
+    "lanes": [
+      "mid",
+      "top",
+      "jungle"
+    ],
+    "name": "Yone",
+    "roles": [
+      "fighter",
+      "assassin"
+    ],
+    "title": "the Unforgotten"
+  },
+  {
+    "hero_id": 0,
+    "id": "Yorick",
+    "is_wr": false,
+    "key": 83,
+    "lanes": [
+      "top"
+    ],
+    "name": "Yorick",
+    "roles": [
+      "fighter",
+      "tank"
+    ],
+    "title": "Shepherd of Souls"
+  },
+  {
+    "hero_id": 10148,
+    "id": "Yunara",
+    "is_wr": true,
+    "key": 804,
+    "lanes": [
+      "ad"
+    ],
+    "name": "Yunara",
+    "roles": [
+      "marksman"
+    ],
+    "title": "the Unbroken Faith"
+  },
+  {
+    "hero_id": 10020,
+    "id": "Yuumi",
+    "is_wr": true,
+    "key": 350,
+    "lanes": [
+      "support"
+    ],
+    "name": "Yuumi",
+    "roles": [
+      "support",
+      "mage"
+    ],
+    "title": "the Magical Cat"
+  },
+  {
+    "hero_id": 0,
+    "id": "Zaahen",
+    "is_wr": false,
+    "key": 904,
+    "lanes": [],
+    "name": "Zaahen",
+    "roles": [
+      "fighter"
+    ],
+    "title": "The Unsundered"
+  },
+  {
+    "hero_id": 0,
+    "id": "Zac",
+    "is_wr": false,
+    "key": 154,
+    "lanes": [
+      "top",
+      "jungle"
+    ],
+    "name": "Zac",
+    "roles": [
+      "tank",
+      "fighter"
+    ],
+    "title": "the Secret Weapon"
+  },
+  {
+    "hero_id": 10039,
+    "id": "Zed",
+    "is_wr": true,
+    "key": 238,
+    "lanes": [
+      "mid",
+      "jungle"
+    ],
+    "name": "Zed",
+    "roles": [
+      "assassin"
+    ],
+    "title": "the Master of Shadows"
+  },
+  {
+    "hero_id": 10067,
+    "id": "Zeri",
+    "is_wr": true,
+    "key": 221,
+    "lanes": [
+      "ad"
+    ],
+    "name": "Zeri",
+    "roles": [
+      "marksman"
+    ],
+    "title": "The Spark of Zaun"
+  },
+  {
+    "hero_id": 10087,
+    "id": "Ziggs",
+    "is_wr": true,
+    "key": 115,
+    "lanes": [
+      "mid"
+    ],
+    "name": "Ziggs",
+    "roles": [
+      "mage"
+    ],
+    "title": "the Hexplosives Expert"
+  },
+  {
+    "hero_id": 10080,
+    "id": "Zilean",
+    "is_wr": true,
+    "key": 26,
+    "lanes": [
+      "support"
+    ],
+    "name": "Zilean",
+    "roles": [
+      "support",
+      "mage"
+    ],
+    "title": "the Chronokeeper"
+  },
+  {
+    "hero_id": 10014,
+    "id": "Zoe",
+    "is_wr": true,
+    "key": 142,
+    "lanes": [
+      "mid"
+    ],
+    "name": "Zoe",
+    "roles": [
+      "mage"
+    ],
+    "title": "the Aspect of Twilight"
+  },
+  {
+    "hero_id": 10063,
+    "id": "Zyra",
+    "is_wr": true,
+    "key": 143,
+    "lanes": [
+      "support",
+      "mid"
+    ],
+    "name": "Zyra",
+    "roles": [
+      "mage",
+      "support"
+    ],
+    "title": "Rise of the Thorns"
+  }
+]

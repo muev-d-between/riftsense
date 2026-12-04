@@ -16,7 +16,15 @@
 
 **Next:** Stop here until the 07:00 Cairo window. Then start **P1 — Data pipeline** only if the owner confirms the P0.5 screenshots are acceptable. Do not start P1 before 07:00.
 
-**Pending:** Branch protection is still recommended but not enabled. Runtime review on API 26–34 is deferred to the P5 device matrix.
+**P1 pipeline/seed complete:** Python 3.12 pipeline with JSON Schemas, atomic publishing, manifest SHA-256, `v1/latest/manifest.json`, 20 pipeline tests passing. Seed snapshot: 143 champions, Arabic names, 10 builds for 8 champions, 10 matchups, 5 role tiers; bundled in `android/app/src/main/assets/rift-data/`.
+
+**P1 Android data complete:** Ktor sync, hash/size verification, atomic snapshot install, bundled offline load, startup + 24h WorkManager sync, localized patch/champion count. `core:data` 10 tests and app status tests pass.
+
+**P1 local gate passed:** 20 pipeline tests + snapshot validation, 57 Android tests (including 14 Roborazzi goldens), lint 0, debug APKs built. Offline Android 17 screenshot shows `Patch 7.2d · 143 champions · Community` in `docs/screenshots/p1/offline-data-status.png`.
+
+**Next:** Push P1 and verify both GitHub workflows (Android + Data). Do not start P2 until both are green and seed coverage limitations are accepted.
+
+**Pending:** Branch protection is still recommended but not enabled. Full build coverage for all 143 champions remains a content task before P2 sign-off; only 8 champions have seed builds. Runtime review on API 26–34 is deferred to the P5 device matrix.
 
 ## End-of-day status — 2026-12-03
 

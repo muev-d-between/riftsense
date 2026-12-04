@@ -1,0 +1,384 @@
+{
+  "matchups": [
+    {
+      "id": "ahri",
+      "role": "mid",
+      "source": "seed",
+      "synergy": [
+        {
+          "id": "amumu",
+          "rating": 1
+        },
+        {
+          "id": "vi",
+          "rating": 1
+        }
+      ],
+      "verified": false,
+      "vs": [
+        {
+          "id": "yasuo",
+          "rating": -1
+        },
+        {
+          "id": "zed",
+          "rating": -1
+        },
+        {
+          "id": "katarina",
+          "rating": 1
+        },
+        {
+          "id": "syndra",
+          "rating": 1
+        },
+        {
+          "id": "vex",
+          "rating": -1
+        }
+      ]
+    },
+    {
+      "id": "yasuo",
+      "role": "mid",
+      "source": "seed",
+      "synergy": [
+        {
+          "id": "malphite",
+          "rating": 2
+        },
+        {
+          "id": "amumu",
+          "rating": 1
+        }
+      ],
+      "verified": false,
+      "vs": [
+        {
+          "id": "ahri",
+          "rating": 1
+        },
+        {
+          "id": "vex",
+          "rating": -2
+        },
+        {
+          "id": "annie",
+          "rating": -1
+        },
+        {
+          "id": "zed",
+          "rating": 0
+        },
+        {
+          "id": "lux",
+          "rating": 1
+        }
+      ]
+    },
+    {
+      "id": "jinx",
+      "role": "dragon",
+      "source": "seed",
+      "synergy": [
+        {
+          "id": "thresh",
+          "rating": 1
+        },
+        {
+          "id": "lulu",
+          "rating": 1
+        }
+      ],
+      "verified": false,
+      "vs": [
+        {
+          "id": "caitlyn",
+          "rating": -1
+        },
+        {
+          "id": "draven",
+          "rating": -1
+        },
+        {
+          "id": "vayne",
+          "rating": 1
+        },
+        {
+          "id": "ezreal",
+          "rating": 1
+        },
+        {
+          "id": "ashe",
+          "rating": 0
+        }
+      ]
+    },
+    {
+      "id": "thresh",
+      "role": "support",
+      "source": "seed",
+      "synergy": [
+        {
+          "id": "jinx",
+          "rating": 2
+        },
+        {
+          "id": "kaisa",
+          "rating": 1
+        }
+      ],
+      "verified": false,
+      "vs": [
+        {
+          "id": "blitzcrank",
+          "rating": 0
+        },
+        {
+          "id": "leona",
+          "rating": -1
+        },
+        {
+          "id": "lulu",
+          "rating": 1
+        },
+        {
+          "id": "nami",
+          "rating": 1
+        },
+        {
+          "id": "pyke",
+          "rating": -1
+        }
+      ]
+    },
+    {
+      "id": "lee-sin",
+      "role": "jungle",
+      "source": "seed",
+      "synergy": [
+        {
+          "id": "ahri",
+          "rating": 1
+        },
+        {
+          "id": "yasuo",
+          "rating": 1
+        }
+      ],
+      "verified": false,
+      "vs": [
+        {
+          "id": "khazix",
+          "rating": 0
+        },
+        {
+          "id": "vi",
+          "rating": 1
+        },
+        {
+          "id": "evelynn",
+          "rating": 1
+        },
+        {
+          "id": "warwick",
+          "rating": -1
+        },
+        {
+          "id": "hecarim",
+          "rating": 0
+        }
+      ]
+    },
+    {
+      "id": "garen",
+      "role": "baron",
+      "source": "seed",
+      "synergy": [
+        {
+          "id": "lux",
+          "rating": 1
+        },
+        {
+          "id": "thresh",
+          "rating": 1
+        }
+      ],
+      "verified": false,
+      "vs": [
+        {
+          "id": "darius",
+          "rating": -1
+        },
+        {
+          "id": "fiora",
+          "rating": -1
+        },
+        {
+          "id": "malphite",
+          "rating": 1
+        },
+        {
+          "id": "teemo",
+          "rating": -2
+        },
+        {
+          "id": "renekton",
+          "rating": 0
+        }
+      ]
+    },
+    {
+      "id": "lux",
+      "role": "mid",
+      "source": "seed",
+      "synergy": [
+        {
+          "id": "garen",
+          "rating": 1
+        },
+        {
+          "id": "amumu",
+          "rating": 1
+        }
+      ],
+      "verified": false,
+      "vs": [
+        {
+          "id": "zed",
+          "rating": -2
+        },
+        {
+          "id": "yasuo",
+          "rating": -1
+        },
+        {
+          "id": "ahri",
+          "rating": 0
+        },
+        {
+          "id": "veigar",
+          "rating": 1
+        },
+        {
+          "id": "syndra",
+          "rating": 1
+        }
+      ]
+    },
+    {
+      "id": "lux",
+      "role": "support",
+      "source": "seed",
+      "synergy": [
+        {
+          "id": "jinx",
+          "rating": 2
+        },
+        {
+          "id": "ezreal",
+          "rating": 1
+        }
+      ],
+      "verified": false,
+      "vs": [
+        {
+          "id": "leona",
+          "rating": -1
+        },
+        {
+          "id": "thresh",
+          "rating": 0
+        },
+        {
+          "id": "blitzcrank",
+          "rating": -1
+        },
+        {
+          "id": "sona",
+          "rating": 1
+        },
+        {
+          "id": "lulu",
+          "rating": 1
+        }
+      ]
+    },
+    {
+      "id": "amumu",
+      "role": "jungle",
+      "source": "seed",
+      "synergy": [
+        {
+          "id": "yasuo",
+          "rating": 1
+        },
+        {
+          "id": "lux",
+          "rating": 1
+        }
+      ],
+      "verified": false,
+      "vs": [
+        {
+          "id": "lee-sin",
+          "rating": -1
+        },
+        {
+          "id": "warwick",
+          "rating": 0
+        },
+        {
+          "id": "vi",
+          "rating": 1
+        },
+        {
+          "id": "hecarim",
+          "rating": -1
+        },
+        {
+          "id": "evelynn",
+          "rating": 0
+        }
+      ]
+    },
+    {
+      "id": "amumu",
+      "role": "support",
+      "source": "seed",
+      "synergy": [
+        {
+          "id": "jinx",
+          "rating": 2
+        },
+        {
+          "id": "lux",
+          "rating": 1
+        }
+      ],
+      "verified": false,
+      "vs": [
+        {
+          "id": "thresh",
+          "rating": 0
+        },
+        {
+          "id": "leona",
+          "rating": -1
+        },
+        {
+          "id": "lulu",
+          "rating": 1
+        },
+        {
+          "id": "blitzcrank",
+          "rating": -1
+        },
+        {
+          "id": "nami",
+          "rating": 0
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://riftsense.example/schemas/stats.schema.json",
+  "title": "RiftSense optional numeric stats",
+  "type": "object",
+  "required": ["patch", "role", "champions"],
+  "additionalProperties": false,
+  "properties": {
+    "patch": { "type": "string", "minLength": 1 },
+    "role": { "enum": ["baron", "jungle", "mid", "dragon", "support"] },
+    "champions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "wr", "pr", "br", "games"],
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+          },
+          "wr": { "type": "number", "minimum": 0, "maximum": 1 },
+          "pr": { "type": "number", "minimum": 0, "maximum": 1 },
+          "br": { "type": "number", "minimum": 0, "maximum": 1 },
+          "games": { "type": "integer", "minimum": 0 }
+        }
+      }
+    }
+  }
+}
