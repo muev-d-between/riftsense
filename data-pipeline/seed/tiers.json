@@ -1,7 +1,7 @@
 {
   "tiers": [
     {
-      "patch": "7.2d",
+      "patch": "7.3g",
       "role": "baron",
       "source": "seed",
       "tiers": {
@@ -17,7 +17,7 @@
       "verified": false
     },
     {
-      "patch": "7.2d",
+      "patch": "7.3g",
       "role": "jungle",
       "source": "seed",
       "tiers": {
@@ -35,7 +35,7 @@
       "verified": false
     },
     {
-      "patch": "7.2d",
+      "patch": "7.3g",
       "role": "mid",
       "source": "seed",
       "tiers": {
@@ -55,7 +55,7 @@
       "verified": false
     },
     {
-      "patch": "7.2d",
+      "patch": "7.3g",
       "role": "dragon",
       "source": "seed",
       "tiers": {
@@ -71,7 +71,7 @@
       "verified": false
     },
     {
-      "patch": "7.2d",
+      "patch": "7.3g",
       "role": "support",
       "source": "seed",
       "tiers": {

@@ -16,7 +16,7 @@ from riftsense_pipeline.build import (
 )
 from riftsense_pipeline.validate import validate_dir
 
-PATCH = "7.2d"
+PATCH = "7.3g"
 GENERATED_AT = "2026-12-04T00:00:00Z"
 
 

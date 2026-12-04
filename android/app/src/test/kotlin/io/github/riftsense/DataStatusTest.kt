@@ -24,7 +24,7 @@ class DataStatusTest {
             RiftTheme {
                 RiftSenseApp(
                     dataStatus = DataStatus(
-                        patch = "7.2d",
+                        patch = "7.3g",
                         championCount = 143,
                     ),
                 )
@@ -32,7 +32,7 @@ class DataStatusTest {
         }
 
         composeRule.onNodeWithText(
-            "Patch 7.2d · 143 champions · Community",
+            "Patch 7.3g · 143 champions · Community",
         ).assertIsDisplayed()
     }
 }

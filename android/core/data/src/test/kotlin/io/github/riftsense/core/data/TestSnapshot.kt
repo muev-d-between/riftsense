@@ -20,7 +20,7 @@ import io.github.riftsense.core.model.TierFile
 import kotlinx.serialization.encodeToString
 
 object TestSnapshot {
-    const val PATCH = "7.2d"
+    const val PATCH = "7.3g"
     const val GENERATED_AT = "2026-12-04T00:00:00Z"
 
     fun files(generatedAt: String = GENERATED_AT): Map<String, ByteArray> {

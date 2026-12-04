@@ -28,7 +28,7 @@ unverified seed data.
 | Source | URL | Used for |
 | --- | --- | --- |
 | Wild Rift Patch 7.2 notes (Riot, 2026-07-08) | <https://wildrift.leagueoflegends.com/en-us/news/game-updates/wild-rift-patch-notes-7-2/> | Item system changes, new/removed items, rune rebalance, current item and rune names. |
-| Wild Rift Patch 7.2d notes (Riot, 2026-08-26) | <https://wildrift.leagueoflegends.com/en-us/news/game-updates/wild-rift-patch-notes-7-2d/> | 7.2d balance context for the snapshot patch label. |
+| Wild Rift Patch 7.3g notes (Riot, 2026-11-25) | <https://wildrift.leagueoflegends.com/en-us/news/game-updates/wild-rift-patch-notes-7-3g/> | Current patch context, champion/item/rune balance, and snapshot patch label. |
 | Patch 7.2 Enchantment System Rework (Riot, 2026-07-03) | <https://wildrift.leagueoflegends.com/en-us/news/game-updates/patch-7-2-enchantment-system-rework/> | Removal of boot enchantments and the standalone active-item system used by the seed builds. |
 | Riot Data Dragon `en_US/item.json`, version 16.23.1 | <https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/item.json> | Canonical English item names for shared items. |
 | Riot Data Dragon `ar_AE/item.json`, version 16.23.1 | <https://ddragon.leagueoflegends.com/cdn/16.23.1/data/ar_AE/item.json> | Arabic item labels for shared items. |
@@ -38,7 +38,7 @@ unverified seed data.
 
 ## Snapshot policy
 
-- Patch label: `7.2d`.
+- Patch label: `7.3g`.
 - Snapshot `generatedAt`: `2026-12-04T00:00:00Z` for the bundled build.
 - Every seeded champion, item, rune, spell, and build is `verified: false` and
   `source: "seed"`. Matchup and tier files follow the Android contract, which

@@ -21,7 +21,7 @@ from .validate import validate_dir
 
 DEFAULT_SOURCE_URL = "https://ry2x.github.io/WildRift-Merged-Champion-Data/data_en_US.json"
 DEFAULT_AR_URL = "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/ar_AE/champion.json"
-DEFAULT_PATCH = "7.2d"
+DEFAULT_PATCH = "7.3g"
 SLUG_RE = re.compile(r"^[a-z0-9]+(?:-[a-z0-9]+)*$")
 TIER_KEYS = ("S+", "S", "A", "B", "C", "D")
 
@@ -218,7 +218,7 @@ def _assemble_builds(
         if not isinstance(boots, str) or not boots:
             raise BuildError(f"{label}: items.boots must be an id")
         if not isinstance(enchant, str):
-            raise BuildError(f"{label}: items.enchant must be a string (empty for 7.2d)")
+            raise BuildError(f"{label}: items.enchant must be a string (empty after 7.2)")
         referenced = list(core) + list(situational) + [boots] + ([enchant] if enchant else [])
         if len(referenced) != len(set(referenced)):
             raise BuildError(f"{label}: duplicate item ids in build")

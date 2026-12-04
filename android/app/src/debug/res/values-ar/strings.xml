@@ -44,7 +44,7 @@
     <string name="catalog_reason_positive">قوي ضد ياسو (+4.1% نسبة فوز)</string>
     <string name="catalog_reason_negative">الفريق ينقصه ضرر سحري</string>
     <string name="catalog_badge_community">مجتمعي · غير موثّق</string>
-    <string name="catalog_badge_patch">إصدار 7.2d</string>
+    <string name="catalog_badge_patch">إصدار 7.3g</string>
     <string name="catalog_tier_title">شارات التصنيف</string>
     <string name="catalog_score_title">النتيجة والتقدم</string>
     <string name="catalog_champion_ahri">آري</string>
@@ -68,7 +68,7 @@
 
     <string name="catalog_section_header">الاختيارات المقترحة</string>
     <string name="catalog_section_supporting">مرتبة حسب دورك والاختيارات الحالية</string>
-    <string name="catalog_data_source">البيانات: إصدار 7.2d · مجتمعي · آخر تحديث قبل يومين</string>
+    <string name="catalog_data_source">البيانات: إصدار 7.3g · مجتمعي · آخر تحديث قبل يومين</string>
     <string name="catalog_matchup_good">مواجهة مفضلة</string>
     <string name="catalog_matchup_bad">مواجهة صعبة</string>
 

@@ -29,12 +29,12 @@ python3 -m riftsense_pipeline build \
   --ar-url https://ddragon.leagueoflegends.com/cdn/16.23.1/data/ar_AE/champion.json \
   --seed-dir seed \
   --output dist \
-  --patch 7.2d \
+  --patch 7.3g \
   --generated-at 2026-12-04T00:00:00Z \
   --assets-dir ../android/app/src/main/assets/rift-data
 ```
 
-The command writes `dist/v1/7.2d/`, mirrors the manifest to
+The command writes `dist/v1/7.3g/`, mirrors the manifest to
 `dist/v1/latest/manifest.json` for incremental app sync, and replaces the asset
 directory with the same bytes. `--assets-dir` points at `rift-data/`, not at a
 versioned child: `SnapshotStore.loadBundled(context, "rift-data")` opens
@@ -43,7 +43,7 @@ versioned child: `SnapshotStore.loadBundled(context, "rift-data")` opens
 Validate an existing snapshot:
 
 ```bash
-python3 -m riftsense_pipeline validate --data-dir dist/v1/7.2d
+python3 -m riftsense_pipeline validate --data-dir dist/v1/7.3g
 ```
 
 Run the tests:
@@ -55,7 +55,7 @@ python3 -m unittest discover -s tests -v
 Other build options:
 
 - `--output DIR` defaults to `dist`; the published path is `DIR/v1/{patch}/`.
-- `--patch` defaults to `7.2d`.
+- `--patch` defaults to `7.3g`.
 - `--generated-at` accepts `YYYY-MM-DDTHH:MM:SSZ`; without it the pipeline uses
   `SOURCE_DATE_EPOCH`, then the current UTC time.
 - `--source-url` and `--ar-url` also accept local paths or `file://` URLs.
@@ -64,7 +64,7 @@ Other build options:
 ## Snapshot layout
 
 ```text
-v1/7.2d/
+v1/7.3g/
   manifest.json
   champions.json
   items.json
@@ -83,7 +83,7 @@ Manifest:
 ```json
 {
   "schemaVersion": 1,
-  "patch": "7.2d",
+  "patch": "7.3g",
   "generatedAt": "2026-12-04T00:00:00Z",
   "files": [{ "path": "champions.json", "sha256": "...", "bytes": 123 }]
 }
@@ -105,7 +105,7 @@ the extra role to `builds/{championId}-{role}.json`:
 
 Matchups use role directories, so both roles coexist without a suffix.
 
-### 7.2d enchant field
+### Enchant field (removed in 7.2)
 
 Riot removed boot enchantments in Patch 7.2 and replaced them with standalone
 active items. Build objects still carry the contract's `items.enchant` string;
@@ -170,7 +170,7 @@ See [`../data/SOURCES.md`](../data/SOURCES.md) for upstream URLs, access date,
 licences, and attribution. Champion identities come from the MIT-declared
 `ry2x/WildRift-Merged-Champion-Data` project; Arabic champion names come from
 Riot Data Dragon `ar_AE` 16.23.1. Items, runes, and spells are cross-checked
-against Riot's official Patch 7.2/7.2d notes and Data Dragon localisations.
+against Riot's official Patch 7.2 and 7.3g notes and Data Dragon localisations.
 
 No Riot images or other binaries are committed. The snapshot contains JSON only.
 Riot Games does not endorse or sponsor this project.

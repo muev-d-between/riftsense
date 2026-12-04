@@ -1,0 +1,18 @@
+{
+  "patch": "7.3g",
+  "role": "support",
+  "tiers": {
+    "A": [
+      "amumu"
+    ],
+    "B": [],
+    "C": [],
+    "D": [],
+    "S": [
+      "lux"
+    ],
+    "S+": [
+      "thresh"
+    ]
+  }
+}

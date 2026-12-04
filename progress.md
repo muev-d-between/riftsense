@@ -16,11 +16,11 @@
 
 **Next:** Stop here until the 07:00 Cairo window. Then start **P1 — Data pipeline** only if the owner confirms the P0.5 screenshots are acceptable. Do not start P1 before 07:00.
 
-**P1 pipeline/seed complete:** Python 3.12 pipeline with JSON Schemas, atomic publishing, manifest SHA-256, `v1/latest/manifest.json`, 20 pipeline tests passing. Seed snapshot: 143 champions, Arabic names, 10 builds for 8 champions, 10 matchups, 5 role tiers; bundled in `android/app/src/main/assets/rift-data/`.
+**P1 pipeline/seed complete:** Python 3.12 pipeline with JSON Schemas, atomic publishing, manifest SHA-256, `v1/latest/manifest.json`, 20 pipeline tests passing. Seed snapshot: **patch 7.3g** (current official patch, 2026-11-25), 143 champions, Arabic names, 10 builds for 8 champions, 10 matchups, 5 role tiers; bundled in `android/app/src/main/assets/rift-data/`.
 
 **P1 Android data complete:** Ktor sync, hash/size verification, atomic snapshot install, bundled offline load, startup + 24h WorkManager sync, localized patch/champion count. `core:data` 10 tests and app status tests pass.
 
-**P1 phase gate passed:** local gate: 20 pipeline tests + snapshot validation, 57 Android tests (including 14 Roborazzi goldens), lint 0, debug APKs built. GitHub Actions Android run `47365929457` passed in 8m23s; Data run `47365929394` passed and pushed `gh-pages` (latest manifest verified via API). Offline Android 17 screenshot: `docs/screenshots/p1/offline-data-status.png`.
+**P1 phase gate passed:** local gate: 20 pipeline tests + snapshot validation, 57 Android tests (including 14 Roborazzi goldens), lint 0, debug APKs built. Patch label corrected from outdated 7.2d to current **7.3g**; assets, `latest` manifest, debug strings, tests, and goldens rebuilt. GitHub Actions Android run `47365929457` and Data run `47365929394` passed on the prior commit; the 7.3g correction is awaiting its own final CI run. Offline Android 17 screenshot: `docs/screenshots/p1/offline-data-status.png` (shows 7.3g).
 
 **Next:** Stop P1. Before P2: owner enables GitHub Pages (public data URL currently 404), accepts the 8-champion seed coverage limitation, and then P2 can start. Do not begin P2 automatically.
 

@@ -21,12 +21,12 @@ class SnapshotStoreTest {
 
         val installed = store.install(manifest, files)
 
-        assertEquals("7.2d", installed.patch)
+        assertEquals("7.3g", installed.patch)
         assertEquals(1, installed.champions.champions.size)
         assertEquals("آري", installed.champions.champions.single().arabicName)
         assertEquals("ahri:mid", installed.builds.keys.single())
         assertEquals("mid:ahri", installed.matchups.keys.single())
-        assertEquals("7.2d", store.loadActive()?.patch)
+        assertEquals("7.3g", store.loadActive()?.patch)
     }
 
     @Test

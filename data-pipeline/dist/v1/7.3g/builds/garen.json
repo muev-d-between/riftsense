@@ -1,0 +1,46 @@
+{
+  "id": "garen",
+  "items": {
+    "boots": "plated-steelcaps",
+    "core": [
+      "black-cleaver",
+      "stridebreaker",
+      "dead-mans-plate"
+    ],
+    "enchant": "",
+    "situational": [
+      "deaths-dance",
+      "steraks-gage",
+      "force-of-nature"
+    ]
+  },
+  "patch": "7.3g",
+  "role": "baron",
+  "runes": {
+    "keystone": "conqueror",
+    "secondary": [
+      "triumph",
+      "legend-haste",
+      "last-stand",
+      "second-wind"
+    ]
+  },
+  "skillOrder": {
+    "first3": [
+      "Q",
+      "E",
+      "W"
+    ],
+    "max": [
+      "Q",
+      "E",
+      "W"
+    ]
+  },
+  "source": "seed",
+  "spells": [
+    "flash",
+    "ignite"
+  ],
+  "verified": false
+}

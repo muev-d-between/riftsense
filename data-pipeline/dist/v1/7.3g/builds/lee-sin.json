@@ -1,0 +1,46 @@
+{
+  "id": "lee-sin",
+  "items": {
+    "boots": "gluttonous-greaves",
+    "core": [
+      "trinity-force",
+      "eclipse",
+      "steraks-gage"
+    ],
+    "enchant": "",
+    "situational": [
+      "deaths-dance",
+      "guardian-angel",
+      "maw-of-malmortius"
+    ]
+  },
+  "patch": "7.3g",
+  "role": "jungle",
+  "runes": {
+    "keystone": "conqueror",
+    "secondary": [
+      "triumph",
+      "legend-haste",
+      "coup-de-grace",
+      "sudden-impact"
+    ]
+  },
+  "skillOrder": {
+    "first3": [
+      "Q",
+      "W",
+      "E"
+    ],
+    "max": [
+      "Q",
+      "W",
+      "E"
+    ]
+  },
+  "source": "seed",
+  "spells": [
+    "flash",
+    "smite"
+  ],
+  "verified": false
+}

@@ -3,155 +3,155 @@
     {
       "bytes": 4200,
       "path": "ar_names.json",
-      "sha256": "547cf51244863e62c7e396d1cf0a8c163d1dce1a8cedac19a1c9f951575d9dff"
+      "sha256": "3ba0c4f6c4e6ffe0ef7d30945b04fd39ce3d94f159cbbc295a49cc13ef57154b"
     },
     {
       "bytes": 672,
       "path": "builds/ahri.json",
-      "sha256": "0112f519628276d9eaada8129ed4671ccd7db4730a83ab8b6ea97f1e77f03600"
+      "sha256": "f3112aad96870a79ac4c390c07fedeb481a292b5b5a0fe31db7cf750bfde4d2c"
     },
     {
       "bytes": 696,
       "path": "builds/amumu-support.json",
-      "sha256": "a945c3c949af3932ed7b68321566b4edf947a7f68ff64cf93c87e3f96edfc549"
+      "sha256": "78326057c0c32c1f23b9502cf0bb38683bec12d84a25f12e6db738e90b12536d"
     },
     {
       "bytes": 675,
       "path": "builds/amumu.json",
-      "sha256": "3d2b24db26340cf3c8ece56c033beaeba40749324d3029ce291b2ab5c7201d63"
+      "sha256": "888a9dbe72284291932a5aa3fe9e11857f8513270185cbf8bf9744b16fdc3284"
     },
     {
       "bytes": 680,
       "path": "builds/garen.json",
-      "sha256": "a191694e89d23eb58f674b3749de92bf49aa1f4479ba7da781e3b769eea1ebb0"
+      "sha256": "6cb14fe2137e5a779f7df0b7b74819f9e44a02461453cc972ac97d96bfbb88b1"
     },
     {
       "bytes": 694,
       "path": "builds/jinx.json",
-      "sha256": "b6ba42203ee7ab1c97e95d331a4cbacfb97a444c66d97c319a6a974aa99e4df4"
+      "sha256": "7436a04815a75f2df0ced35176fa99e04275fe5fac904d952abde957c51e3474"
     },
     {
       "bytes": 684,
       "path": "builds/lee-sin.json",
-      "sha256": "a3fba98a2cd0cb29f3736027bad8e898ec8ea1c3f7cc7a4c675d1715b2e0304a"
+      "sha256": "07fff9fd2a55a871c7f245fb38e6e54543f726c5d3c86355ae6af1548a0b0a25"
     },
     {
       "bytes": 704,
       "path": "builds/lux-support.json",
-      "sha256": "80ac2cdc6c10c191b49e15397e172d3e6ab0b2842ef907a5c04142b431ce7fa7"
+      "sha256": "921d3be778b31d5831dd35732f49c9638ee7b2b76853a9d94934d2b1f9248f63"
     },
     {
       "bytes": 683,
       "path": "builds/lux.json",
-      "sha256": "d57406f0fc0c8dcd20d31f47bf2c6985e2622ef9bacb1078d20620e57691fb56"
+      "sha256": "efe9910008cffa4c6504b0812e3dbf2d6a02c02e20de26eae4b7535a206a5ac1"
     },
     {
       "bytes": 701,
       "path": "builds/thresh.json",
-      "sha256": "520ce958f01112ad6cb9ce7ffef660e0b5476a0b3e8f746427485a9ab74a99b0"
+      "sha256": "896e4f39c43c7b797ef5a0018410d779f590816c3988d8a807dab9a0bd3ea045"
     },
     {
       "bytes": 686,
       "path": "builds/yasuo.json",
-      "sha256": "0e7efc1670fb3504f0271b2ce2de3514d5896bf04ae002bbabc995e3db4d6d90"
+      "sha256": "1b17fc058466fa47ecad22e22e82875c461e0808bec33ded9fa3a06a77388d99"
     },
     {
       "bytes": 51146,
       "path": "champions.json",
-      "sha256": "526470c3f331411689c28d3b8abbb615aa5e9e0b8bf2db9b7eb64686777da7b7"
+      "sha256": "ddef0d55dce48e0beed92fdabba0b0f9951f23b654c9730eb93bfe6d97d2d5a3"
     },
     {
       "bytes": 19296,
       "path": "items.json",
-      "sha256": "0e146469a38d614c4b0ed90a37cf2bce2d70999ae7d1df6f77abda76615dfc4b"
+      "sha256": "dae88fe1ffce5c9559eca46430dda4aa0d385e29afd82467562799b067c5ff89"
     },
     {
       "bytes": 464,
       "path": "matchups/baron/garen.json",
-      "sha256": "b2f7049a9251e183d94ab0c41646fee5d54f508bcb940983a93549a43c807b7a"
+      "sha256": "31ab66e751a7d38f18ba3a0fd61e1e2557e4ecf49572b623fdec80ad2033bc71"
     },
     {
       "bytes": 460,
       "path": "matchups/dragon/jinx.json",
-      "sha256": "4cb79cee983a9e905b314eb8898634f2fe9e637924c50b929a1f023ae43f3003"
+      "sha256": "ff5dd73ed459b2e665a851578635d091e0c7d6ebaadad6a52ebcba166cd5db64"
     },
     {
       "bytes": 461,
       "path": "matchups/jungle/amumu.json",
-      "sha256": "6fb91bc912fb6a1712b46dd9721a2bc638da436283047f518574ea613209ef67"
+      "sha256": "cc9640864b2066ab9c0cf555875b958abf1c574ebbf0f94c483f1cd42c8e1836"
     },
     {
       "bytes": 462,
       "path": "matchups/jungle/lee-sin.json",
-      "sha256": "84d64947087670b45e8f5a60861b45bd174c8162280df3afef757a011b0c45f3"
+      "sha256": "1110366b8d5b7801013316ffdd22035230ee8f5d873517842c363e99f1dc8d7e"
     },
     {
       "bytes": 452,
       "path": "matchups/mid/ahri.json",
-      "sha256": "7293c3d18d6c9dfcb1e879b85a9ad34d2199ec02febcf4d7877ffdb74b6f784a"
+      "sha256": "62ead4ae57d13a9754f44450b3a277d8dcad85df2127ab042e0b654f81f5d97b"
     },
     {
       "bytes": 452,
       "path": "matchups/mid/lux.json",
-      "sha256": "f8ddfe9cf3cd914499d3b72ae48aae2a7d0a5d97ec880d1289e98c7f0935f016"
+      "sha256": "84fd6f653ae8cc271bf4014dca2897eb8240f76ceb8fd4d25f44ee609666d0f7"
     },
     {
       "bytes": 451,
       "path": "matchups/mid/yasuo.json",
-      "sha256": "cc2a240a474cc99f746bdcc54ead0013ff6545b3dcb048fe4e67e5c739b3cb8b"
+      "sha256": "8180207a437b40ade5982b84608facb4e8c93c5b9f1a15ebe7135f8cd5e3f2b6"
     },
     {
       "bytes": 460,
       "path": "matchups/support/amumu.json",
-      "sha256": "14bcbaadff48a33ee4661e3e15b89f7a955281aa437dcf91f13e8e965d6789bd"
+      "sha256": "495cfdc036863a4af544004fb7bbf641a7be34976f236867667f1bc62083aae7"
     },
     {
       "bytes": 461,
       "path": "matchups/support/lux.json",
-      "sha256": "deb70529e0dd2289246daede6f90a8dc3c742776888d6224cf9eda66377cb4c1"
+      "sha256": "ae5e394348f0e718a059cae44bc2ddeb2024c8ad7c13b42cb151fa2223326fe6"
     },
     {
       "bytes": 461,
       "path": "matchups/support/thresh.json",
-      "sha256": "d1f2ee92fda4a1ebc4f110500fec4c523a71208ece89f22d9853db8832737e51"
+      "sha256": "3d63066ba6afa5234c89f3f84e003834ef53ac3d4a30734fb998728cada507d1"
     },
     {
       "bytes": 9519,
       "path": "runes.json",
-      "sha256": "4184a698fe22eeccb3993f7121c4f67cffa4c47cf92b15fce2254027e89c20b4"
+      "sha256": "dbb88d6dcd28bb08318b718e2627d63f11e53450e3e199be2fdf4aefff2892f5"
     },
     {
       "bytes": 1373,
       "path": "spells.json",
-      "sha256": "aa2ed2e71567a16624a989bd49ecfee13d28d8f742688aef77e7868ab107b523"
+      "sha256": "36f0d7f1f1f94b26e53f596591196951bca1c7f175eb0d8cec1c02f445d37809"
     },
     {
       "bytes": 156,
       "path": "tiers/baron.json",
-      "sha256": "cd15526cf1d05e356dcf6e5d84358039238b48c4de443ee7249033efd00eecea"
+      "sha256": "29c9b34dfcbc9ef4a46625eb4a6b36b1b928b4af3bdcffc15fc712eb5e6789d7"
     },
     {
       "bytes": 156,
       "path": "tiers/dragon.json",
-      "sha256": "e5f1a7cbe6436928ac81ee0a0ae932178f710cabe96d66f72beab255cfa4442e"
+      "sha256": "ae9041838508167b81a253f16fad0b7fa7afd0bc17bbac1407c4fd47dfbeef30"
     },
     {
       "bytes": 178,
       "path": "tiers/jungle.json",
-      "sha256": "9a0d1bf510fae14494186907ff8ac432822807cb1633c661740b25dc3f46c460"
+      "sha256": "b4c7aa58a5421502392e12262c2f52ab613380ce4cdecfc460a105dd72243871"
     },
     {
       "bytes": 189,
       "path": "tiers/mid.json",
-      "sha256": "a732da01aa37c7a12c4d518dfc52af11cb59d5ab5cfdf46aa8ea4e39877f3e53"
+      "sha256": "7bf0e4ef3b02d372ff5a0529c916670d9287d0c0c84c2436be7d14e77be6291c"
     },
     {
       "bytes": 195,
       "path": "tiers/support.json",
-      "sha256": "5131ee5d847301d6d882b6f396c03453070d5e267f150fee636c3524901478df"
+      "sha256": "46c6ca8b93ffa804fb5ef42b64e9da989697187d3e4c4027ecdb2c7106cc224f"
     }
   ],
   "generatedAt": "2026-12-04T00:00:00Z",
-  "patch": "7.2d",
+  "patch": "7.3g",
   "schemaVersion": 1
 }

@@ -34,7 +34,7 @@ class DataSyncClientTest {
 
         assertTrue(result is SyncResult.Updated)
         assertEquals(1, (result as SyncResult.Updated).status.championCount)
-        assertEquals("7.2d", store.loadActive()?.patch)
+        assertEquals("7.3g", store.loadActive()?.patch)
     }
 
     @Test
@@ -107,8 +107,8 @@ class DataSyncClientTest {
             val path = request.url.encodedPath
             val payload = when {
                 path.endsWith("/latest/manifest.json") -> manifest
-                path.contains("/7.2d/") -> {
-                    val relative = path.substringAfter("/7.2d/")
+                path.contains("/7.3g/") -> {
+                    val relative = path.substringAfter("/7.3g/")
                     files[relative] ?: throw IOException("Missing fixture $relative")
                 }
 

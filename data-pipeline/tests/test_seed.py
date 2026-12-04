@@ -14,9 +14,9 @@ PIPELINE_ROOT = Path(__file__).resolve().parents[1]
 REPO_ROOT = PIPELINE_ROOT.parent
 SEED_DIR = PIPELINE_ROOT / "seed"
 FIXTURES = Path(__file__).resolve().parent / "fixtures"
-DIST = PIPELINE_ROOT / "dist" / "v1" / "7.2d"
+DIST = PIPELINE_ROOT / "dist" / "v1" / "7.3g"
 ASSETS = REPO_ROOT / "android" / "app" / "src" / "main" / "assets" / "rift-data"
-PATCH = "7.2d"
+PATCH = "7.3g"
 GENERATED_AT = "2026-12-04T00:00:00Z"
 
 SEEDED_ROLES = {
