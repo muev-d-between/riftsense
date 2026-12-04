@@ -47,7 +47,9 @@ jobs:
           python3 -m riftsense_pipeline build \
             --output dist \
             --generated-at "$(date -u +%Y-%m-%dT%H:%M:%SZ)"
-          python3 -m riftsense_pipeline validate --data-dir dist/v1/7.2d
+          patch="$(python3 -c 'import json; print(json.load(open("dist/v1/latest/manifest.json"))["patch"])')"
+          test -n "$patch"
+          python3 -m riftsense_pipeline validate --data-dir "dist/v1/$patch"
 
       - name: Upload data snapshot
         uses: actions/upload-artifact@v7
