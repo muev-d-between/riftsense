@@ -1,0 +1,46 @@
+{
+  "id": "kog-maw",
+  "items": {
+    "boots": "gluttonous-greaves",
+    "core": [
+      "blade-of-the-ruined-king",
+      "immortal-shieldbow",
+      "terminus"
+    ],
+    "enchant": "",
+    "situational": [
+      "wits-end",
+      "deaths-dance",
+      "guardian-angel"
+    ]
+  },
+  "patch": "7.3g",
+  "role": "dragon",
+  "runes": {
+    "keystone": "lethal-tempo",
+    "secondary": [
+      "brutal",
+      "triumph",
+      "legend-alacrity",
+      "last-stand"
+    ]
+  },
+  "skillOrder": {
+    "first3": [
+      "Q",
+      "W",
+      "E"
+    ],
+    "max": [
+      "Q",
+      "W",
+      "E"
+    ]
+  },
+  "source": "seed",
+  "spells": [
+    "flash",
+    "heal"
+  ],
+  "verified": false
+}

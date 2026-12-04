@@ -1,0 +1,46 @@
+{
+  "id": "kennen",
+  "items": {
+    "boots": "sorcerers-shoes",
+    "core": [
+      "hextech-rocketbelt",
+      "riftmaker",
+      "liandrys-torment"
+    ],
+    "enchant": "",
+    "situational": [
+      "zhonyas-hourglass",
+      "spirit-visage",
+      "morellonomicon"
+    ]
+  },
+  "patch": "7.3g",
+  "role": "baron",
+  "runes": {
+    "keystone": "conqueror",
+    "secondary": [
+      "brutal",
+      "triumph",
+      "legend-alacrity",
+      "last-stand"
+    ]
+  },
+  "skillOrder": {
+    "first3": [
+      "Q",
+      "E",
+      "W"
+    ],
+    "max": [
+      "Q",
+      "E",
+      "W"
+    ]
+  },
+  "source": "seed",
+  "spells": [
+    "flash",
+    "teleport"
+  ],
+  "verified": false
+}

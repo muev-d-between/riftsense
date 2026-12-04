@@ -1,0 +1,28 @@
+{
+  "id": "tristana",
+  "patch": "7.3g",
+  "role": "dragon",
+  "synergy": [],
+  "vs": [
+    {
+      "id": "corki",
+      "rating": 2
+    },
+    {
+      "id": "ezreal",
+      "rating": 2
+    },
+    {
+      "id": "jhin",
+      "rating": 2
+    },
+    {
+      "id": "twitch",
+      "rating": -1
+    },
+    {
+      "id": "vayne",
+      "rating": -1
+    }
+  ]
+}

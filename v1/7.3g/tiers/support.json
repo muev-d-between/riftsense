@@ -3,16 +3,49 @@
   "role": "support",
   "tiers": {
     "A": [
-      "amumu"
+      "karma",
+      "nami",
+      "rakan",
+      "braum",
+      "senna"
     ],
-    "B": [],
-    "C": [],
+    "B": [
+      "alistar",
+      "amumu",
+      "bard",
+      "blitzcrank",
+      "brand",
+      "galio",
+      "hwei",
+      "lux",
+      "malphite",
+      "maokai",
+      "morgana",
+      "ornn",
+      "rell",
+      "seraphine",
+      "sona",
+      "soraka",
+      "swain",
+      "veigar",
+      "velkoz",
+      "yuumi",
+      "zyra"
+    ],
+    "C": [
+      "pyke",
+      "zilean"
+    ],
     "D": [],
     "S": [
-      "lux"
+      "nautilus",
+      "leona",
+      "milio",
+      "janna"
     ],
     "S+": [
-      "thresh"
+      "thresh",
+      "lulu"
     ]
   }
 }

@@ -1,0 +1,28 @@
+{
+  "id": "yasuo",
+  "patch": "7.3g",
+  "role": "baron",
+  "synergy": [],
+  "vs": [
+    {
+      "id": "akali",
+      "rating": 1
+    },
+    {
+      "id": "aurora",
+      "rating": 1
+    },
+    {
+      "id": "nidalee",
+      "rating": 1
+    },
+    {
+      "id": "volibear",
+      "rating": -2
+    },
+    {
+      "id": "warwick",
+      "rating": -2
+    }
+  ]
+}

@@ -2,13 +2,39 @@
   "patch": "7.3g",
   "role": "dragon",
   "tiers": {
-    "A": [],
-    "B": [],
-    "C": [],
+    "A": [
+      "ashe",
+      "jhin",
+      "miss-fortune",
+      "lucian",
+      "zeri"
+    ],
+    "B": [
+      "corki",
+      "draven",
+      "kalista",
+      "kog-maw",
+      "samira",
+      "senna",
+      "sivir",
+      "tristana",
+      "varus",
+      "yunara"
+    ],
+    "C": [
+      "smolder",
+      "twitch"
+    ],
     "D": [],
-    "S": [],
+    "S": [
+      "caitlyn",
+      "ezreal",
+      "xayah",
+      "vayne"
+    ],
     "S+": [
-      "jinx"
+      "jinx",
+      "kaisa"
     ]
   }
 }

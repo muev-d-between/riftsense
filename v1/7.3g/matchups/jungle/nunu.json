@@ -1,0 +1,28 @@
+{
+  "id": "nunu",
+  "patch": "7.3g",
+  "role": "jungle",
+  "synergy": [],
+  "vs": [
+    {
+      "id": "darius",
+      "rating": 2
+    },
+    {
+      "id": "dr-mundo",
+      "rating": 2
+    },
+    {
+      "id": "hecarim",
+      "rating": 2
+    },
+    {
+      "id": "sylas",
+      "rating": -1
+    },
+    {
+      "id": "taliyah",
+      "rating": -1
+    }
+  ]
+}

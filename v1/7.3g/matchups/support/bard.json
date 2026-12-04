@@ -1,0 +1,28 @@
+{
+  "id": "bard",
+  "patch": "7.3g",
+  "role": "support",
+  "synergy": [],
+  "vs": [
+    {
+      "id": "alistar",
+      "rating": 1
+    },
+    {
+      "id": "amumu",
+      "rating": 1
+    },
+    {
+      "id": "blitzcrank",
+      "rating": 1
+    },
+    {
+      "id": "pyke",
+      "rating": -1
+    },
+    {
+      "id": "zyra",
+      "rating": -1
+    }
+  ]
+}

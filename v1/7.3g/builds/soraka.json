@@ -1,0 +1,46 @@
+{
+  "id": "soraka",
+  "items": {
+    "boots": "ionian-boots-of-lucidity",
+    "core": [
+      "staff-of-flowing-water",
+      "ardent-censer",
+      "mikaels-blessing"
+    ],
+    "enchant": "",
+    "situational": [
+      "redemption",
+      "harmonic-echo",
+      "shurelyas-battlesong"
+    ]
+  },
+  "patch": "7.3g",
+  "role": "support",
+  "runes": {
+    "keystone": "aery",
+    "secondary": [
+      "manaflow-band",
+      "transcendence",
+      "revitalize",
+      "font-of-life"
+    ]
+  },
+  "skillOrder": {
+    "first3": [
+      "Q",
+      "E",
+      "W"
+    ],
+    "max": [
+      "Q",
+      "E",
+      "W"
+    ]
+  },
+  "source": "seed",
+  "spells": [
+    "flash",
+    "exhaust"
+  ],
+  "verified": false
+}

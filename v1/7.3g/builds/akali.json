@@ -1,0 +1,46 @@
+{
+  "id": "akali",
+  "items": {
+    "boots": "ionian-boots-of-lucidity",
+    "core": [
+      "riftmaker",
+      "youmuus-ghostblade",
+      "duskblade-of-draktharr"
+    ],
+    "enchant": "",
+    "situational": [
+      "serpents-fang",
+      "deaths-dance",
+      "guardian-angel"
+    ]
+  },
+  "patch": "7.3g",
+  "role": "baron",
+  "runes": {
+    "keystone": "electrocute",
+    "secondary": [
+      "sudden-impact",
+      "eyeball-collector",
+      "relentless-hunter",
+      "brutal"
+    ]
+  },
+  "skillOrder": {
+    "first3": [
+      "Q",
+      "E",
+      "W"
+    ],
+    "max": [
+      "Q",
+      "E",
+      "W"
+    ]
+  },
+  "source": "seed",
+  "spells": [
+    "flash",
+    "ignite"
+  ],
+  "verified": false
+}

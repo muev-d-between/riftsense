@@ -1,0 +1,46 @@
+{
+  "id": "rell",
+  "items": {
+    "boots": "ionian-boots-of-lucidity",
+    "core": [
+      "locket-of-the-iron-solari",
+      "knights-vow",
+      "thornmail"
+    ],
+    "enchant": "",
+    "situational": [
+      "zekes-convergence",
+      "redemption",
+      "randuins-omen"
+    ]
+  },
+  "patch": "7.3g",
+  "role": "support",
+  "runes": {
+    "keystone": "guardian",
+    "secondary": [
+      "font-of-life",
+      "bone-plating",
+      "overgrowth",
+      "demolish"
+    ]
+  },
+  "skillOrder": {
+    "first3": [
+      "Q",
+      "E",
+      "W"
+    ],
+    "max": [
+      "Q",
+      "E",
+      "W"
+    ]
+  },
+  "source": "seed",
+  "spells": [
+    "flash",
+    "ignite"
+  ],
+  "verified": false
+}

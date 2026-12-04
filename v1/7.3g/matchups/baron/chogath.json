@@ -1,0 +1,28 @@
+{
+  "id": "chogath",
+  "patch": "7.3g",
+  "role": "baron",
+  "synergy": [],
+  "vs": [
+    {
+      "id": "darius",
+      "rating": 2
+    },
+    {
+      "id": "dr-mundo",
+      "rating": 2
+    },
+    {
+      "id": "garen",
+      "rating": 2
+    },
+    {
+      "id": "kayle",
+      "rating": -2
+    },
+    {
+      "id": "teemo",
+      "rating": -2
+    }
+  ]
+}

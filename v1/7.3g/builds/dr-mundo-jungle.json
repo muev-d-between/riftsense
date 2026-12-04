@@ -1,0 +1,46 @@
+{
+  "id": "dr-mundo",
+  "items": {
+    "boots": "plated-steelcaps",
+    "core": [
+      "heartsteel",
+      "sunfire-aegis",
+      "thornmail"
+    ],
+    "enchant": "",
+    "situational": [
+      "randuins-omen",
+      "force-of-nature",
+      "kaenic-rookern"
+    ]
+  },
+  "patch": "7.3g",
+  "role": "jungle",
+  "runes": {
+    "keystone": "grasp-of-the-undying",
+    "secondary": [
+      "font-of-life",
+      "second-wind",
+      "overgrowth",
+      "demolish"
+    ]
+  },
+  "skillOrder": {
+    "first3": [
+      "Q",
+      "E",
+      "W"
+    ],
+    "max": [
+      "Q",
+      "E",
+      "W"
+    ]
+  },
+  "source": "seed",
+  "spells": [
+    "flash",
+    "smite"
+  ],
+  "verified": false
+}

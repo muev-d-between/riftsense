@@ -1,0 +1,28 @@
+{
+  "id": "darius",
+  "patch": "7.3g",
+  "role": "baron",
+  "synergy": [],
+  "vs": [
+    {
+      "id": "akali",
+      "rating": 2
+    },
+    {
+      "id": "ambessa",
+      "rating": 2
+    },
+    {
+      "id": "camille",
+      "rating": 2
+    },
+    {
+      "id": "kayle",
+      "rating": -2
+    },
+    {
+      "id": "teemo",
+      "rating": -2
+    }
+  ]
+}

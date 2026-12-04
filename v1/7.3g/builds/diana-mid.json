@@ -1,0 +1,46 @@
+{
+  "id": "diana",
+  "items": {
+    "boots": "sorcerers-shoes",
+    "core": [
+      "nashors-tooth",
+      "hextech-rocketbelt",
+      "rabadons-deathcap"
+    ],
+    "enchant": "",
+    "situational": [
+      "zhonyas-hourglass",
+      "banshees-veil",
+      "morellonomicon"
+    ]
+  },
+  "patch": "7.3g",
+  "role": "mid",
+  "runes": {
+    "keystone": "electrocute",
+    "secondary": [
+      "sudden-impact",
+      "eyeball-collector",
+      "relentless-hunter",
+      "axiom-arcanist"
+    ]
+  },
+  "skillOrder": {
+    "first3": [
+      "Q",
+      "E",
+      "W"
+    ],
+    "max": [
+      "Q",
+      "E",
+      "W"
+    ]
+  },
+  "source": "seed",
+  "spells": [
+    "flash",
+    "ignite"
+  ],
+  "verified": false
+}

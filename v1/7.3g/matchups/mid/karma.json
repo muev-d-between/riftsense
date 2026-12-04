@@ -1,0 +1,28 @@
+{
+  "id": "karma",
+  "patch": "7.3g",
+  "role": "mid",
+  "synergy": [],
+  "vs": [
+    {
+      "id": "galio",
+      "rating": 1
+    },
+    {
+      "id": "jayce",
+      "rating": 1
+    },
+    {
+      "id": "rumble",
+      "rating": 1
+    },
+    {
+      "id": "talon",
+      "rating": -1
+    },
+    {
+      "id": "zed",
+      "rating": -1
+    }
+  ]
+}
