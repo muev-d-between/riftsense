@@ -110,7 +110,7 @@ cd android
 ./gradlew :core:engine:test :core:engine:jacocoTestCoverageVerification
 ```
 
-The engine has 85 tests (34 golden scenarios) and 96.63% line coverage. The JaCoCo gate fails below 90%.
+The engine has 85 tests (33 golden scenarios) and 96.63% line coverage. The JaCoCo gate fails below 90%.
 
 ### Data pipeline
 

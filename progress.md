@@ -38,7 +38,7 @@
 
 **P3 config complete:** `engine_config.json` and `build_rules.json` ship in the snapshot (430 files), are schema-validated, and keep old snapshots readable through defaults.
 
-**P3 local gate passed:** 24 pipeline tests + validation; 81 Android unit/screenshot tests + 85 engine tests (34 golden scenarios); engine line coverage **96.63%**; 20 Roborazzi goldens; lint 0; debug APKs built. The coverage gate fails below 90%.
+**P3 local gate passed:** 24 pipeline tests + validation; 81 Android unit/screenshot tests + 85 engine tests (33 golden scenarios); engine line coverage **96.63%**; 20 Roborazzi goldens; lint 0; debug APKs built. The coverage gate fails below 90%.
 
 **P3 CI and hosting passed:** Android run [47400816538](https://github.com/muev-d-between/riftsense/actions/runs/47400816538) passed in 2m16s; Data run [47400816764](https://github.com/muev-d-between/riftsense/actions/runs/47400816764) passed and published **430 files**. The live `v1/latest/manifest.json` is patch `7.3g`, generatedAt `2026-12-04T18:44:01Z`; `engine_config.json` and `build_rules.json` (10 rules) are live.
 
