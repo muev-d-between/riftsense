@@ -20,11 +20,11 @@
 
 **P1 Android data complete:** Ktor sync, hash/size verification, atomic snapshot install, bundled offline load, startup + 24h WorkManager sync, localized patch/champion count. `core:data` 10 tests and app status tests pass.
 
-**P1 local gate passed:** 20 pipeline tests + snapshot validation, 57 Android tests (including 14 Roborazzi goldens), lint 0, debug APKs built. Offline Android 17 screenshot shows `Patch 7.2d · 143 champions · Community` in `docs/screenshots/p1/offline-data-status.png`.
+**P1 phase gate passed:** local gate: 20 pipeline tests + snapshot validation, 57 Android tests (including 14 Roborazzi goldens), lint 0, debug APKs built. GitHub Actions Android run `47365929457` passed in 8m23s; Data run `47365929394` passed and pushed `gh-pages` (latest manifest verified via API). Offline Android 17 screenshot: `docs/screenshots/p1/offline-data-status.png`.
 
-**Next:** Push P1 and verify both GitHub workflows (Android + Data). Do not start P2 until both are green and seed coverage limitations are accepted.
+**Next:** Stop P1. Before P2: owner enables GitHub Pages (public data URL currently 404), accepts the 8-champion seed coverage limitation, and then P2 can start. Do not begin P2 automatically.
 
-**Pending:** Branch protection is still recommended but not enabled. Full build coverage for all 143 champions remains a content task before P2 sign-off; only 8 champions have seed builds. Runtime review on API 26–34 is deferred to the P5 device matrix.
+**Pending:** GitHub Pages is not enabled (`gh-pages` exists; public URL 404). Branch protection remains recommended but not enabled. Full build coverage for all 143 champions is still a content task before P2 F1 sign-off; only 8 champions have seed builds. Runtime review on API 26–34 is deferred to the P5 device matrix.
 
 ## End-of-day status — 2026-12-03
 

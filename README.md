@@ -99,7 +99,7 @@ python3 -m riftsense_pipeline build --output dist --assets-dir ../android/app/sr
 python3 -m riftsense_pipeline validate --data-dir dist/v1/7.2d
 ```
 
-Publishing to GitHub Pages is handled by `.github/workflows/data.yml`; the owner must enable Pages for the `gh-pages` branch.
+Publishing to GitHub Pages is handled by `.github/workflows/data.yml`. The workflow has published the `gh-pages` branch; the owner must enable Pages for that branch before the public data URL resolves.
 
 ### Repository identity
 

@@ -25,7 +25,7 @@ The P1 data workflow publishes to the `gh-pages` branch. In **Settings → Pages
 https://muev-d-between.github.io/riftsense/v1/
 ```
 
-The first push to `main` that touches `data/` or `data-pipeline/` creates the branch. Verify `v1/latest/manifest.json` resolves after Pages is enabled.
+The `gh-pages` branch now exists and contains `v1/latest/manifest.json`. Verify the public URL resolves after Pages is enabled.
 
 ## 4. Create the release signing key once
 
