@@ -36,6 +36,7 @@ All notable user-visible changes are recorded here. The format follows [Keep a C
 - App and fake-game debug APKs are produced.
 - 24 pipeline tests pass, including coverage, latest-manifest, hash, schema, reference, generator-drift, and failed-publish safety checks.
 - 96 Android unit/screenshot tests pass, including 25 visual goldens (14 design catalog + 6 P2 + 5 P4 screens); 86 engine tests pass with 96.64% line coverage (33 golden scenarios); 10 draft-board tests pass. Lint is clean.
+- P4 CI on `d583f35`: Android run `47406999944` passes in 2m22s. Data stays at the P3 green snapshot (430 files).
 - P3 CI on `3f42627`: Android run `47400816538` passes in 2m16s; Data run `47400816764` passes and publishes 430 files. The live latest manifest includes `engine_config.json` and 10 `build_rules.json` rules.
 - P2 CI on `e6c5be9`: Android run `47391544671` passes in 2m34s; Data run `47391544787` passes and publishes 428 files / 209 builds. The live latest manifest is `7.3g` with generatedAt `2026-12-04T17:51:55Z`.
 - Final P1 patch-update CI on `544c390`: Android run `47370630653` and Data run `47370630674` pass; the Data workflow published `gh-pages` with `7.3g` and removed the stale `7.2d` snapshot.

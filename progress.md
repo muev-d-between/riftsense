@@ -46,9 +46,11 @@
 
 **P4 local gate passed:** 24 pipeline tests + validation; 96 Android unit/screenshot tests (including 25 Roborazzi goldens: 14 catalog + 6 P2 + 5 P4); 86 engine tests at 96.64% line coverage; 10 draft-board tests; lint 0; debug APKs built. Device proof: `docs/screenshots/p4/device_draft_board.png`; filled/results/build proof is in `docs/screenshots/p4/p4_draft_*.png`.
 
-**Next:** Push P4 and verify Android + Data workflows. Data is unchanged at 430 files. Then stop at P4; do not start P5 automatically.
+**P4 CI passed:** Android run [47406999944](https://github.com/muev-d-between/riftsense/actions/runs/47406999944) passed in 2m22s (lint, tests, goldens, engine coverage gate, APK). Data is unchanged from the green P3 snapshot: 430 files at `2026-12-04T18:44:01Z`.
 
-**Pending:** Seed build quality is plausible but not champion-optimal; community verification remains. Branch protection remains recommended but not enabled. Runtime review on API 26–34 is deferred to the P5 device matrix. GitHub Actions run lists on the public repo may retain old private-run links.
+**Next:** Stop at P4. P5 (floating overlay, permissions, device matrix) is not started; do not begin automatically.
+
+**Pending:** Seed build quality is plausible but not champion-optimal; community verification remains. Branch protection remains recommended but not enabled. Runtime review on API 26–34 is deferred to the P5 device matrix. Filled/results P4 device automation was limited by the shared chat device; deterministic goldens cover those states. GitHub Actions run lists on the public repo may retain old private-run links.
 
 ## End-of-day status — 2026-12-03
 

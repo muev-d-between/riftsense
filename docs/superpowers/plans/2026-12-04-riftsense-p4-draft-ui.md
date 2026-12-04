@@ -52,5 +52,5 @@
 ### Task 6: Goldens, device, CI
 
 - [x] 5 Roborazzi goldens (empty EN/AR, filled, results, build).
-- [ ] API 37 device screenshots.
-- [ ] Full gate + CI; stop at P4.
+- [x] API 37 draft-board screenshot; filled/results/build goldens.
+- [x] Full gate + CI; stop at P4.
