@@ -217,6 +217,7 @@ class PipelineTest(unittest.TestCase):
             output or self.output,
             patch=PATCH,
             generated_at=GENERATED_AT,
+            enforce_coverage=False,
         )
         return result.patch_dir
 

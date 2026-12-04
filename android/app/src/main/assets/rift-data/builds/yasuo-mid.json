@@ -1,0 +1,46 @@
+{
+  "id": "yasuo",
+  "items": {
+    "boots": "gluttonous-greaves",
+    "core": [
+      "immortal-shieldbow",
+      "infinity-edge",
+      "bloodthirster"
+    ],
+    "enchant": "",
+    "situational": [
+      "deaths-dance",
+      "guardian-angel",
+      "wits-end"
+    ]
+  },
+  "patch": "7.3g",
+  "role": "mid",
+  "runes": {
+    "keystone": "lethal-tempo",
+    "secondary": [
+      "triumph",
+      "legend-alacrity",
+      "last-stand",
+      "bone-plating"
+    ]
+  },
+  "skillOrder": {
+    "first3": [
+      "Q",
+      "E",
+      "W"
+    ],
+    "max": [
+      "Q",
+      "E",
+      "W"
+    ]
+  },
+  "source": "seed",
+  "spells": [
+    "flash",
+    "exhaust"
+  ],
+  "verified": false
+}

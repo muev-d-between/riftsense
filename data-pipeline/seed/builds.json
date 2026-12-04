@@ -1,6 +1,96 @@
 {
   "builds": [
     {
+      "id": "aatrox",
+      "items": {
+        "boots": "plated-steelcaps",
+        "core": [
+          "black-cleaver",
+          "deaths-dance",
+          "steraks-gage"
+        ],
+        "enchant": "",
+        "situational": [
+          "thornmail",
+          "spirit-visage",
+          "guardian-angel"
+        ]
+      },
+      "role": "baron",
+      "runes": {
+        "keystone": "conqueror",
+        "secondary": [
+          "brutal",
+          "triumph",
+          "legend-alacrity",
+          "last-stand"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "E",
+          "W"
+        ],
+        "max": [
+          "Q",
+          "E",
+          "W"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "teleport"
+      ],
+      "verified": false
+    },
+    {
+      "id": "aatrox",
+      "items": {
+        "boots": "plated-steelcaps",
+        "core": [
+          "black-cleaver",
+          "deaths-dance",
+          "steraks-gage"
+        ],
+        "enchant": "",
+        "situational": [
+          "thornmail",
+          "spirit-visage",
+          "guardian-angel"
+        ]
+      },
+      "role": "jungle",
+      "runes": {
+        "keystone": "conqueror",
+        "secondary": [
+          "brutal",
+          "triumph",
+          "legend-alacrity",
+          "last-stand"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "E",
+          "W"
+        ],
+        "max": [
+          "Q",
+          "E",
+          "W"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "smite"
+      ],
+      "verified": false
+    },
+    {
       "id": "ahri",
       "items": {
         "boots": "sorcerers-shoes",
@@ -45,27 +135,297 @@
       "verified": false
     },
     {
-      "id": "yasuo",
+      "id": "akali",
       "items": {
-        "boots": "gluttonous-greaves",
+        "boots": "ionian-boots-of-lucidity",
         "core": [
-          "immortal-shieldbow",
-          "infinity-edge",
-          "bloodthirster"
+          "riftmaker",
+          "youmuus-ghostblade",
+          "duskblade-of-draktharr"
         ],
         "enchant": "",
         "situational": [
+          "serpents-fang",
           "deaths-dance",
-          "guardian-angel",
-          "wits-end"
+          "guardian-angel"
+        ]
+      },
+      "role": "baron",
+      "runes": {
+        "keystone": "electrocute",
+        "secondary": [
+          "sudden-impact",
+          "eyeball-collector",
+          "relentless-hunter",
+          "brutal"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "E",
+          "W"
+        ],
+        "max": [
+          "Q",
+          "E",
+          "W"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "ignite"
+      ],
+      "verified": false
+    },
+    {
+      "id": "akali",
+      "items": {
+        "boots": "sorcerers-shoes",
+        "core": [
+          "riftmaker",
+          "hextech-rocketbelt",
+          "rabadons-deathcap"
+        ],
+        "enchant": "",
+        "situational": [
+          "zhonyas-hourglass",
+          "banshees-veil",
+          "morellonomicon"
         ]
       },
       "role": "mid",
       "runes": {
-        "keystone": "lethal-tempo",
+        "keystone": "electrocute",
         "secondary": [
+          "sudden-impact",
+          "eyeball-collector",
+          "relentless-hunter",
+          "axiom-arcanist"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "E",
+          "W"
+        ],
+        "max": [
+          "Q",
+          "E",
+          "W"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "ignite"
+      ],
+      "verified": false
+    },
+    {
+      "id": "akshan",
+      "items": {
+        "boots": "ionian-boots-of-lucidity",
+        "core": [
+          "essence-reaver",
+          "youmuus-ghostblade",
+          "duskblade-of-draktharr"
+        ],
+        "enchant": "",
+        "situational": [
+          "serpents-fang",
+          "deaths-dance",
+          "guardian-angel"
+        ]
+      },
+      "role": "mid",
+      "runes": {
+        "keystone": "electrocute",
+        "secondary": [
+          "sudden-impact",
+          "eyeball-collector",
+          "relentless-hunter",
+          "brutal"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "E",
+          "W"
+        ],
+        "max": [
+          "Q",
+          "E",
+          "W"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "ignite"
+      ],
+      "verified": false
+    },
+    {
+      "id": "alistar",
+      "items": {
+        "boots": "ionian-boots-of-lucidity",
+        "core": [
+          "locket-of-the-iron-solari",
+          "knights-vow",
+          "thornmail"
+        ],
+        "enchant": "",
+        "situational": [
+          "zekes-convergence",
+          "redemption",
+          "randuins-omen"
+        ]
+      },
+      "role": "support",
+      "runes": {
+        "keystone": "guardian",
+        "secondary": [
+          "font-of-life",
+          "bone-plating",
+          "overgrowth",
+          "demolish"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "E",
+          "W"
+        ],
+        "max": [
+          "Q",
+          "E",
+          "W"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "ignite"
+      ],
+      "verified": false
+    },
+    {
+      "id": "ambessa",
+      "items": {
+        "boots": "plated-steelcaps",
+        "core": [
+          "eclipse",
+          "black-cleaver",
+          "deaths-dance"
+        ],
+        "enchant": "",
+        "situational": [
+          "thornmail",
+          "spirit-visage",
+          "guardian-angel"
+        ]
+      },
+      "role": "baron",
+      "runes": {
+        "keystone": "conqueror",
+        "secondary": [
+          "brutal",
           "triumph",
           "legend-alacrity",
+          "last-stand"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "E",
+          "W"
+        ],
+        "max": [
+          "Q",
+          "E",
+          "W"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "teleport"
+      ],
+      "verified": false
+    },
+    {
+      "id": "ambessa",
+      "items": {
+        "boots": "plated-steelcaps",
+        "core": [
+          "eclipse",
+          "black-cleaver",
+          "deaths-dance"
+        ],
+        "enchant": "",
+        "situational": [
+          "thornmail",
+          "spirit-visage",
+          "guardian-angel"
+        ]
+      },
+      "role": "jungle",
+      "runes": {
+        "keystone": "conqueror",
+        "secondary": [
+          "brutal",
+          "triumph",
+          "legend-alacrity",
+          "last-stand"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "E",
+          "W"
+        ],
+        "max": [
+          "Q",
+          "E",
+          "W"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "smite"
+      ],
+      "verified": false
+    },
+    {
+      "id": "amumu",
+      "items": {
+        "boots": "plated-steelcaps",
+        "core": [
+          "sunfire-aegis",
+          "thornmail",
+          "abyssal-mask"
+        ],
+        "enchant": "",
+        "situational": [
+          "frozen-heart",
+          "force-of-nature",
+          "randuins-omen"
+        ]
+      },
+      "role": "jungle",
+      "runes": {
+        "keystone": "conqueror",
+        "secondary": [
+          "triumph",
+          "legend-haste",
           "last-stand",
           "bone-plating"
         ]
@@ -85,7 +445,2527 @@
       "source": "seed",
       "spells": [
         "flash",
+        "smite"
+      ],
+      "verified": false
+    },
+    {
+      "id": "amumu",
+      "items": {
+        "boots": "ionian-boots-of-lucidity",
+        "core": [
+          "locket-of-the-iron-solari",
+          "zekes-convergence",
+          "abyssal-mask"
+        ],
+        "enchant": "",
+        "situational": [
+          "thornmail",
+          "frozen-heart",
+          "redemption"
+        ]
+      },
+      "role": "support",
+      "runes": {
+        "keystone": "guardian",
+        "secondary": [
+          "font-of-life",
+          "bone-plating",
+          "overgrowth",
+          "hexflash"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "E",
+          "W"
+        ],
+        "max": [
+          "Q",
+          "E",
+          "W"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "ignite"
+      ],
+      "verified": false
+    },
+    {
+      "id": "annie",
+      "items": {
+        "boots": "sorcerers-shoes",
+        "core": [
+          "ludens-echo",
+          "rabadons-deathcap",
+          "infinity-orb"
+        ],
+        "enchant": "",
+        "situational": [
+          "zhonyas-hourglass",
+          "morellonomicon",
+          "banshees-veil"
+        ]
+      },
+      "role": "mid",
+      "runes": {
+        "keystone": "electrocute",
+        "secondary": [
+          "sudden-impact",
+          "eyeball-collector",
+          "relentless-hunter",
+          "brutal"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "E",
+          "W"
+        ],
+        "max": [
+          "Q",
+          "E",
+          "W"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "ignite"
+      ],
+      "verified": false
+    },
+    {
+      "id": "ashe",
+      "items": {
+        "boots": "gluttonous-greaves",
+        "core": [
+          "kraken-slayer",
+          "infinity-edge",
+          "lord-dominiks-regards"
+        ],
+        "enchant": "",
+        "situational": [
+          "guardian-angel",
+          "bloodthirster",
+          "mortal-reminder"
+        ]
+      },
+      "role": "dragon",
+      "runes": {
+        "keystone": "lethal-tempo",
+        "secondary": [
+          "brutal",
+          "triumph",
+          "legend-alacrity",
+          "coup-de-grace"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "W",
+          "E"
+        ],
+        "max": [
+          "Q",
+          "W",
+          "E"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "barrier"
+      ],
+      "verified": false
+    },
+    {
+      "id": "aurelion-sol",
+      "items": {
+        "boots": "sorcerers-shoes",
+        "core": [
+          "liandrys-torment",
+          "ludens-echo",
+          "rabadons-deathcap"
+        ],
+        "enchant": "",
+        "situational": [
+          "zhonyas-hourglass",
+          "morellonomicon",
+          "banshees-veil"
+        ]
+      },
+      "role": "mid",
+      "runes": {
+        "keystone": "electrocute",
+        "secondary": [
+          "sudden-impact",
+          "eyeball-collector",
+          "relentless-hunter",
+          "brutal"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "E",
+          "W"
+        ],
+        "max": [
+          "Q",
+          "E",
+          "W"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "ignite"
+      ],
+      "verified": false
+    },
+    {
+      "id": "aurora",
+      "items": {
+        "boots": "sorcerers-shoes",
+        "core": [
+          "liandrys-torment",
+          "riftmaker",
+          "rabadons-deathcap"
+        ],
+        "enchant": "",
+        "situational": [
+          "zhonyas-hourglass",
+          "spirit-visage",
+          "morellonomicon"
+        ]
+      },
+      "role": "baron",
+      "runes": {
+        "keystone": "conqueror",
+        "secondary": [
+          "brutal",
+          "triumph",
+          "legend-alacrity",
+          "last-stand"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "E",
+          "W"
+        ],
+        "max": [
+          "Q",
+          "E",
+          "W"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "teleport"
+      ],
+      "verified": false
+    },
+    {
+      "id": "aurora",
+      "items": {
+        "boots": "sorcerers-shoes",
+        "core": [
+          "liandrys-torment",
+          "hextech-rocketbelt",
+          "rabadons-deathcap"
+        ],
+        "enchant": "",
+        "situational": [
+          "zhonyas-hourglass",
+          "banshees-veil",
+          "morellonomicon"
+        ]
+      },
+      "role": "mid",
+      "runes": {
+        "keystone": "electrocute",
+        "secondary": [
+          "sudden-impact",
+          "eyeball-collector",
+          "relentless-hunter",
+          "axiom-arcanist"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "E",
+          "W"
+        ],
+        "max": [
+          "Q",
+          "E",
+          "W"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "ignite"
+      ],
+      "verified": false
+    },
+    {
+      "id": "bard",
+      "items": {
+        "boots": "ionian-boots-of-lucidity",
+        "core": [
+          "imperial-mandate",
+          "ardent-censer",
+          "staff-of-flowing-water"
+        ],
+        "enchant": "",
+        "situational": [
+          "redemption",
+          "harmonic-echo",
+          "shurelyas-battlesong"
+        ]
+      },
+      "role": "support",
+      "runes": {
+        "keystone": "aery",
+        "secondary": [
+          "manaflow-band",
+          "transcendence",
+          "revitalize",
+          "font-of-life"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "E",
+          "W"
+        ],
+        "max": [
+          "Q",
+          "E",
+          "W"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
         "exhaust"
+      ],
+      "verified": false
+    },
+    {
+      "id": "blitzcrank",
+      "items": {
+        "boots": "ionian-boots-of-lucidity",
+        "core": [
+          "locket-of-the-iron-solari",
+          "knights-vow",
+          "thornmail"
+        ],
+        "enchant": "",
+        "situational": [
+          "zekes-convergence",
+          "redemption",
+          "randuins-omen"
+        ]
+      },
+      "role": "support",
+      "runes": {
+        "keystone": "guardian",
+        "secondary": [
+          "font-of-life",
+          "bone-plating",
+          "overgrowth",
+          "demolish"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "E",
+          "W"
+        ],
+        "max": [
+          "Q",
+          "E",
+          "W"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "ignite"
+      ],
+      "verified": false
+    },
+    {
+      "id": "brand",
+      "items": {
+        "boots": "sorcerers-shoes",
+        "core": [
+          "liandrys-torment",
+          "ludens-echo",
+          "rabadons-deathcap"
+        ],
+        "enchant": "",
+        "situational": [
+          "zhonyas-hourglass",
+          "morellonomicon",
+          "banshees-veil"
+        ]
+      },
+      "role": "mid",
+      "runes": {
+        "keystone": "electrocute",
+        "secondary": [
+          "sudden-impact",
+          "eyeball-collector",
+          "relentless-hunter",
+          "brutal"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "E",
+          "W"
+        ],
+        "max": [
+          "Q",
+          "E",
+          "W"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "ignite"
+      ],
+      "verified": false
+    },
+    {
+      "id": "brand",
+      "items": {
+        "boots": "ionian-boots-of-lucidity",
+        "core": [
+          "liandrys-torment",
+          "ardent-censer",
+          "staff-of-flowing-water"
+        ],
+        "enchant": "",
+        "situational": [
+          "redemption",
+          "harmonic-echo",
+          "shurelyas-battlesong"
+        ]
+      },
+      "role": "support",
+      "runes": {
+        "keystone": "aery",
+        "secondary": [
+          "manaflow-band",
+          "transcendence",
+          "revitalize",
+          "font-of-life"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "E",
+          "W"
+        ],
+        "max": [
+          "Q",
+          "E",
+          "W"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "exhaust"
+      ],
+      "verified": false
+    },
+    {
+      "id": "braum",
+      "items": {
+        "boots": "ionian-boots-of-lucidity",
+        "core": [
+          "locket-of-the-iron-solari",
+          "knights-vow",
+          "thornmail"
+        ],
+        "enchant": "",
+        "situational": [
+          "zekes-convergence",
+          "redemption",
+          "randuins-omen"
+        ]
+      },
+      "role": "support",
+      "runes": {
+        "keystone": "guardian",
+        "secondary": [
+          "font-of-life",
+          "bone-plating",
+          "overgrowth",
+          "demolish"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "E",
+          "W"
+        ],
+        "max": [
+          "Q",
+          "E",
+          "W"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "ignite"
+      ],
+      "verified": false
+    },
+    {
+      "id": "caitlyn",
+      "items": {
+        "boots": "gluttonous-greaves",
+        "core": [
+          "infinity-edge",
+          "kraken-slayer",
+          "lord-dominiks-regards"
+        ],
+        "enchant": "",
+        "situational": [
+          "guardian-angel",
+          "bloodthirster",
+          "mortal-reminder"
+        ]
+      },
+      "role": "dragon",
+      "runes": {
+        "keystone": "lethal-tempo",
+        "secondary": [
+          "brutal",
+          "triumph",
+          "legend-alacrity",
+          "coup-de-grace"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "W",
+          "E"
+        ],
+        "max": [
+          "Q",
+          "W",
+          "E"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "barrier"
+      ],
+      "verified": false
+    },
+    {
+      "id": "camille",
+      "items": {
+        "boots": "plated-steelcaps",
+        "core": [
+          "trinity-force",
+          "black-cleaver",
+          "deaths-dance"
+        ],
+        "enchant": "",
+        "situational": [
+          "thornmail",
+          "spirit-visage",
+          "guardian-angel"
+        ]
+      },
+      "role": "baron",
+      "runes": {
+        "keystone": "conqueror",
+        "secondary": [
+          "brutal",
+          "triumph",
+          "legend-alacrity",
+          "last-stand"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "E",
+          "W"
+        ],
+        "max": [
+          "Q",
+          "E",
+          "W"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "teleport"
+      ],
+      "verified": false
+    },
+    {
+      "id": "camille",
+      "items": {
+        "boots": "plated-steelcaps",
+        "core": [
+          "trinity-force",
+          "black-cleaver",
+          "deaths-dance"
+        ],
+        "enchant": "",
+        "situational": [
+          "thornmail",
+          "spirit-visage",
+          "guardian-angel"
+        ]
+      },
+      "role": "jungle",
+      "runes": {
+        "keystone": "conqueror",
+        "secondary": [
+          "brutal",
+          "triumph",
+          "legend-alacrity",
+          "last-stand"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "E",
+          "W"
+        ],
+        "max": [
+          "Q",
+          "E",
+          "W"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "smite"
+      ],
+      "verified": false
+    },
+    {
+      "id": "chogath",
+      "items": {
+        "boots": "plated-steelcaps",
+        "core": [
+          "heartsteel",
+          "sunfire-aegis",
+          "thornmail"
+        ],
+        "enchant": "",
+        "situational": [
+          "randuins-omen",
+          "force-of-nature",
+          "kaenic-rookern"
+        ]
+      },
+      "role": "baron",
+      "runes": {
+        "keystone": "grasp-of-the-undying",
+        "secondary": [
+          "font-of-life",
+          "second-wind",
+          "overgrowth",
+          "demolish"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "E",
+          "W"
+        ],
+        "max": [
+          "Q",
+          "E",
+          "W"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "teleport"
+      ],
+      "verified": false
+    },
+    {
+      "id": "chogath",
+      "items": {
+        "boots": "plated-steelcaps",
+        "core": [
+          "heartsteel",
+          "sunfire-aegis",
+          "thornmail"
+        ],
+        "enchant": "",
+        "situational": [
+          "randuins-omen",
+          "force-of-nature",
+          "kaenic-rookern"
+        ]
+      },
+      "role": "jungle",
+      "runes": {
+        "keystone": "grasp-of-the-undying",
+        "secondary": [
+          "font-of-life",
+          "second-wind",
+          "overgrowth",
+          "demolish"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "E",
+          "W"
+        ],
+        "max": [
+          "Q",
+          "E",
+          "W"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "smite"
+      ],
+      "verified": false
+    },
+    {
+      "id": "corki",
+      "items": {
+        "boots": "sorcerers-shoes",
+        "core": [
+          "trinity-force",
+          "ludens-echo",
+          "rabadons-deathcap"
+        ],
+        "enchant": "",
+        "situational": [
+          "zhonyas-hourglass",
+          "morellonomicon",
+          "banshees-veil"
+        ]
+      },
+      "role": "mid",
+      "runes": {
+        "keystone": "electrocute",
+        "secondary": [
+          "sudden-impact",
+          "eyeball-collector",
+          "relentless-hunter",
+          "brutal"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "E",
+          "W"
+        ],
+        "max": [
+          "Q",
+          "E",
+          "W"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "ignite"
+      ],
+      "verified": false
+    },
+    {
+      "id": "corki",
+      "items": {
+        "boots": "gluttonous-greaves",
+        "core": [
+          "trinity-force",
+          "kraken-slayer",
+          "infinity-edge"
+        ],
+        "enchant": "",
+        "situational": [
+          "guardian-angel",
+          "bloodthirster",
+          "mortal-reminder"
+        ]
+      },
+      "role": "dragon",
+      "runes": {
+        "keystone": "lethal-tempo",
+        "secondary": [
+          "brutal",
+          "triumph",
+          "legend-alacrity",
+          "coup-de-grace"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "W",
+          "E"
+        ],
+        "max": [
+          "Q",
+          "W",
+          "E"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "barrier"
+      ],
+      "verified": false
+    },
+    {
+      "id": "darius",
+      "items": {
+        "boots": "plated-steelcaps",
+        "core": [
+          "black-cleaver",
+          "sunfire-aegis",
+          "thornmail"
+        ],
+        "enchant": "",
+        "situational": [
+          "randuins-omen",
+          "force-of-nature",
+          "kaenic-rookern"
+        ]
+      },
+      "role": "baron",
+      "runes": {
+        "keystone": "grasp-of-the-undying",
+        "secondary": [
+          "font-of-life",
+          "second-wind",
+          "overgrowth",
+          "demolish"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "E",
+          "W"
+        ],
+        "max": [
+          "Q",
+          "E",
+          "W"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "teleport"
+      ],
+      "verified": false
+    },
+    {
+      "id": "darius",
+      "items": {
+        "boots": "plated-steelcaps",
+        "core": [
+          "black-cleaver",
+          "sunfire-aegis",
+          "thornmail"
+        ],
+        "enchant": "",
+        "situational": [
+          "randuins-omen",
+          "force-of-nature",
+          "kaenic-rookern"
+        ]
+      },
+      "role": "jungle",
+      "runes": {
+        "keystone": "grasp-of-the-undying",
+        "secondary": [
+          "font-of-life",
+          "second-wind",
+          "overgrowth",
+          "demolish"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "E",
+          "W"
+        ],
+        "max": [
+          "Q",
+          "E",
+          "W"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "smite"
+      ],
+      "verified": false
+    },
+    {
+      "id": "diana",
+      "items": {
+        "boots": "plated-steelcaps",
+        "core": [
+          "nashors-tooth",
+          "black-cleaver",
+          "deaths-dance"
+        ],
+        "enchant": "",
+        "situational": [
+          "thornmail",
+          "spirit-visage",
+          "guardian-angel"
+        ]
+      },
+      "role": "jungle",
+      "runes": {
+        "keystone": "conqueror",
+        "secondary": [
+          "brutal",
+          "triumph",
+          "legend-alacrity",
+          "last-stand"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "E",
+          "W"
+        ],
+        "max": [
+          "Q",
+          "E",
+          "W"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "smite"
+      ],
+      "verified": false
+    },
+    {
+      "id": "diana",
+      "items": {
+        "boots": "sorcerers-shoes",
+        "core": [
+          "nashors-tooth",
+          "hextech-rocketbelt",
+          "rabadons-deathcap"
+        ],
+        "enchant": "",
+        "situational": [
+          "zhonyas-hourglass",
+          "banshees-veil",
+          "morellonomicon"
+        ]
+      },
+      "role": "mid",
+      "runes": {
+        "keystone": "electrocute",
+        "secondary": [
+          "sudden-impact",
+          "eyeball-collector",
+          "relentless-hunter",
+          "axiom-arcanist"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "E",
+          "W"
+        ],
+        "max": [
+          "Q",
+          "E",
+          "W"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "ignite"
+      ],
+      "verified": false
+    },
+    {
+      "id": "dr-mundo",
+      "items": {
+        "boots": "plated-steelcaps",
+        "core": [
+          "heartsteel",
+          "sunfire-aegis",
+          "thornmail"
+        ],
+        "enchant": "",
+        "situational": [
+          "randuins-omen",
+          "force-of-nature",
+          "kaenic-rookern"
+        ]
+      },
+      "role": "baron",
+      "runes": {
+        "keystone": "grasp-of-the-undying",
+        "secondary": [
+          "font-of-life",
+          "second-wind",
+          "overgrowth",
+          "demolish"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "E",
+          "W"
+        ],
+        "max": [
+          "Q",
+          "E",
+          "W"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "teleport"
+      ],
+      "verified": false
+    },
+    {
+      "id": "dr-mundo",
+      "items": {
+        "boots": "plated-steelcaps",
+        "core": [
+          "heartsteel",
+          "sunfire-aegis",
+          "thornmail"
+        ],
+        "enchant": "",
+        "situational": [
+          "randuins-omen",
+          "force-of-nature",
+          "kaenic-rookern"
+        ]
+      },
+      "role": "jungle",
+      "runes": {
+        "keystone": "grasp-of-the-undying",
+        "secondary": [
+          "font-of-life",
+          "second-wind",
+          "overgrowth",
+          "demolish"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "E",
+          "W"
+        ],
+        "max": [
+          "Q",
+          "E",
+          "W"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "smite"
+      ],
+      "verified": false
+    },
+    {
+      "id": "draven",
+      "items": {
+        "boots": "gluttonous-greaves",
+        "core": [
+          "infinity-edge",
+          "kraken-slayer",
+          "lord-dominiks-regards"
+        ],
+        "enchant": "",
+        "situational": [
+          "guardian-angel",
+          "bloodthirster",
+          "mortal-reminder"
+        ]
+      },
+      "role": "dragon",
+      "runes": {
+        "keystone": "lethal-tempo",
+        "secondary": [
+          "brutal",
+          "triumph",
+          "legend-alacrity",
+          "coup-de-grace"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "W",
+          "E"
+        ],
+        "max": [
+          "Q",
+          "W",
+          "E"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "barrier"
+      ],
+      "verified": false
+    },
+    {
+      "id": "ekko",
+      "items": {
+        "boots": "sorcerers-shoes",
+        "core": [
+          "hextech-rocketbelt",
+          "riftmaker",
+          "liandrys-torment"
+        ],
+        "enchant": "",
+        "situational": [
+          "zhonyas-hourglass",
+          "spirit-visage",
+          "morellonomicon"
+        ]
+      },
+      "role": "jungle",
+      "runes": {
+        "keystone": "conqueror",
+        "secondary": [
+          "brutal",
+          "triumph",
+          "legend-alacrity",
+          "last-stand"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "E",
+          "W"
+        ],
+        "max": [
+          "Q",
+          "E",
+          "W"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "smite"
+      ],
+      "verified": false
+    },
+    {
+      "id": "ekko",
+      "items": {
+        "boots": "sorcerers-shoes",
+        "core": [
+          "hextech-rocketbelt",
+          "rabadons-deathcap",
+          "infinity-orb"
+        ],
+        "enchant": "",
+        "situational": [
+          "zhonyas-hourglass",
+          "banshees-veil",
+          "morellonomicon"
+        ]
+      },
+      "role": "mid",
+      "runes": {
+        "keystone": "electrocute",
+        "secondary": [
+          "sudden-impact",
+          "eyeball-collector",
+          "relentless-hunter",
+          "axiom-arcanist"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "E",
+          "W"
+        ],
+        "max": [
+          "Q",
+          "E",
+          "W"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "ignite"
+      ],
+      "verified": false
+    },
+    {
+      "id": "evelynn",
+      "items": {
+        "boots": "sorcerers-shoes",
+        "core": [
+          "hextech-rocketbelt",
+          "riftmaker",
+          "liandrys-torment"
+        ],
+        "enchant": "",
+        "situational": [
+          "zhonyas-hourglass",
+          "spirit-visage",
+          "morellonomicon"
+        ]
+      },
+      "role": "jungle",
+      "runes": {
+        "keystone": "conqueror",
+        "secondary": [
+          "brutal",
+          "triumph",
+          "legend-alacrity",
+          "last-stand"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "E",
+          "W"
+        ],
+        "max": [
+          "Q",
+          "E",
+          "W"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "smite"
+      ],
+      "verified": false
+    },
+    {
+      "id": "ezreal",
+      "items": {
+        "boots": "gluttonous-greaves",
+        "core": [
+          "trinity-force",
+          "kraken-slayer",
+          "infinity-edge"
+        ],
+        "enchant": "",
+        "situational": [
+          "guardian-angel",
+          "bloodthirster",
+          "mortal-reminder"
+        ]
+      },
+      "role": "dragon",
+      "runes": {
+        "keystone": "lethal-tempo",
+        "secondary": [
+          "brutal",
+          "triumph",
+          "legend-alacrity",
+          "coup-de-grace"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "W",
+          "E"
+        ],
+        "max": [
+          "Q",
+          "W",
+          "E"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "barrier"
+      ],
+      "verified": false
+    },
+    {
+      "id": "fiddlesticks",
+      "items": {
+        "boots": "sorcerers-shoes",
+        "core": [
+          "liandrys-torment",
+          "riftmaker",
+          "rabadons-deathcap"
+        ],
+        "enchant": "",
+        "situational": [
+          "zhonyas-hourglass",
+          "spirit-visage",
+          "morellonomicon"
+        ]
+      },
+      "role": "jungle",
+      "runes": {
+        "keystone": "conqueror",
+        "secondary": [
+          "brutal",
+          "triumph",
+          "legend-alacrity",
+          "last-stand"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "E",
+          "W"
+        ],
+        "max": [
+          "Q",
+          "E",
+          "W"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "smite"
+      ],
+      "verified": false
+    },
+    {
+      "id": "fiora",
+      "items": {
+        "boots": "plated-steelcaps",
+        "core": [
+          "trinity-force",
+          "black-cleaver",
+          "deaths-dance"
+        ],
+        "enchant": "",
+        "situational": [
+          "thornmail",
+          "spirit-visage",
+          "guardian-angel"
+        ]
+      },
+      "role": "baron",
+      "runes": {
+        "keystone": "conqueror",
+        "secondary": [
+          "brutal",
+          "triumph",
+          "legend-alacrity",
+          "last-stand"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "E",
+          "W"
+        ],
+        "max": [
+          "Q",
+          "E",
+          "W"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "teleport"
+      ],
+      "verified": false
+    },
+    {
+      "id": "fizz",
+      "items": {
+        "boots": "plated-steelcaps",
+        "core": [
+          "lich-bane",
+          "black-cleaver",
+          "deaths-dance"
+        ],
+        "enchant": "",
+        "situational": [
+          "thornmail",
+          "spirit-visage",
+          "guardian-angel"
+        ]
+      },
+      "role": "jungle",
+      "runes": {
+        "keystone": "conqueror",
+        "secondary": [
+          "brutal",
+          "triumph",
+          "legend-alacrity",
+          "last-stand"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "E",
+          "W"
+        ],
+        "max": [
+          "Q",
+          "E",
+          "W"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "smite"
+      ],
+      "verified": false
+    },
+    {
+      "id": "fizz",
+      "items": {
+        "boots": "sorcerers-shoes",
+        "core": [
+          "lich-bane",
+          "hextech-rocketbelt",
+          "rabadons-deathcap"
+        ],
+        "enchant": "",
+        "situational": [
+          "zhonyas-hourglass",
+          "banshees-veil",
+          "morellonomicon"
+        ]
+      },
+      "role": "mid",
+      "runes": {
+        "keystone": "electrocute",
+        "secondary": [
+          "sudden-impact",
+          "eyeball-collector",
+          "relentless-hunter",
+          "axiom-arcanist"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "E",
+          "W"
+        ],
+        "max": [
+          "Q",
+          "E",
+          "W"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "ignite"
+      ],
+      "verified": false
+    },
+    {
+      "id": "galio",
+      "items": {
+        "boots": "sorcerers-shoes",
+        "core": [
+          "ludens-echo",
+          "rabadons-deathcap",
+          "infinity-orb"
+        ],
+        "enchant": "",
+        "situational": [
+          "zhonyas-hourglass",
+          "morellonomicon",
+          "banshees-veil"
+        ]
+      },
+      "role": "mid",
+      "runes": {
+        "keystone": "electrocute",
+        "secondary": [
+          "sudden-impact",
+          "eyeball-collector",
+          "relentless-hunter",
+          "brutal"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "E",
+          "W"
+        ],
+        "max": [
+          "Q",
+          "E",
+          "W"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "ignite"
+      ],
+      "verified": false
+    },
+    {
+      "id": "galio",
+      "items": {
+        "boots": "ionian-boots-of-lucidity",
+        "core": [
+          "ludens-echo",
+          "locket-of-the-iron-solari",
+          "knights-vow"
+        ],
+        "enchant": "",
+        "situational": [
+          "zekes-convergence",
+          "redemption",
+          "randuins-omen"
+        ]
+      },
+      "role": "support",
+      "runes": {
+        "keystone": "guardian",
+        "secondary": [
+          "font-of-life",
+          "bone-plating",
+          "overgrowth",
+          "demolish"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "E",
+          "W"
+        ],
+        "max": [
+          "Q",
+          "E",
+          "W"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "ignite"
+      ],
+      "verified": false
+    },
+    {
+      "id": "garen",
+      "items": {
+        "boots": "plated-steelcaps",
+        "core": [
+          "black-cleaver",
+          "stridebreaker",
+          "dead-mans-plate"
+        ],
+        "enchant": "",
+        "situational": [
+          "deaths-dance",
+          "steraks-gage",
+          "force-of-nature"
+        ]
+      },
+      "role": "baron",
+      "runes": {
+        "keystone": "conqueror",
+        "secondary": [
+          "triumph",
+          "legend-haste",
+          "last-stand",
+          "second-wind"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "E",
+          "W"
+        ],
+        "max": [
+          "Q",
+          "E",
+          "W"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "ignite"
+      ],
+      "verified": false
+    },
+    {
+      "id": "gnar",
+      "items": {
+        "boots": "plated-steelcaps",
+        "core": [
+          "trinity-force",
+          "sunfire-aegis",
+          "thornmail"
+        ],
+        "enchant": "",
+        "situational": [
+          "randuins-omen",
+          "force-of-nature",
+          "kaenic-rookern"
+        ]
+      },
+      "role": "baron",
+      "runes": {
+        "keystone": "grasp-of-the-undying",
+        "secondary": [
+          "font-of-life",
+          "second-wind",
+          "overgrowth",
+          "demolish"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "E",
+          "W"
+        ],
+        "max": [
+          "Q",
+          "E",
+          "W"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "teleport"
+      ],
+      "verified": false
+    },
+    {
+      "id": "gragas",
+      "items": {
+        "boots": "plated-steelcaps",
+        "core": [
+          "riftmaker",
+          "black-cleaver",
+          "deaths-dance"
+        ],
+        "enchant": "",
+        "situational": [
+          "thornmail",
+          "spirit-visage",
+          "guardian-angel"
+        ]
+      },
+      "role": "baron",
+      "runes": {
+        "keystone": "conqueror",
+        "secondary": [
+          "brutal",
+          "triumph",
+          "legend-alacrity",
+          "last-stand"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "E",
+          "W"
+        ],
+        "max": [
+          "Q",
+          "E",
+          "W"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "teleport"
+      ],
+      "verified": false
+    },
+    {
+      "id": "gragas",
+      "items": {
+        "boots": "plated-steelcaps",
+        "core": [
+          "riftmaker",
+          "black-cleaver",
+          "deaths-dance"
+        ],
+        "enchant": "",
+        "situational": [
+          "thornmail",
+          "spirit-visage",
+          "guardian-angel"
+        ]
+      },
+      "role": "jungle",
+      "runes": {
+        "keystone": "conqueror",
+        "secondary": [
+          "brutal",
+          "triumph",
+          "legend-alacrity",
+          "last-stand"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "E",
+          "W"
+        ],
+        "max": [
+          "Q",
+          "E",
+          "W"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "smite"
+      ],
+      "verified": false
+    },
+    {
+      "id": "graves",
+      "items": {
+        "boots": "gluttonous-greaves",
+        "core": [
+          "youmuus-ghostblade",
+          "kraken-slayer",
+          "infinity-edge"
+        ],
+        "enchant": "",
+        "situational": [
+          "guardian-angel",
+          "bloodthirster",
+          "mortal-reminder"
+        ]
+      },
+      "role": "jungle",
+      "runes": {
+        "keystone": "lethal-tempo",
+        "secondary": [
+          "brutal",
+          "triumph",
+          "legend-alacrity",
+          "coup-de-grace"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "W",
+          "E"
+        ],
+        "max": [
+          "Q",
+          "W",
+          "E"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "smite"
+      ],
+      "verified": false
+    },
+    {
+      "id": "gwen",
+      "items": {
+        "boots": "plated-steelcaps",
+        "core": [
+          "nashors-tooth",
+          "black-cleaver",
+          "deaths-dance"
+        ],
+        "enchant": "",
+        "situational": [
+          "thornmail",
+          "spirit-visage",
+          "guardian-angel"
+        ]
+      },
+      "role": "baron",
+      "runes": {
+        "keystone": "conqueror",
+        "secondary": [
+          "brutal",
+          "triumph",
+          "legend-alacrity",
+          "last-stand"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "E",
+          "W"
+        ],
+        "max": [
+          "Q",
+          "E",
+          "W"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "teleport"
+      ],
+      "verified": false
+    },
+    {
+      "id": "gwen",
+      "items": {
+        "boots": "plated-steelcaps",
+        "core": [
+          "nashors-tooth",
+          "black-cleaver",
+          "deaths-dance"
+        ],
+        "enchant": "",
+        "situational": [
+          "thornmail",
+          "spirit-visage",
+          "guardian-angel"
+        ]
+      },
+      "role": "jungle",
+      "runes": {
+        "keystone": "conqueror",
+        "secondary": [
+          "brutal",
+          "triumph",
+          "legend-alacrity",
+          "last-stand"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "E",
+          "W"
+        ],
+        "max": [
+          "Q",
+          "E",
+          "W"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "smite"
+      ],
+      "verified": false
+    },
+    {
+      "id": "hecarim",
+      "items": {
+        "boots": "plated-steelcaps",
+        "core": [
+          "black-cleaver",
+          "sunfire-aegis",
+          "thornmail"
+        ],
+        "enchant": "",
+        "situational": [
+          "randuins-omen",
+          "force-of-nature",
+          "kaenic-rookern"
+        ]
+      },
+      "role": "jungle",
+      "runes": {
+        "keystone": "grasp-of-the-undying",
+        "secondary": [
+          "font-of-life",
+          "second-wind",
+          "overgrowth",
+          "demolish"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "E",
+          "W"
+        ],
+        "max": [
+          "Q",
+          "E",
+          "W"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "smite"
+      ],
+      "verified": false
+    },
+    {
+      "id": "heimerdinger",
+      "items": {
+        "boots": "sorcerers-shoes",
+        "core": [
+          "ludens-echo",
+          "rabadons-deathcap",
+          "infinity-orb"
+        ],
+        "enchant": "",
+        "situational": [
+          "zhonyas-hourglass",
+          "morellonomicon",
+          "banshees-veil"
+        ]
+      },
+      "role": "mid",
+      "runes": {
+        "keystone": "electrocute",
+        "secondary": [
+          "sudden-impact",
+          "eyeball-collector",
+          "relentless-hunter",
+          "brutal"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "E",
+          "W"
+        ],
+        "max": [
+          "Q",
+          "E",
+          "W"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "ignite"
+      ],
+      "verified": false
+    },
+    {
+      "id": "hwei",
+      "items": {
+        "boots": "sorcerers-shoes",
+        "core": [
+          "ludens-echo",
+          "rabadons-deathcap",
+          "infinity-orb"
+        ],
+        "enchant": "",
+        "situational": [
+          "zhonyas-hourglass",
+          "morellonomicon",
+          "banshees-veil"
+        ]
+      },
+      "role": "mid",
+      "runes": {
+        "keystone": "electrocute",
+        "secondary": [
+          "sudden-impact",
+          "eyeball-collector",
+          "relentless-hunter",
+          "brutal"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "E",
+          "W"
+        ],
+        "max": [
+          "Q",
+          "E",
+          "W"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "ignite"
+      ],
+      "verified": false
+    },
+    {
+      "id": "hwei",
+      "items": {
+        "boots": "ionian-boots-of-lucidity",
+        "core": [
+          "ludens-echo",
+          "ardent-censer",
+          "staff-of-flowing-water"
+        ],
+        "enchant": "",
+        "situational": [
+          "redemption",
+          "harmonic-echo",
+          "shurelyas-battlesong"
+        ]
+      },
+      "role": "support",
+      "runes": {
+        "keystone": "aery",
+        "secondary": [
+          "manaflow-band",
+          "transcendence",
+          "revitalize",
+          "font-of-life"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "E",
+          "W"
+        ],
+        "max": [
+          "Q",
+          "E",
+          "W"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "exhaust"
+      ],
+      "verified": false
+    },
+    {
+      "id": "irelia",
+      "items": {
+        "boots": "plated-steelcaps",
+        "core": [
+          "blade-of-the-ruined-king",
+          "black-cleaver",
+          "deaths-dance"
+        ],
+        "enchant": "",
+        "situational": [
+          "thornmail",
+          "spirit-visage",
+          "guardian-angel"
+        ]
+      },
+      "role": "baron",
+      "runes": {
+        "keystone": "conqueror",
+        "secondary": [
+          "brutal",
+          "triumph",
+          "legend-alacrity",
+          "last-stand"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "E",
+          "W"
+        ],
+        "max": [
+          "Q",
+          "E",
+          "W"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "teleport"
+      ],
+      "verified": false
+    },
+    {
+      "id": "irelia",
+      "items": {
+        "boots": "ionian-boots-of-lucidity",
+        "core": [
+          "blade-of-the-ruined-king",
+          "youmuus-ghostblade",
+          "duskblade-of-draktharr"
+        ],
+        "enchant": "",
+        "situational": [
+          "serpents-fang",
+          "deaths-dance",
+          "guardian-angel"
+        ]
+      },
+      "role": "mid",
+      "runes": {
+        "keystone": "electrocute",
+        "secondary": [
+          "sudden-impact",
+          "eyeball-collector",
+          "relentless-hunter",
+          "brutal"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "E",
+          "W"
+        ],
+        "max": [
+          "Q",
+          "E",
+          "W"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "ignite"
+      ],
+      "verified": false
+    },
+    {
+      "id": "janna",
+      "items": {
+        "boots": "ionian-boots-of-lucidity",
+        "core": [
+          "ardent-censer",
+          "staff-of-flowing-water",
+          "mikaels-blessing"
+        ],
+        "enchant": "",
+        "situational": [
+          "redemption",
+          "harmonic-echo",
+          "shurelyas-battlesong"
+        ]
+      },
+      "role": "support",
+      "runes": {
+        "keystone": "aery",
+        "secondary": [
+          "manaflow-band",
+          "transcendence",
+          "revitalize",
+          "font-of-life"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "E",
+          "W"
+        ],
+        "max": [
+          "Q",
+          "E",
+          "W"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "exhaust"
+      ],
+      "verified": false
+    },
+    {
+      "id": "jarvan-iv",
+      "items": {
+        "boots": "plated-steelcaps",
+        "core": [
+          "black-cleaver",
+          "sunfire-aegis",
+          "thornmail"
+        ],
+        "enchant": "",
+        "situational": [
+          "randuins-omen",
+          "force-of-nature",
+          "kaenic-rookern"
+        ]
+      },
+      "role": "baron",
+      "runes": {
+        "keystone": "grasp-of-the-undying",
+        "secondary": [
+          "font-of-life",
+          "second-wind",
+          "overgrowth",
+          "demolish"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "E",
+          "W"
+        ],
+        "max": [
+          "Q",
+          "E",
+          "W"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "teleport"
+      ],
+      "verified": false
+    },
+    {
+      "id": "jarvan-iv",
+      "items": {
+        "boots": "plated-steelcaps",
+        "core": [
+          "black-cleaver",
+          "sunfire-aegis",
+          "thornmail"
+        ],
+        "enchant": "",
+        "situational": [
+          "randuins-omen",
+          "force-of-nature",
+          "kaenic-rookern"
+        ]
+      },
+      "role": "jungle",
+      "runes": {
+        "keystone": "grasp-of-the-undying",
+        "secondary": [
+          "font-of-life",
+          "second-wind",
+          "overgrowth",
+          "demolish"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "E",
+          "W"
+        ],
+        "max": [
+          "Q",
+          "E",
+          "W"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "smite"
+      ],
+      "verified": false
+    },
+    {
+      "id": "jax",
+      "items": {
+        "boots": "plated-steelcaps",
+        "core": [
+          "trinity-force",
+          "black-cleaver",
+          "deaths-dance"
+        ],
+        "enchant": "",
+        "situational": [
+          "thornmail",
+          "spirit-visage",
+          "guardian-angel"
+        ]
+      },
+      "role": "baron",
+      "runes": {
+        "keystone": "conqueror",
+        "secondary": [
+          "brutal",
+          "triumph",
+          "legend-alacrity",
+          "last-stand"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "E",
+          "W"
+        ],
+        "max": [
+          "Q",
+          "E",
+          "W"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "teleport"
+      ],
+      "verified": false
+    },
+    {
+      "id": "jax",
+      "items": {
+        "boots": "plated-steelcaps",
+        "core": [
+          "trinity-force",
+          "black-cleaver",
+          "deaths-dance"
+        ],
+        "enchant": "",
+        "situational": [
+          "thornmail",
+          "spirit-visage",
+          "guardian-angel"
+        ]
+      },
+      "role": "jungle",
+      "runes": {
+        "keystone": "conqueror",
+        "secondary": [
+          "brutal",
+          "triumph",
+          "legend-alacrity",
+          "last-stand"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "E",
+          "W"
+        ],
+        "max": [
+          "Q",
+          "E",
+          "W"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "smite"
+      ],
+      "verified": false
+    },
+    {
+      "id": "jayce",
+      "items": {
+        "boots": "gluttonous-greaves",
+        "core": [
+          "eclipse",
+          "kraken-slayer",
+          "infinity-edge"
+        ],
+        "enchant": "",
+        "situational": [
+          "guardian-angel",
+          "bloodthirster",
+          "mortal-reminder"
+        ]
+      },
+      "role": "baron",
+      "runes": {
+        "keystone": "lethal-tempo",
+        "secondary": [
+          "brutal",
+          "triumph",
+          "legend-alacrity",
+          "coup-de-grace"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "W",
+          "E"
+        ],
+        "max": [
+          "Q",
+          "W",
+          "E"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "barrier"
+      ],
+      "verified": false
+    },
+    {
+      "id": "jayce",
+      "items": {
+        "boots": "gluttonous-greaves",
+        "core": [
+          "eclipse",
+          "kraken-slayer",
+          "infinity-edge"
+        ],
+        "enchant": "",
+        "situational": [
+          "guardian-angel",
+          "bloodthirster",
+          "mortal-reminder"
+        ]
+      },
+      "role": "mid",
+      "runes": {
+        "keystone": "lethal-tempo",
+        "secondary": [
+          "brutal",
+          "triumph",
+          "legend-alacrity",
+          "coup-de-grace"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "W",
+          "E"
+        ],
+        "max": [
+          "Q",
+          "W",
+          "E"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "barrier"
+      ],
+      "verified": false
+    },
+    {
+      "id": "jhin",
+      "items": {
+        "boots": "gluttonous-greaves",
+        "core": [
+          "infinity-edge",
+          "kraken-slayer",
+          "lord-dominiks-regards"
+        ],
+        "enchant": "",
+        "situational": [
+          "guardian-angel",
+          "bloodthirster",
+          "mortal-reminder"
+        ]
+      },
+      "role": "dragon",
+      "runes": {
+        "keystone": "lethal-tempo",
+        "secondary": [
+          "brutal",
+          "triumph",
+          "legend-alacrity",
+          "coup-de-grace"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "W",
+          "E"
+        ],
+        "max": [
+          "Q",
+          "W",
+          "E"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "barrier"
       ],
       "verified": false
     },
@@ -135,29 +3015,209 @@
       "verified": false
     },
     {
-      "id": "thresh",
+      "id": "k-sante",
+      "items": {
+        "boots": "plated-steelcaps",
+        "core": [
+          "iceborn-gauntlet",
+          "sunfire-aegis",
+          "thornmail"
+        ],
+        "enchant": "",
+        "situational": [
+          "randuins-omen",
+          "force-of-nature",
+          "kaenic-rookern"
+        ]
+      },
+      "role": "baron",
+      "runes": {
+        "keystone": "grasp-of-the-undying",
+        "secondary": [
+          "font-of-life",
+          "second-wind",
+          "overgrowth",
+          "demolish"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "E",
+          "W"
+        ],
+        "max": [
+          "Q",
+          "E",
+          "W"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "teleport"
+      ],
+      "verified": false
+    },
+    {
+      "id": "kaisa",
+      "items": {
+        "boots": "gluttonous-greaves",
+        "core": [
+          "terminus",
+          "immortal-shieldbow",
+          "blade-of-the-ruined-king"
+        ],
+        "enchant": "",
+        "situational": [
+          "wits-end",
+          "deaths-dance",
+          "guardian-angel"
+        ]
+      },
+      "role": "dragon",
+      "runes": {
+        "keystone": "lethal-tempo",
+        "secondary": [
+          "brutal",
+          "triumph",
+          "legend-alacrity",
+          "last-stand"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "W",
+          "E"
+        ],
+        "max": [
+          "Q",
+          "W",
+          "E"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "heal"
+      ],
+      "verified": false
+    },
+    {
+      "id": "kalista",
+      "items": {
+        "boots": "gluttonous-greaves",
+        "core": [
+          "blade-of-the-ruined-king",
+          "immortal-shieldbow",
+          "terminus"
+        ],
+        "enchant": "",
+        "situational": [
+          "wits-end",
+          "deaths-dance",
+          "guardian-angel"
+        ]
+      },
+      "role": "dragon",
+      "runes": {
+        "keystone": "lethal-tempo",
+        "secondary": [
+          "brutal",
+          "triumph",
+          "legend-alacrity",
+          "last-stand"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "W",
+          "E"
+        ],
+        "max": [
+          "Q",
+          "W",
+          "E"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "heal"
+      ],
+      "verified": false
+    },
+    {
+      "id": "karma",
+      "items": {
+        "boots": "sorcerers-shoes",
+        "core": [
+          "ardent-censer",
+          "ludens-echo",
+          "rabadons-deathcap"
+        ],
+        "enchant": "",
+        "situational": [
+          "zhonyas-hourglass",
+          "morellonomicon",
+          "banshees-veil"
+        ]
+      },
+      "role": "mid",
+      "runes": {
+        "keystone": "electrocute",
+        "secondary": [
+          "sudden-impact",
+          "eyeball-collector",
+          "relentless-hunter",
+          "brutal"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "E",
+          "W"
+        ],
+        "max": [
+          "Q",
+          "E",
+          "W"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "ignite"
+      ],
+      "verified": false
+    },
+    {
+      "id": "karma",
       "items": {
         "boots": "ionian-boots-of-lucidity",
         "core": [
-          "locket-of-the-iron-solari",
-          "zekes-convergence",
-          "knights-vow"
+          "ardent-censer",
+          "staff-of-flowing-water",
+          "mikaels-blessing"
         ],
         "enchant": "",
         "situational": [
           "redemption",
-          "mikaels-blessing",
-          "thornmail"
+          "harmonic-echo",
+          "shurelyas-battlesong"
         ]
       },
       "role": "support",
       "runes": {
-        "keystone": "guardian",
+        "keystone": "aery",
         "secondary": [
-          "font-of-life",
-          "bone-plating",
-          "overgrowth",
-          "hexflash"
+          "manaflow-band",
+          "transcendence",
+          "revitalize",
+          "font-of-life"
         ]
       },
       "skillOrder": {
@@ -176,6 +3236,456 @@
       "spells": [
         "flash",
         "exhaust"
+      ],
+      "verified": false
+    },
+    {
+      "id": "kassadin",
+      "items": {
+        "boots": "sorcerers-shoes",
+        "core": [
+          "rod-of-ages",
+          "hextech-rocketbelt",
+          "rabadons-deathcap"
+        ],
+        "enchant": "",
+        "situational": [
+          "zhonyas-hourglass",
+          "banshees-veil",
+          "morellonomicon"
+        ]
+      },
+      "role": "mid",
+      "runes": {
+        "keystone": "electrocute",
+        "secondary": [
+          "sudden-impact",
+          "eyeball-collector",
+          "relentless-hunter",
+          "axiom-arcanist"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "E",
+          "W"
+        ],
+        "max": [
+          "Q",
+          "E",
+          "W"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "ignite"
+      ],
+      "verified": false
+    },
+    {
+      "id": "katarina",
+      "items": {
+        "boots": "sorcerers-shoes",
+        "core": [
+          "hextech-rocketbelt",
+          "rabadons-deathcap",
+          "infinity-orb"
+        ],
+        "enchant": "",
+        "situational": [
+          "zhonyas-hourglass",
+          "banshees-veil",
+          "morellonomicon"
+        ]
+      },
+      "role": "mid",
+      "runes": {
+        "keystone": "electrocute",
+        "secondary": [
+          "sudden-impact",
+          "eyeball-collector",
+          "relentless-hunter",
+          "axiom-arcanist"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "E",
+          "W"
+        ],
+        "max": [
+          "Q",
+          "E",
+          "W"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "ignite"
+      ],
+      "verified": false
+    },
+    {
+      "id": "kayle",
+      "items": {
+        "boots": "sorcerers-shoes",
+        "core": [
+          "nashors-tooth",
+          "riftmaker",
+          "liandrys-torment"
+        ],
+        "enchant": "",
+        "situational": [
+          "zhonyas-hourglass",
+          "spirit-visage",
+          "morellonomicon"
+        ]
+      },
+      "role": "baron",
+      "runes": {
+        "keystone": "conqueror",
+        "secondary": [
+          "brutal",
+          "triumph",
+          "legend-alacrity",
+          "last-stand"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "E",
+          "W"
+        ],
+        "max": [
+          "Q",
+          "E",
+          "W"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "teleport"
+      ],
+      "verified": false
+    },
+    {
+      "id": "kayle",
+      "items": {
+        "boots": "sorcerers-shoes",
+        "core": [
+          "nashors-tooth",
+          "ludens-echo",
+          "rabadons-deathcap"
+        ],
+        "enchant": "",
+        "situational": [
+          "zhonyas-hourglass",
+          "morellonomicon",
+          "banshees-veil"
+        ]
+      },
+      "role": "mid",
+      "runes": {
+        "keystone": "electrocute",
+        "secondary": [
+          "sudden-impact",
+          "eyeball-collector",
+          "relentless-hunter",
+          "brutal"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "E",
+          "W"
+        ],
+        "max": [
+          "Q",
+          "E",
+          "W"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "ignite"
+      ],
+      "verified": false
+    },
+    {
+      "id": "kayn",
+      "items": {
+        "boots": "plated-steelcaps",
+        "core": [
+          "black-cleaver",
+          "deaths-dance",
+          "steraks-gage"
+        ],
+        "enchant": "",
+        "situational": [
+          "thornmail",
+          "spirit-visage",
+          "guardian-angel"
+        ]
+      },
+      "role": "jungle",
+      "runes": {
+        "keystone": "conqueror",
+        "secondary": [
+          "brutal",
+          "triumph",
+          "legend-alacrity",
+          "last-stand"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "E",
+          "W"
+        ],
+        "max": [
+          "Q",
+          "E",
+          "W"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "smite"
+      ],
+      "verified": false
+    },
+    {
+      "id": "kennen",
+      "items": {
+        "boots": "sorcerers-shoes",
+        "core": [
+          "hextech-rocketbelt",
+          "riftmaker",
+          "liandrys-torment"
+        ],
+        "enchant": "",
+        "situational": [
+          "zhonyas-hourglass",
+          "spirit-visage",
+          "morellonomicon"
+        ]
+      },
+      "role": "baron",
+      "runes": {
+        "keystone": "conqueror",
+        "secondary": [
+          "brutal",
+          "triumph",
+          "legend-alacrity",
+          "last-stand"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "E",
+          "W"
+        ],
+        "max": [
+          "Q",
+          "E",
+          "W"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "teleport"
+      ],
+      "verified": false
+    },
+    {
+      "id": "kennen",
+      "items": {
+        "boots": "sorcerers-shoes",
+        "core": [
+          "hextech-rocketbelt",
+          "ludens-echo",
+          "rabadons-deathcap"
+        ],
+        "enchant": "",
+        "situational": [
+          "zhonyas-hourglass",
+          "morellonomicon",
+          "banshees-veil"
+        ]
+      },
+      "role": "mid",
+      "runes": {
+        "keystone": "electrocute",
+        "secondary": [
+          "sudden-impact",
+          "eyeball-collector",
+          "relentless-hunter",
+          "brutal"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "E",
+          "W"
+        ],
+        "max": [
+          "Q",
+          "E",
+          "W"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "ignite"
+      ],
+      "verified": false
+    },
+    {
+      "id": "khazix",
+      "items": {
+        "boots": "plated-steelcaps",
+        "core": [
+          "youmuus-ghostblade",
+          "black-cleaver",
+          "deaths-dance"
+        ],
+        "enchant": "",
+        "situational": [
+          "thornmail",
+          "spirit-visage",
+          "guardian-angel"
+        ]
+      },
+      "role": "jungle",
+      "runes": {
+        "keystone": "conqueror",
+        "secondary": [
+          "brutal",
+          "triumph",
+          "legend-alacrity",
+          "last-stand"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "E",
+          "W"
+        ],
+        "max": [
+          "Q",
+          "E",
+          "W"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "smite"
+      ],
+      "verified": false
+    },
+    {
+      "id": "kindred",
+      "items": {
+        "boots": "gluttonous-greaves",
+        "core": [
+          "kraken-slayer",
+          "infinity-edge",
+          "lord-dominiks-regards"
+        ],
+        "enchant": "",
+        "situational": [
+          "guardian-angel",
+          "bloodthirster",
+          "mortal-reminder"
+        ]
+      },
+      "role": "jungle",
+      "runes": {
+        "keystone": "lethal-tempo",
+        "secondary": [
+          "brutal",
+          "triumph",
+          "legend-alacrity",
+          "coup-de-grace"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "W",
+          "E"
+        ],
+        "max": [
+          "Q",
+          "W",
+          "E"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "smite"
+      ],
+      "verified": false
+    },
+    {
+      "id": "kog-maw",
+      "items": {
+        "boots": "gluttonous-greaves",
+        "core": [
+          "blade-of-the-ruined-king",
+          "immortal-shieldbow",
+          "terminus"
+        ],
+        "enchant": "",
+        "situational": [
+          "wits-end",
+          "deaths-dance",
+          "guardian-angel"
+        ]
+      },
+      "role": "dragon",
+      "runes": {
+        "keystone": "lethal-tempo",
+        "secondary": [
+          "brutal",
+          "triumph",
+          "legend-alacrity",
+          "last-stand"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "W",
+          "E"
+        ],
+        "max": [
+          "Q",
+          "W",
+          "E"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "heal"
       ],
       "verified": false
     },
@@ -225,29 +3735,29 @@
       "verified": false
     },
     {
-      "id": "garen",
+      "id": "leona",
       "items": {
-        "boots": "plated-steelcaps",
+        "boots": "ionian-boots-of-lucidity",
         "core": [
-          "black-cleaver",
-          "stridebreaker",
-          "dead-mans-plate"
+          "locket-of-the-iron-solari",
+          "knights-vow",
+          "thornmail"
         ],
         "enchant": "",
         "situational": [
-          "deaths-dance",
-          "steraks-gage",
-          "force-of-nature"
+          "zekes-convergence",
+          "redemption",
+          "randuins-omen"
         ]
       },
-      "role": "baron",
+      "role": "support",
       "runes": {
-        "keystone": "conqueror",
+        "keystone": "guardian",
         "secondary": [
-          "triumph",
-          "legend-haste",
-          "last-stand",
-          "second-wind"
+          "font-of-life",
+          "bone-plating",
+          "overgrowth",
+          "demolish"
         ]
       },
       "skillOrder": {
@@ -266,6 +3776,186 @@
       "spells": [
         "flash",
         "ignite"
+      ],
+      "verified": false
+    },
+    {
+      "id": "lillia",
+      "items": {
+        "boots": "plated-steelcaps",
+        "core": [
+          "liandrys-torment",
+          "black-cleaver",
+          "deaths-dance"
+        ],
+        "enchant": "",
+        "situational": [
+          "thornmail",
+          "spirit-visage",
+          "guardian-angel"
+        ]
+      },
+      "role": "jungle",
+      "runes": {
+        "keystone": "conqueror",
+        "secondary": [
+          "brutal",
+          "triumph",
+          "legend-alacrity",
+          "last-stand"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "E",
+          "W"
+        ],
+        "max": [
+          "Q",
+          "E",
+          "W"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "smite"
+      ],
+      "verified": false
+    },
+    {
+      "id": "lissandra",
+      "items": {
+        "boots": "sorcerers-shoes",
+        "core": [
+          "ludens-echo",
+          "rabadons-deathcap",
+          "infinity-orb"
+        ],
+        "enchant": "",
+        "situational": [
+          "zhonyas-hourglass",
+          "morellonomicon",
+          "banshees-veil"
+        ]
+      },
+      "role": "mid",
+      "runes": {
+        "keystone": "electrocute",
+        "secondary": [
+          "sudden-impact",
+          "eyeball-collector",
+          "relentless-hunter",
+          "brutal"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "E",
+          "W"
+        ],
+        "max": [
+          "Q",
+          "E",
+          "W"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "ignite"
+      ],
+      "verified": false
+    },
+    {
+      "id": "lucian",
+      "items": {
+        "boots": "gluttonous-greaves",
+        "core": [
+          "essence-reaver",
+          "kraken-slayer",
+          "infinity-edge"
+        ],
+        "enchant": "",
+        "situational": [
+          "guardian-angel",
+          "bloodthirster",
+          "mortal-reminder"
+        ]
+      },
+      "role": "dragon",
+      "runes": {
+        "keystone": "lethal-tempo",
+        "secondary": [
+          "brutal",
+          "triumph",
+          "legend-alacrity",
+          "coup-de-grace"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "W",
+          "E"
+        ],
+        "max": [
+          "Q",
+          "W",
+          "E"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "barrier"
+      ],
+      "verified": false
+    },
+    {
+      "id": "lulu",
+      "items": {
+        "boots": "ionian-boots-of-lucidity",
+        "core": [
+          "ardent-censer",
+          "staff-of-flowing-water",
+          "mikaels-blessing"
+        ],
+        "enchant": "",
+        "situational": [
+          "redemption",
+          "harmonic-echo",
+          "shurelyas-battlesong"
+        ]
+      },
+      "role": "support",
+      "runes": {
+        "keystone": "aery",
+        "secondary": [
+          "manaflow-band",
+          "transcendence",
+          "revitalize",
+          "font-of-life"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "E",
+          "W"
+        ],
+        "max": [
+          "Q",
+          "E",
+          "W"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "exhaust"
       ],
       "verified": false
     },
@@ -360,29 +4050,164 @@
       "verified": false
     },
     {
-      "id": "amumu",
+      "id": "malphite",
+      "items": {
+        "boots": "plated-steelcaps",
+        "core": [
+          "iceborn-gauntlet",
+          "sunfire-aegis",
+          "thornmail"
+        ],
+        "enchant": "",
+        "situational": [
+          "randuins-omen",
+          "force-of-nature",
+          "kaenic-rookern"
+        ]
+      },
+      "role": "baron",
+      "runes": {
+        "keystone": "grasp-of-the-undying",
+        "secondary": [
+          "font-of-life",
+          "second-wind",
+          "overgrowth",
+          "demolish"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "E",
+          "W"
+        ],
+        "max": [
+          "Q",
+          "E",
+          "W"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "teleport"
+      ],
+      "verified": false
+    },
+    {
+      "id": "malphite",
+      "items": {
+        "boots": "ionian-boots-of-lucidity",
+        "core": [
+          "iceborn-gauntlet",
+          "locket-of-the-iron-solari",
+          "knights-vow"
+        ],
+        "enchant": "",
+        "situational": [
+          "zekes-convergence",
+          "redemption",
+          "randuins-omen"
+        ]
+      },
+      "role": "support",
+      "runes": {
+        "keystone": "guardian",
+        "secondary": [
+          "font-of-life",
+          "bone-plating",
+          "overgrowth",
+          "demolish"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "E",
+          "W"
+        ],
+        "max": [
+          "Q",
+          "E",
+          "W"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "ignite"
+      ],
+      "verified": false
+    },
+    {
+      "id": "maokai",
       "items": {
         "boots": "plated-steelcaps",
         "core": [
           "sunfire-aegis",
           "thornmail",
-          "abyssal-mask"
+          "warmogs-armor"
         ],
         "enchant": "",
         "situational": [
-          "frozen-heart",
+          "randuins-omen",
           "force-of-nature",
-          "randuins-omen"
+          "kaenic-rookern"
+        ]
+      },
+      "role": "baron",
+      "runes": {
+        "keystone": "grasp-of-the-undying",
+        "secondary": [
+          "font-of-life",
+          "second-wind",
+          "overgrowth",
+          "demolish"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "E",
+          "W"
+        ],
+        "max": [
+          "Q",
+          "E",
+          "W"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "teleport"
+      ],
+      "verified": false
+    },
+    {
+      "id": "maokai",
+      "items": {
+        "boots": "plated-steelcaps",
+        "core": [
+          "sunfire-aegis",
+          "thornmail",
+          "warmogs-armor"
+        ],
+        "enchant": "",
+        "situational": [
+          "randuins-omen",
+          "force-of-nature",
+          "kaenic-rookern"
         ]
       },
       "role": "jungle",
       "runes": {
-        "keystone": "conqueror",
+        "keystone": "grasp-of-the-undying",
         "secondary": [
-          "triumph",
-          "legend-haste",
-          "last-stand",
-          "bone-plating"
+          "font-of-life",
+          "second-wind",
+          "overgrowth",
+          "demolish"
         ]
       },
       "skillOrder": {
@@ -405,19 +4230,3349 @@
       "verified": false
     },
     {
-      "id": "amumu",
+      "id": "maokai",
+      "items": {
+        "boots": "ionian-boots-of-lucidity",
+        "core": [
+          "sunfire-aegis",
+          "locket-of-the-iron-solari",
+          "knights-vow"
+        ],
+        "enchant": "",
+        "situational": [
+          "zekes-convergence",
+          "redemption",
+          "randuins-omen"
+        ]
+      },
+      "role": "support",
+      "runes": {
+        "keystone": "guardian",
+        "secondary": [
+          "font-of-life",
+          "bone-plating",
+          "overgrowth",
+          "demolish"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "E",
+          "W"
+        ],
+        "max": [
+          "Q",
+          "E",
+          "W"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "ignite"
+      ],
+      "verified": false
+    },
+    {
+      "id": "master-yi",
+      "items": {
+        "boots": "plated-steelcaps",
+        "core": [
+          "blade-of-the-ruined-king",
+          "black-cleaver",
+          "deaths-dance"
+        ],
+        "enchant": "",
+        "situational": [
+          "thornmail",
+          "spirit-visage",
+          "guardian-angel"
+        ]
+      },
+      "role": "jungle",
+      "runes": {
+        "keystone": "conqueror",
+        "secondary": [
+          "brutal",
+          "triumph",
+          "legend-alacrity",
+          "last-stand"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "E",
+          "W"
+        ],
+        "max": [
+          "Q",
+          "E",
+          "W"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "smite"
+      ],
+      "verified": false
+    },
+    {
+      "id": "mel",
+      "items": {
+        "boots": "sorcerers-shoes",
+        "core": [
+          "ludens-echo",
+          "rabadons-deathcap",
+          "infinity-orb"
+        ],
+        "enchant": "",
+        "situational": [
+          "zhonyas-hourglass",
+          "morellonomicon",
+          "banshees-veil"
+        ]
+      },
+      "role": "mid",
+      "runes": {
+        "keystone": "electrocute",
+        "secondary": [
+          "sudden-impact",
+          "eyeball-collector",
+          "relentless-hunter",
+          "brutal"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "E",
+          "W"
+        ],
+        "max": [
+          "Q",
+          "E",
+          "W"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "ignite"
+      ],
+      "verified": false
+    },
+    {
+      "id": "milio",
+      "items": {
+        "boots": "ionian-boots-of-lucidity",
+        "core": [
+          "staff-of-flowing-water",
+          "ardent-censer",
+          "mikaels-blessing"
+        ],
+        "enchant": "",
+        "situational": [
+          "redemption",
+          "harmonic-echo",
+          "shurelyas-battlesong"
+        ]
+      },
+      "role": "support",
+      "runes": {
+        "keystone": "aery",
+        "secondary": [
+          "manaflow-band",
+          "transcendence",
+          "revitalize",
+          "font-of-life"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "E",
+          "W"
+        ],
+        "max": [
+          "Q",
+          "E",
+          "W"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "exhaust"
+      ],
+      "verified": false
+    },
+    {
+      "id": "miss-fortune",
+      "items": {
+        "boots": "gluttonous-greaves",
+        "core": [
+          "kraken-slayer",
+          "infinity-edge",
+          "lord-dominiks-regards"
+        ],
+        "enchant": "",
+        "situational": [
+          "guardian-angel",
+          "bloodthirster",
+          "mortal-reminder"
+        ]
+      },
+      "role": "dragon",
+      "runes": {
+        "keystone": "lethal-tempo",
+        "secondary": [
+          "brutal",
+          "triumph",
+          "legend-alacrity",
+          "coup-de-grace"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "W",
+          "E"
+        ],
+        "max": [
+          "Q",
+          "W",
+          "E"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "barrier"
+      ],
+      "verified": false
+    },
+    {
+      "id": "monkey-king",
+      "items": {
+        "boots": "plated-steelcaps",
+        "core": [
+          "trinity-force",
+          "sunfire-aegis",
+          "thornmail"
+        ],
+        "enchant": "",
+        "situational": [
+          "randuins-omen",
+          "force-of-nature",
+          "kaenic-rookern"
+        ]
+      },
+      "role": "baron",
+      "runes": {
+        "keystone": "grasp-of-the-undying",
+        "secondary": [
+          "font-of-life",
+          "second-wind",
+          "overgrowth",
+          "demolish"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "E",
+          "W"
+        ],
+        "max": [
+          "Q",
+          "E",
+          "W"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "teleport"
+      ],
+      "verified": false
+    },
+    {
+      "id": "monkey-king",
+      "items": {
+        "boots": "plated-steelcaps",
+        "core": [
+          "trinity-force",
+          "sunfire-aegis",
+          "thornmail"
+        ],
+        "enchant": "",
+        "situational": [
+          "randuins-omen",
+          "force-of-nature",
+          "kaenic-rookern"
+        ]
+      },
+      "role": "jungle",
+      "runes": {
+        "keystone": "grasp-of-the-undying",
+        "secondary": [
+          "font-of-life",
+          "second-wind",
+          "overgrowth",
+          "demolish"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "E",
+          "W"
+        ],
+        "max": [
+          "Q",
+          "E",
+          "W"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "smite"
+      ],
+      "verified": false
+    },
+    {
+      "id": "mordekaiser",
+      "items": {
+        "boots": "plated-steelcaps",
+        "core": [
+          "riftmaker",
+          "black-cleaver",
+          "deaths-dance"
+        ],
+        "enchant": "",
+        "situational": [
+          "thornmail",
+          "spirit-visage",
+          "guardian-angel"
+        ]
+      },
+      "role": "baron",
+      "runes": {
+        "keystone": "conqueror",
+        "secondary": [
+          "brutal",
+          "triumph",
+          "legend-alacrity",
+          "last-stand"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "E",
+          "W"
+        ],
+        "max": [
+          "Q",
+          "E",
+          "W"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "teleport"
+      ],
+      "verified": false
+    },
+    {
+      "id": "morgana",
+      "items": {
+        "boots": "sorcerers-shoes",
+        "core": [
+          "liandrys-torment",
+          "riftmaker",
+          "rabadons-deathcap"
+        ],
+        "enchant": "",
+        "situational": [
+          "zhonyas-hourglass",
+          "spirit-visage",
+          "morellonomicon"
+        ]
+      },
+      "role": "jungle",
+      "runes": {
+        "keystone": "conqueror",
+        "secondary": [
+          "brutal",
+          "triumph",
+          "legend-alacrity",
+          "last-stand"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "E",
+          "W"
+        ],
+        "max": [
+          "Q",
+          "E",
+          "W"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "smite"
+      ],
+      "verified": false
+    },
+    {
+      "id": "morgana",
+      "items": {
+        "boots": "sorcerers-shoes",
+        "core": [
+          "liandrys-torment",
+          "ludens-echo",
+          "rabadons-deathcap"
+        ],
+        "enchant": "",
+        "situational": [
+          "zhonyas-hourglass",
+          "morellonomicon",
+          "banshees-veil"
+        ]
+      },
+      "role": "mid",
+      "runes": {
+        "keystone": "electrocute",
+        "secondary": [
+          "sudden-impact",
+          "eyeball-collector",
+          "relentless-hunter",
+          "brutal"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "E",
+          "W"
+        ],
+        "max": [
+          "Q",
+          "E",
+          "W"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "ignite"
+      ],
+      "verified": false
+    },
+    {
+      "id": "morgana",
+      "items": {
+        "boots": "ionian-boots-of-lucidity",
+        "core": [
+          "liandrys-torment",
+          "ardent-censer",
+          "staff-of-flowing-water"
+        ],
+        "enchant": "",
+        "situational": [
+          "redemption",
+          "harmonic-echo",
+          "shurelyas-battlesong"
+        ]
+      },
+      "role": "support",
+      "runes": {
+        "keystone": "aery",
+        "secondary": [
+          "manaflow-band",
+          "transcendence",
+          "revitalize",
+          "font-of-life"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "E",
+          "W"
+        ],
+        "max": [
+          "Q",
+          "E",
+          "W"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "exhaust"
+      ],
+      "verified": false
+    },
+    {
+      "id": "nami",
+      "items": {
+        "boots": "ionian-boots-of-lucidity",
+        "core": [
+          "staff-of-flowing-water",
+          "ardent-censer",
+          "mikaels-blessing"
+        ],
+        "enchant": "",
+        "situational": [
+          "redemption",
+          "harmonic-echo",
+          "shurelyas-battlesong"
+        ]
+      },
+      "role": "support",
+      "runes": {
+        "keystone": "aery",
+        "secondary": [
+          "manaflow-band",
+          "transcendence",
+          "revitalize",
+          "font-of-life"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "E",
+          "W"
+        ],
+        "max": [
+          "Q",
+          "E",
+          "W"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "exhaust"
+      ],
+      "verified": false
+    },
+    {
+      "id": "nasus",
+      "items": {
+        "boots": "plated-steelcaps",
+        "core": [
+          "trinity-force",
+          "sunfire-aegis",
+          "thornmail"
+        ],
+        "enchant": "",
+        "situational": [
+          "randuins-omen",
+          "force-of-nature",
+          "kaenic-rookern"
+        ]
+      },
+      "role": "baron",
+      "runes": {
+        "keystone": "grasp-of-the-undying",
+        "secondary": [
+          "font-of-life",
+          "second-wind",
+          "overgrowth",
+          "demolish"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "E",
+          "W"
+        ],
+        "max": [
+          "Q",
+          "E",
+          "W"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "teleport"
+      ],
+      "verified": false
+    },
+    {
+      "id": "nautilus",
+      "items": {
+        "boots": "plated-steelcaps",
+        "core": [
+          "locket-of-the-iron-solari",
+          "sunfire-aegis",
+          "thornmail"
+        ],
+        "enchant": "",
+        "situational": [
+          "randuins-omen",
+          "force-of-nature",
+          "kaenic-rookern"
+        ]
+      },
+      "role": "baron",
+      "runes": {
+        "keystone": "grasp-of-the-undying",
+        "secondary": [
+          "font-of-life",
+          "second-wind",
+          "overgrowth",
+          "demolish"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "E",
+          "W"
+        ],
+        "max": [
+          "Q",
+          "E",
+          "W"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "teleport"
+      ],
+      "verified": false
+    },
+    {
+      "id": "nautilus",
+      "items": {
+        "boots": "plated-steelcaps",
+        "core": [
+          "locket-of-the-iron-solari",
+          "sunfire-aegis",
+          "thornmail"
+        ],
+        "enchant": "",
+        "situational": [
+          "randuins-omen",
+          "force-of-nature",
+          "kaenic-rookern"
+        ]
+      },
+      "role": "jungle",
+      "runes": {
+        "keystone": "grasp-of-the-undying",
+        "secondary": [
+          "font-of-life",
+          "second-wind",
+          "overgrowth",
+          "demolish"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "E",
+          "W"
+        ],
+        "max": [
+          "Q",
+          "E",
+          "W"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "smite"
+      ],
+      "verified": false
+    },
+    {
+      "id": "nautilus",
+      "items": {
+        "boots": "ionian-boots-of-lucidity",
+        "core": [
+          "locket-of-the-iron-solari",
+          "knights-vow",
+          "thornmail"
+        ],
+        "enchant": "",
+        "situational": [
+          "zekes-convergence",
+          "redemption",
+          "randuins-omen"
+        ]
+      },
+      "role": "support",
+      "runes": {
+        "keystone": "guardian",
+        "secondary": [
+          "font-of-life",
+          "bone-plating",
+          "overgrowth",
+          "demolish"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "E",
+          "W"
+        ],
+        "max": [
+          "Q",
+          "E",
+          "W"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "ignite"
+      ],
+      "verified": false
+    },
+    {
+      "id": "nidalee",
+      "items": {
+        "boots": "sorcerers-shoes",
+        "core": [
+          "lich-bane",
+          "riftmaker",
+          "liandrys-torment"
+        ],
+        "enchant": "",
+        "situational": [
+          "zhonyas-hourglass",
+          "spirit-visage",
+          "morellonomicon"
+        ]
+      },
+      "role": "baron",
+      "runes": {
+        "keystone": "conqueror",
+        "secondary": [
+          "brutal",
+          "triumph",
+          "legend-alacrity",
+          "last-stand"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "E",
+          "W"
+        ],
+        "max": [
+          "Q",
+          "E",
+          "W"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "teleport"
+      ],
+      "verified": false
+    },
+    {
+      "id": "nidalee",
+      "items": {
+        "boots": "sorcerers-shoes",
+        "core": [
+          "lich-bane",
+          "riftmaker",
+          "liandrys-torment"
+        ],
+        "enchant": "",
+        "situational": [
+          "zhonyas-hourglass",
+          "spirit-visage",
+          "morellonomicon"
+        ]
+      },
+      "role": "jungle",
+      "runes": {
+        "keystone": "conqueror",
+        "secondary": [
+          "brutal",
+          "triumph",
+          "legend-alacrity",
+          "last-stand"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "E",
+          "W"
+        ],
+        "max": [
+          "Q",
+          "E",
+          "W"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "smite"
+      ],
+      "verified": false
+    },
+    {
+      "id": "nilah",
+      "items": {
+        "boots": "plated-steelcaps",
+        "core": [
+          "immortal-shieldbow",
+          "black-cleaver",
+          "deaths-dance"
+        ],
+        "enchant": "",
+        "situational": [
+          "thornmail",
+          "spirit-visage",
+          "guardian-angel"
+        ]
+      },
+      "role": "jungle",
+      "runes": {
+        "keystone": "conqueror",
+        "secondary": [
+          "brutal",
+          "triumph",
+          "legend-alacrity",
+          "last-stand"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "E",
+          "W"
+        ],
+        "max": [
+          "Q",
+          "E",
+          "W"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "smite"
+      ],
+      "verified": false
+    },
+    {
+      "id": "nocturne",
+      "items": {
+        "boots": "plated-steelcaps",
+        "core": [
+          "black-cleaver",
+          "deaths-dance",
+          "steraks-gage"
+        ],
+        "enchant": "",
+        "situational": [
+          "thornmail",
+          "spirit-visage",
+          "guardian-angel"
+        ]
+      },
+      "role": "jungle",
+      "runes": {
+        "keystone": "conqueror",
+        "secondary": [
+          "brutal",
+          "triumph",
+          "legend-alacrity",
+          "last-stand"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "E",
+          "W"
+        ],
+        "max": [
+          "Q",
+          "E",
+          "W"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "smite"
+      ],
+      "verified": false
+    },
+    {
+      "id": "nunu",
+      "items": {
+        "boots": "plated-steelcaps",
+        "core": [
+          "sunfire-aegis",
+          "thornmail",
+          "warmogs-armor"
+        ],
+        "enchant": "",
+        "situational": [
+          "randuins-omen",
+          "force-of-nature",
+          "kaenic-rookern"
+        ]
+      },
+      "role": "jungle",
+      "runes": {
+        "keystone": "grasp-of-the-undying",
+        "secondary": [
+          "font-of-life",
+          "second-wind",
+          "overgrowth",
+          "demolish"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "E",
+          "W"
+        ],
+        "max": [
+          "Q",
+          "E",
+          "W"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "smite"
+      ],
+      "verified": false
+    },
+    {
+      "id": "olaf",
+      "items": {
+        "boots": "plated-steelcaps",
+        "core": [
+          "black-cleaver",
+          "sunfire-aegis",
+          "thornmail"
+        ],
+        "enchant": "",
+        "situational": [
+          "randuins-omen",
+          "force-of-nature",
+          "kaenic-rookern"
+        ]
+      },
+      "role": "baron",
+      "runes": {
+        "keystone": "grasp-of-the-undying",
+        "secondary": [
+          "font-of-life",
+          "second-wind",
+          "overgrowth",
+          "demolish"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "E",
+          "W"
+        ],
+        "max": [
+          "Q",
+          "E",
+          "W"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "teleport"
+      ],
+      "verified": false
+    },
+    {
+      "id": "olaf",
+      "items": {
+        "boots": "plated-steelcaps",
+        "core": [
+          "black-cleaver",
+          "sunfire-aegis",
+          "thornmail"
+        ],
+        "enchant": "",
+        "situational": [
+          "randuins-omen",
+          "force-of-nature",
+          "kaenic-rookern"
+        ]
+      },
+      "role": "jungle",
+      "runes": {
+        "keystone": "grasp-of-the-undying",
+        "secondary": [
+          "font-of-life",
+          "second-wind",
+          "overgrowth",
+          "demolish"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "E",
+          "W"
+        ],
+        "max": [
+          "Q",
+          "E",
+          "W"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "smite"
+      ],
+      "verified": false
+    },
+    {
+      "id": "orianna",
+      "items": {
+        "boots": "sorcerers-shoes",
+        "core": [
+          "ludens-echo",
+          "rabadons-deathcap",
+          "infinity-orb"
+        ],
+        "enchant": "",
+        "situational": [
+          "zhonyas-hourglass",
+          "morellonomicon",
+          "banshees-veil"
+        ]
+      },
+      "role": "mid",
+      "runes": {
+        "keystone": "electrocute",
+        "secondary": [
+          "sudden-impact",
+          "eyeball-collector",
+          "relentless-hunter",
+          "brutal"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "E",
+          "W"
+        ],
+        "max": [
+          "Q",
+          "E",
+          "W"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "ignite"
+      ],
+      "verified": false
+    },
+    {
+      "id": "ornn",
+      "items": {
+        "boots": "plated-steelcaps",
+        "core": [
+          "iceborn-gauntlet",
+          "sunfire-aegis",
+          "thornmail"
+        ],
+        "enchant": "",
+        "situational": [
+          "randuins-omen",
+          "force-of-nature",
+          "kaenic-rookern"
+        ]
+      },
+      "role": "baron",
+      "runes": {
+        "keystone": "grasp-of-the-undying",
+        "secondary": [
+          "font-of-life",
+          "second-wind",
+          "overgrowth",
+          "demolish"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "E",
+          "W"
+        ],
+        "max": [
+          "Q",
+          "E",
+          "W"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "teleport"
+      ],
+      "verified": false
+    },
+    {
+      "id": "ornn",
+      "items": {
+        "boots": "ionian-boots-of-lucidity",
+        "core": [
+          "iceborn-gauntlet",
+          "locket-of-the-iron-solari",
+          "knights-vow"
+        ],
+        "enchant": "",
+        "situational": [
+          "zekes-convergence",
+          "redemption",
+          "randuins-omen"
+        ]
+      },
+      "role": "support",
+      "runes": {
+        "keystone": "guardian",
+        "secondary": [
+          "font-of-life",
+          "bone-plating",
+          "overgrowth",
+          "demolish"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "E",
+          "W"
+        ],
+        "max": [
+          "Q",
+          "E",
+          "W"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "ignite"
+      ],
+      "verified": false
+    },
+    {
+      "id": "pantheon",
+      "items": {
+        "boots": "plated-steelcaps",
+        "core": [
+          "eclipse",
+          "black-cleaver",
+          "deaths-dance"
+        ],
+        "enchant": "",
+        "situational": [
+          "thornmail",
+          "spirit-visage",
+          "guardian-angel"
+        ]
+      },
+      "role": "baron",
+      "runes": {
+        "keystone": "conqueror",
+        "secondary": [
+          "brutal",
+          "triumph",
+          "legend-alacrity",
+          "last-stand"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "E",
+          "W"
+        ],
+        "max": [
+          "Q",
+          "E",
+          "W"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "teleport"
+      ],
+      "verified": false
+    },
+    {
+      "id": "pantheon",
+      "items": {
+        "boots": "plated-steelcaps",
+        "core": [
+          "eclipse",
+          "black-cleaver",
+          "deaths-dance"
+        ],
+        "enchant": "",
+        "situational": [
+          "thornmail",
+          "spirit-visage",
+          "guardian-angel"
+        ]
+      },
+      "role": "jungle",
+      "runes": {
+        "keystone": "conqueror",
+        "secondary": [
+          "brutal",
+          "triumph",
+          "legend-alacrity",
+          "last-stand"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "E",
+          "W"
+        ],
+        "max": [
+          "Q",
+          "E",
+          "W"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "smite"
+      ],
+      "verified": false
+    },
+    {
+      "id": "poppy",
+      "items": {
+        "boots": "plated-steelcaps",
+        "core": [
+          "iceborn-gauntlet",
+          "sunfire-aegis",
+          "thornmail"
+        ],
+        "enchant": "",
+        "situational": [
+          "randuins-omen",
+          "force-of-nature",
+          "kaenic-rookern"
+        ]
+      },
+      "role": "baron",
+      "runes": {
+        "keystone": "grasp-of-the-undying",
+        "secondary": [
+          "font-of-life",
+          "second-wind",
+          "overgrowth",
+          "demolish"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "E",
+          "W"
+        ],
+        "max": [
+          "Q",
+          "E",
+          "W"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "teleport"
+      ],
+      "verified": false
+    },
+    {
+      "id": "poppy",
+      "items": {
+        "boots": "plated-steelcaps",
+        "core": [
+          "iceborn-gauntlet",
+          "sunfire-aegis",
+          "thornmail"
+        ],
+        "enchant": "",
+        "situational": [
+          "randuins-omen",
+          "force-of-nature",
+          "kaenic-rookern"
+        ]
+      },
+      "role": "jungle",
+      "runes": {
+        "keystone": "grasp-of-the-undying",
+        "secondary": [
+          "font-of-life",
+          "second-wind",
+          "overgrowth",
+          "demolish"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "E",
+          "W"
+        ],
+        "max": [
+          "Q",
+          "E",
+          "W"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "smite"
+      ],
+      "verified": false
+    },
+    {
+      "id": "pyke",
+      "items": {
+        "boots": "ionian-boots-of-lucidity",
+        "core": [
+          "youmuus-ghostblade",
+          "duskblade-of-draktharr",
+          "edge-of-night"
+        ],
+        "enchant": "",
+        "situational": [
+          "serpents-fang",
+          "deaths-dance",
+          "guardian-angel"
+        ]
+      },
+      "role": "support",
+      "runes": {
+        "keystone": "electrocute",
+        "secondary": [
+          "sudden-impact",
+          "eyeball-collector",
+          "relentless-hunter",
+          "brutal"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "E",
+          "W"
+        ],
+        "max": [
+          "Q",
+          "E",
+          "W"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "ignite"
+      ],
+      "verified": false
+    },
+    {
+      "id": "rakan",
+      "items": {
+        "boots": "ionian-boots-of-lucidity",
+        "core": [
+          "locket-of-the-iron-solari",
+          "ardent-censer",
+          "staff-of-flowing-water"
+        ],
+        "enchant": "",
+        "situational": [
+          "redemption",
+          "harmonic-echo",
+          "shurelyas-battlesong"
+        ]
+      },
+      "role": "support",
+      "runes": {
+        "keystone": "aery",
+        "secondary": [
+          "manaflow-band",
+          "transcendence",
+          "revitalize",
+          "font-of-life"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "E",
+          "W"
+        ],
+        "max": [
+          "Q",
+          "E",
+          "W"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "exhaust"
+      ],
+      "verified": false
+    },
+    {
+      "id": "rammus",
+      "items": {
+        "boots": "plated-steelcaps",
+        "core": [
+          "thornmail",
+          "sunfire-aegis",
+          "warmogs-armor"
+        ],
+        "enchant": "",
+        "situational": [
+          "randuins-omen",
+          "force-of-nature",
+          "kaenic-rookern"
+        ]
+      },
+      "role": "jungle",
+      "runes": {
+        "keystone": "grasp-of-the-undying",
+        "secondary": [
+          "font-of-life",
+          "second-wind",
+          "overgrowth",
+          "demolish"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "E",
+          "W"
+        ],
+        "max": [
+          "Q",
+          "E",
+          "W"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "smite"
+      ],
+      "verified": false
+    },
+    {
+      "id": "rek-sai",
+      "items": {
+        "boots": "plated-steelcaps",
+        "core": [
+          "black-cleaver",
+          "sunfire-aegis",
+          "thornmail"
+        ],
+        "enchant": "",
+        "situational": [
+          "randuins-omen",
+          "force-of-nature",
+          "kaenic-rookern"
+        ]
+      },
+      "role": "baron",
+      "runes": {
+        "keystone": "grasp-of-the-undying",
+        "secondary": [
+          "font-of-life",
+          "second-wind",
+          "overgrowth",
+          "demolish"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "E",
+          "W"
+        ],
+        "max": [
+          "Q",
+          "E",
+          "W"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "teleport"
+      ],
+      "verified": false
+    },
+    {
+      "id": "rek-sai",
+      "items": {
+        "boots": "plated-steelcaps",
+        "core": [
+          "black-cleaver",
+          "sunfire-aegis",
+          "thornmail"
+        ],
+        "enchant": "",
+        "situational": [
+          "randuins-omen",
+          "force-of-nature",
+          "kaenic-rookern"
+        ]
+      },
+      "role": "jungle",
+      "runes": {
+        "keystone": "grasp-of-the-undying",
+        "secondary": [
+          "font-of-life",
+          "second-wind",
+          "overgrowth",
+          "demolish"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "E",
+          "W"
+        ],
+        "max": [
+          "Q",
+          "E",
+          "W"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "smite"
+      ],
+      "verified": false
+    },
+    {
+      "id": "rell",
+      "items": {
+        "boots": "ionian-boots-of-lucidity",
+        "core": [
+          "locket-of-the-iron-solari",
+          "knights-vow",
+          "thornmail"
+        ],
+        "enchant": "",
+        "situational": [
+          "zekes-convergence",
+          "redemption",
+          "randuins-omen"
+        ]
+      },
+      "role": "support",
+      "runes": {
+        "keystone": "guardian",
+        "secondary": [
+          "font-of-life",
+          "bone-plating",
+          "overgrowth",
+          "demolish"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "E",
+          "W"
+        ],
+        "max": [
+          "Q",
+          "E",
+          "W"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "ignite"
+      ],
+      "verified": false
+    },
+    {
+      "id": "renekton",
+      "items": {
+        "boots": "plated-steelcaps",
+        "core": [
+          "black-cleaver",
+          "sunfire-aegis",
+          "thornmail"
+        ],
+        "enchant": "",
+        "situational": [
+          "randuins-omen",
+          "force-of-nature",
+          "kaenic-rookern"
+        ]
+      },
+      "role": "baron",
+      "runes": {
+        "keystone": "grasp-of-the-undying",
+        "secondary": [
+          "font-of-life",
+          "second-wind",
+          "overgrowth",
+          "demolish"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "E",
+          "W"
+        ],
+        "max": [
+          "Q",
+          "E",
+          "W"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "teleport"
+      ],
+      "verified": false
+    },
+    {
+      "id": "rengar",
+      "items": {
+        "boots": "plated-steelcaps",
+        "core": [
+          "youmuus-ghostblade",
+          "black-cleaver",
+          "deaths-dance"
+        ],
+        "enchant": "",
+        "situational": [
+          "thornmail",
+          "spirit-visage",
+          "guardian-angel"
+        ]
+      },
+      "role": "jungle",
+      "runes": {
+        "keystone": "conqueror",
+        "secondary": [
+          "brutal",
+          "triumph",
+          "legend-alacrity",
+          "last-stand"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "E",
+          "W"
+        ],
+        "max": [
+          "Q",
+          "E",
+          "W"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "smite"
+      ],
+      "verified": false
+    },
+    {
+      "id": "riven",
+      "items": {
+        "boots": "plated-steelcaps",
+        "core": [
+          "black-cleaver",
+          "deaths-dance",
+          "steraks-gage"
+        ],
+        "enchant": "",
+        "situational": [
+          "thornmail",
+          "spirit-visage",
+          "guardian-angel"
+        ]
+      },
+      "role": "baron",
+      "runes": {
+        "keystone": "conqueror",
+        "secondary": [
+          "brutal",
+          "triumph",
+          "legend-alacrity",
+          "last-stand"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "E",
+          "W"
+        ],
+        "max": [
+          "Q",
+          "E",
+          "W"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "teleport"
+      ],
+      "verified": false
+    },
+    {
+      "id": "riven",
+      "items": {
+        "boots": "plated-steelcaps",
+        "core": [
+          "black-cleaver",
+          "deaths-dance",
+          "steraks-gage"
+        ],
+        "enchant": "",
+        "situational": [
+          "thornmail",
+          "spirit-visage",
+          "guardian-angel"
+        ]
+      },
+      "role": "jungle",
+      "runes": {
+        "keystone": "conqueror",
+        "secondary": [
+          "brutal",
+          "triumph",
+          "legend-alacrity",
+          "last-stand"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "E",
+          "W"
+        ],
+        "max": [
+          "Q",
+          "E",
+          "W"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "smite"
+      ],
+      "verified": false
+    },
+    {
+      "id": "rumble",
+      "items": {
+        "boots": "plated-steelcaps",
+        "core": [
+          "liandrys-torment",
+          "black-cleaver",
+          "deaths-dance"
+        ],
+        "enchant": "",
+        "situational": [
+          "thornmail",
+          "spirit-visage",
+          "guardian-angel"
+        ]
+      },
+      "role": "baron",
+      "runes": {
+        "keystone": "conqueror",
+        "secondary": [
+          "brutal",
+          "triumph",
+          "legend-alacrity",
+          "last-stand"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "E",
+          "W"
+        ],
+        "max": [
+          "Q",
+          "E",
+          "W"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "teleport"
+      ],
+      "verified": false
+    },
+    {
+      "id": "rumble",
+      "items": {
+        "boots": "sorcerers-shoes",
+        "core": [
+          "liandrys-torment",
+          "ludens-echo",
+          "rabadons-deathcap"
+        ],
+        "enchant": "",
+        "situational": [
+          "zhonyas-hourglass",
+          "morellonomicon",
+          "banshees-veil"
+        ]
+      },
+      "role": "mid",
+      "runes": {
+        "keystone": "electrocute",
+        "secondary": [
+          "sudden-impact",
+          "eyeball-collector",
+          "relentless-hunter",
+          "brutal"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "E",
+          "W"
+        ],
+        "max": [
+          "Q",
+          "E",
+          "W"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "ignite"
+      ],
+      "verified": false
+    },
+    {
+      "id": "ryze",
+      "items": {
+        "boots": "sorcerers-shoes",
+        "core": [
+          "rod-of-ages",
+          "riftmaker",
+          "liandrys-torment"
+        ],
+        "enchant": "",
+        "situational": [
+          "zhonyas-hourglass",
+          "spirit-visage",
+          "morellonomicon"
+        ]
+      },
+      "role": "baron",
+      "runes": {
+        "keystone": "conqueror",
+        "secondary": [
+          "brutal",
+          "triumph",
+          "legend-alacrity",
+          "last-stand"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "E",
+          "W"
+        ],
+        "max": [
+          "Q",
+          "E",
+          "W"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "teleport"
+      ],
+      "verified": false
+    },
+    {
+      "id": "ryze",
+      "items": {
+        "boots": "sorcerers-shoes",
+        "core": [
+          "rod-of-ages",
+          "ludens-echo",
+          "rabadons-deathcap"
+        ],
+        "enchant": "",
+        "situational": [
+          "zhonyas-hourglass",
+          "morellonomicon",
+          "banshees-veil"
+        ]
+      },
+      "role": "mid",
+      "runes": {
+        "keystone": "electrocute",
+        "secondary": [
+          "sudden-impact",
+          "eyeball-collector",
+          "relentless-hunter",
+          "brutal"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "E",
+          "W"
+        ],
+        "max": [
+          "Q",
+          "E",
+          "W"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "ignite"
+      ],
+      "verified": false
+    },
+    {
+      "id": "samira",
+      "items": {
+        "boots": "gluttonous-greaves",
+        "core": [
+          "immortal-shieldbow",
+          "kraken-slayer",
+          "infinity-edge"
+        ],
+        "enchant": "",
+        "situational": [
+          "guardian-angel",
+          "bloodthirster",
+          "mortal-reminder"
+        ]
+      },
+      "role": "dragon",
+      "runes": {
+        "keystone": "lethal-tempo",
+        "secondary": [
+          "brutal",
+          "triumph",
+          "legend-alacrity",
+          "coup-de-grace"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "W",
+          "E"
+        ],
+        "max": [
+          "Q",
+          "W",
+          "E"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "barrier"
+      ],
+      "verified": false
+    },
+    {
+      "id": "senna",
+      "items": {
+        "boots": "gluttonous-greaves",
+        "core": [
+          "black-cleaver",
+          "kraken-slayer",
+          "infinity-edge"
+        ],
+        "enchant": "",
+        "situational": [
+          "guardian-angel",
+          "bloodthirster",
+          "mortal-reminder"
+        ]
+      },
+      "role": "dragon",
+      "runes": {
+        "keystone": "lethal-tempo",
+        "secondary": [
+          "brutal",
+          "triumph",
+          "legend-alacrity",
+          "coup-de-grace"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "W",
+          "E"
+        ],
+        "max": [
+          "Q",
+          "W",
+          "E"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "barrier"
+      ],
+      "verified": false
+    },
+    {
+      "id": "senna",
+      "items": {
+        "boots": "ionian-boots-of-lucidity",
+        "core": [
+          "black-cleaver",
+          "youmuus-ghostblade",
+          "edge-of-night"
+        ],
+        "enchant": "",
+        "situational": [
+          "mortal-reminder",
+          "guardian-angel",
+          "serpents-fang"
+        ]
+      },
+      "role": "support",
+      "runes": {
+        "keystone": "fleet-footwork",
+        "secondary": [
+          "brutal",
+          "triumph",
+          "legend-alacrity",
+          "coup-de-grace"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "W",
+          "E"
+        ],
+        "max": [
+          "Q",
+          "W",
+          "E"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "exhaust"
+      ],
+      "verified": false
+    },
+    {
+      "id": "seraphine",
+      "items": {
+        "boots": "sorcerers-shoes",
+        "core": [
+          "staff-of-flowing-water",
+          "ludens-echo",
+          "rabadons-deathcap"
+        ],
+        "enchant": "",
+        "situational": [
+          "zhonyas-hourglass",
+          "morellonomicon",
+          "banshees-veil"
+        ]
+      },
+      "role": "mid",
+      "runes": {
+        "keystone": "electrocute",
+        "secondary": [
+          "sudden-impact",
+          "eyeball-collector",
+          "relentless-hunter",
+          "brutal"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "E",
+          "W"
+        ],
+        "max": [
+          "Q",
+          "E",
+          "W"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "ignite"
+      ],
+      "verified": false
+    },
+    {
+      "id": "seraphine",
+      "items": {
+        "boots": "ionian-boots-of-lucidity",
+        "core": [
+          "staff-of-flowing-water",
+          "ardent-censer",
+          "mikaels-blessing"
+        ],
+        "enchant": "",
+        "situational": [
+          "redemption",
+          "harmonic-echo",
+          "shurelyas-battlesong"
+        ]
+      },
+      "role": "support",
+      "runes": {
+        "keystone": "aery",
+        "secondary": [
+          "manaflow-band",
+          "transcendence",
+          "revitalize",
+          "font-of-life"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "E",
+          "W"
+        ],
+        "max": [
+          "Q",
+          "E",
+          "W"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "exhaust"
+      ],
+      "verified": false
+    },
+    {
+      "id": "sett",
+      "items": {
+        "boots": "plated-steelcaps",
+        "core": [
+          "black-cleaver",
+          "sunfire-aegis",
+          "thornmail"
+        ],
+        "enchant": "",
+        "situational": [
+          "randuins-omen",
+          "force-of-nature",
+          "kaenic-rookern"
+        ]
+      },
+      "role": "baron",
+      "runes": {
+        "keystone": "grasp-of-the-undying",
+        "secondary": [
+          "font-of-life",
+          "second-wind",
+          "overgrowth",
+          "demolish"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "E",
+          "W"
+        ],
+        "max": [
+          "Q",
+          "E",
+          "W"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "teleport"
+      ],
+      "verified": false
+    },
+    {
+      "id": "shen",
+      "items": {
+        "boots": "plated-steelcaps",
+        "core": [
+          "iceborn-gauntlet",
+          "sunfire-aegis",
+          "thornmail"
+        ],
+        "enchant": "",
+        "situational": [
+          "randuins-omen",
+          "force-of-nature",
+          "kaenic-rookern"
+        ]
+      },
+      "role": "baron",
+      "runes": {
+        "keystone": "grasp-of-the-undying",
+        "secondary": [
+          "font-of-life",
+          "second-wind",
+          "overgrowth",
+          "demolish"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "E",
+          "W"
+        ],
+        "max": [
+          "Q",
+          "E",
+          "W"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "teleport"
+      ],
+      "verified": false
+    },
+    {
+      "id": "shen",
+      "items": {
+        "boots": "plated-steelcaps",
+        "core": [
+          "iceborn-gauntlet",
+          "sunfire-aegis",
+          "thornmail"
+        ],
+        "enchant": "",
+        "situational": [
+          "randuins-omen",
+          "force-of-nature",
+          "kaenic-rookern"
+        ]
+      },
+      "role": "jungle",
+      "runes": {
+        "keystone": "grasp-of-the-undying",
+        "secondary": [
+          "font-of-life",
+          "second-wind",
+          "overgrowth",
+          "demolish"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "E",
+          "W"
+        ],
+        "max": [
+          "Q",
+          "E",
+          "W"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "smite"
+      ],
+      "verified": false
+    },
+    {
+      "id": "shyvana",
+      "items": {
+        "boots": "plated-steelcaps",
+        "core": [
+          "trinity-force",
+          "sunfire-aegis",
+          "thornmail"
+        ],
+        "enchant": "",
+        "situational": [
+          "randuins-omen",
+          "force-of-nature",
+          "kaenic-rookern"
+        ]
+      },
+      "role": "jungle",
+      "runes": {
+        "keystone": "grasp-of-the-undying",
+        "secondary": [
+          "font-of-life",
+          "second-wind",
+          "overgrowth",
+          "demolish"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "E",
+          "W"
+        ],
+        "max": [
+          "Q",
+          "E",
+          "W"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "smite"
+      ],
+      "verified": false
+    },
+    {
+      "id": "singed",
+      "items": {
+        "boots": "plated-steelcaps",
+        "core": [
+          "rylais-crystal-scepter",
+          "sunfire-aegis",
+          "thornmail"
+        ],
+        "enchant": "",
+        "situational": [
+          "randuins-omen",
+          "force-of-nature",
+          "kaenic-rookern"
+        ]
+      },
+      "role": "baron",
+      "runes": {
+        "keystone": "grasp-of-the-undying",
+        "secondary": [
+          "font-of-life",
+          "second-wind",
+          "overgrowth",
+          "demolish"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "E",
+          "W"
+        ],
+        "max": [
+          "Q",
+          "E",
+          "W"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "teleport"
+      ],
+      "verified": false
+    },
+    {
+      "id": "sion",
+      "items": {
+        "boots": "plated-steelcaps",
+        "core": [
+          "heartsteel",
+          "sunfire-aegis",
+          "thornmail"
+        ],
+        "enchant": "",
+        "situational": [
+          "randuins-omen",
+          "force-of-nature",
+          "kaenic-rookern"
+        ]
+      },
+      "role": "baron",
+      "runes": {
+        "keystone": "grasp-of-the-undying",
+        "secondary": [
+          "font-of-life",
+          "second-wind",
+          "overgrowth",
+          "demolish"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "E",
+          "W"
+        ],
+        "max": [
+          "Q",
+          "E",
+          "W"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "teleport"
+      ],
+      "verified": false
+    },
+    {
+      "id": "sivir",
+      "items": {
+        "boots": "gluttonous-greaves",
+        "core": [
+          "kraken-slayer",
+          "infinity-edge",
+          "lord-dominiks-regards"
+        ],
+        "enchant": "",
+        "situational": [
+          "guardian-angel",
+          "bloodthirster",
+          "mortal-reminder"
+        ]
+      },
+      "role": "dragon",
+      "runes": {
+        "keystone": "lethal-tempo",
+        "secondary": [
+          "brutal",
+          "triumph",
+          "legend-alacrity",
+          "coup-de-grace"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "W",
+          "E"
+        ],
+        "max": [
+          "Q",
+          "W",
+          "E"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "barrier"
+      ],
+      "verified": false
+    },
+    {
+      "id": "skarner",
+      "items": {
+        "boots": "plated-steelcaps",
+        "core": [
+          "heartsteel",
+          "sunfire-aegis",
+          "thornmail"
+        ],
+        "enchant": "",
+        "situational": [
+          "randuins-omen",
+          "force-of-nature",
+          "kaenic-rookern"
+        ]
+      },
+      "role": "baron",
+      "runes": {
+        "keystone": "grasp-of-the-undying",
+        "secondary": [
+          "font-of-life",
+          "second-wind",
+          "overgrowth",
+          "demolish"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "E",
+          "W"
+        ],
+        "max": [
+          "Q",
+          "E",
+          "W"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "teleport"
+      ],
+      "verified": false
+    },
+    {
+      "id": "skarner",
+      "items": {
+        "boots": "plated-steelcaps",
+        "core": [
+          "heartsteel",
+          "sunfire-aegis",
+          "thornmail"
+        ],
+        "enchant": "",
+        "situational": [
+          "randuins-omen",
+          "force-of-nature",
+          "kaenic-rookern"
+        ]
+      },
+      "role": "jungle",
+      "runes": {
+        "keystone": "grasp-of-the-undying",
+        "secondary": [
+          "font-of-life",
+          "second-wind",
+          "overgrowth",
+          "demolish"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "E",
+          "W"
+        ],
+        "max": [
+          "Q",
+          "E",
+          "W"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "smite"
+      ],
+      "verified": false
+    },
+    {
+      "id": "smolder",
+      "items": {
+        "boots": "gluttonous-greaves",
+        "core": [
+          "essence-reaver",
+          "kraken-slayer",
+          "infinity-edge"
+        ],
+        "enchant": "",
+        "situational": [
+          "guardian-angel",
+          "bloodthirster",
+          "mortal-reminder"
+        ]
+      },
+      "role": "dragon",
+      "runes": {
+        "keystone": "lethal-tempo",
+        "secondary": [
+          "brutal",
+          "triumph",
+          "legend-alacrity",
+          "coup-de-grace"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "W",
+          "E"
+        ],
+        "max": [
+          "Q",
+          "W",
+          "E"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "barrier"
+      ],
+      "verified": false
+    },
+    {
+      "id": "sona",
+      "items": {
+        "boots": "ionian-boots-of-lucidity",
+        "core": [
+          "ardent-censer",
+          "staff-of-flowing-water",
+          "mikaels-blessing"
+        ],
+        "enchant": "",
+        "situational": [
+          "redemption",
+          "harmonic-echo",
+          "shurelyas-battlesong"
+        ]
+      },
+      "role": "support",
+      "runes": {
+        "keystone": "aery",
+        "secondary": [
+          "manaflow-band",
+          "transcendence",
+          "revitalize",
+          "font-of-life"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "E",
+          "W"
+        ],
+        "max": [
+          "Q",
+          "E",
+          "W"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "exhaust"
+      ],
+      "verified": false
+    },
+    {
+      "id": "soraka",
+      "items": {
+        "boots": "ionian-boots-of-lucidity",
+        "core": [
+          "staff-of-flowing-water",
+          "ardent-censer",
+          "mikaels-blessing"
+        ],
+        "enchant": "",
+        "situational": [
+          "redemption",
+          "harmonic-echo",
+          "shurelyas-battlesong"
+        ]
+      },
+      "role": "support",
+      "runes": {
+        "keystone": "aery",
+        "secondary": [
+          "manaflow-band",
+          "transcendence",
+          "revitalize",
+          "font-of-life"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "E",
+          "W"
+        ],
+        "max": [
+          "Q",
+          "E",
+          "W"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "exhaust"
+      ],
+      "verified": false
+    },
+    {
+      "id": "swain",
+      "items": {
+        "boots": "sorcerers-shoes",
+        "core": [
+          "liandrys-torment",
+          "riftmaker",
+          "rabadons-deathcap"
+        ],
+        "enchant": "",
+        "situational": [
+          "zhonyas-hourglass",
+          "spirit-visage",
+          "morellonomicon"
+        ]
+      },
+      "role": "baron",
+      "runes": {
+        "keystone": "conqueror",
+        "secondary": [
+          "brutal",
+          "triumph",
+          "legend-alacrity",
+          "last-stand"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "E",
+          "W"
+        ],
+        "max": [
+          "Q",
+          "E",
+          "W"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "teleport"
+      ],
+      "verified": false
+    },
+    {
+      "id": "swain",
+      "items": {
+        "boots": "sorcerers-shoes",
+        "core": [
+          "liandrys-torment",
+          "ludens-echo",
+          "rabadons-deathcap"
+        ],
+        "enchant": "",
+        "situational": [
+          "zhonyas-hourglass",
+          "morellonomicon",
+          "banshees-veil"
+        ]
+      },
+      "role": "mid",
+      "runes": {
+        "keystone": "electrocute",
+        "secondary": [
+          "sudden-impact",
+          "eyeball-collector",
+          "relentless-hunter",
+          "brutal"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "E",
+          "W"
+        ],
+        "max": [
+          "Q",
+          "E",
+          "W"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "ignite"
+      ],
+      "verified": false
+    },
+    {
+      "id": "swain",
+      "items": {
+        "boots": "ionian-boots-of-lucidity",
+        "core": [
+          "liandrys-torment",
+          "ardent-censer",
+          "staff-of-flowing-water"
+        ],
+        "enchant": "",
+        "situational": [
+          "redemption",
+          "harmonic-echo",
+          "shurelyas-battlesong"
+        ]
+      },
+      "role": "support",
+      "runes": {
+        "keystone": "aery",
+        "secondary": [
+          "manaflow-band",
+          "transcendence",
+          "revitalize",
+          "font-of-life"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "E",
+          "W"
+        ],
+        "max": [
+          "Q",
+          "E",
+          "W"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "exhaust"
+      ],
+      "verified": false
+    },
+    {
+      "id": "sylas",
+      "items": {
+        "boots": "sorcerers-shoes",
+        "core": [
+          "riftmaker",
+          "liandrys-torment",
+          "rabadons-deathcap"
+        ],
+        "enchant": "",
+        "situational": [
+          "zhonyas-hourglass",
+          "spirit-visage",
+          "morellonomicon"
+        ]
+      },
+      "role": "baron",
+      "runes": {
+        "keystone": "conqueror",
+        "secondary": [
+          "brutal",
+          "triumph",
+          "legend-alacrity",
+          "last-stand"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "E",
+          "W"
+        ],
+        "max": [
+          "Q",
+          "E",
+          "W"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "teleport"
+      ],
+      "verified": false
+    },
+    {
+      "id": "sylas",
+      "items": {
+        "boots": "sorcerers-shoes",
+        "core": [
+          "riftmaker",
+          "liandrys-torment",
+          "rabadons-deathcap"
+        ],
+        "enchant": "",
+        "situational": [
+          "zhonyas-hourglass",
+          "spirit-visage",
+          "morellonomicon"
+        ]
+      },
+      "role": "jungle",
+      "runes": {
+        "keystone": "conqueror",
+        "secondary": [
+          "brutal",
+          "triumph",
+          "legend-alacrity",
+          "last-stand"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "E",
+          "W"
+        ],
+        "max": [
+          "Q",
+          "E",
+          "W"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "smite"
+      ],
+      "verified": false
+    },
+    {
+      "id": "sylas",
+      "items": {
+        "boots": "sorcerers-shoes",
+        "core": [
+          "riftmaker",
+          "hextech-rocketbelt",
+          "rabadons-deathcap"
+        ],
+        "enchant": "",
+        "situational": [
+          "zhonyas-hourglass",
+          "banshees-veil",
+          "morellonomicon"
+        ]
+      },
+      "role": "mid",
+      "runes": {
+        "keystone": "electrocute",
+        "secondary": [
+          "sudden-impact",
+          "eyeball-collector",
+          "relentless-hunter",
+          "axiom-arcanist"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "E",
+          "W"
+        ],
+        "max": [
+          "Q",
+          "E",
+          "W"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "ignite"
+      ],
+      "verified": false
+    },
+    {
+      "id": "syndra",
+      "items": {
+        "boots": "sorcerers-shoes",
+        "core": [
+          "ludens-echo",
+          "rabadons-deathcap",
+          "infinity-orb"
+        ],
+        "enchant": "",
+        "situational": [
+          "zhonyas-hourglass",
+          "morellonomicon",
+          "banshees-veil"
+        ]
+      },
+      "role": "mid",
+      "runes": {
+        "keystone": "electrocute",
+        "secondary": [
+          "sudden-impact",
+          "eyeball-collector",
+          "relentless-hunter",
+          "brutal"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "E",
+          "W"
+        ],
+        "max": [
+          "Q",
+          "E",
+          "W"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "ignite"
+      ],
+      "verified": false
+    },
+    {
+      "id": "taliyah",
+      "items": {
+        "boots": "sorcerers-shoes",
+        "core": [
+          "liandrys-torment",
+          "riftmaker",
+          "rabadons-deathcap"
+        ],
+        "enchant": "",
+        "situational": [
+          "zhonyas-hourglass",
+          "spirit-visage",
+          "morellonomicon"
+        ]
+      },
+      "role": "jungle",
+      "runes": {
+        "keystone": "conqueror",
+        "secondary": [
+          "brutal",
+          "triumph",
+          "legend-alacrity",
+          "last-stand"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "E",
+          "W"
+        ],
+        "max": [
+          "Q",
+          "E",
+          "W"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "smite"
+      ],
+      "verified": false
+    },
+    {
+      "id": "taliyah",
+      "items": {
+        "boots": "sorcerers-shoes",
+        "core": [
+          "liandrys-torment",
+          "ludens-echo",
+          "rabadons-deathcap"
+        ],
+        "enchant": "",
+        "situational": [
+          "zhonyas-hourglass",
+          "morellonomicon",
+          "banshees-veil"
+        ]
+      },
+      "role": "mid",
+      "runes": {
+        "keystone": "electrocute",
+        "secondary": [
+          "sudden-impact",
+          "eyeball-collector",
+          "relentless-hunter",
+          "brutal"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "E",
+          "W"
+        ],
+        "max": [
+          "Q",
+          "E",
+          "W"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "ignite"
+      ],
+      "verified": false
+    },
+    {
+      "id": "talon",
+      "items": {
+        "boots": "plated-steelcaps",
+        "core": [
+          "youmuus-ghostblade",
+          "black-cleaver",
+          "deaths-dance"
+        ],
+        "enchant": "",
+        "situational": [
+          "thornmail",
+          "spirit-visage",
+          "guardian-angel"
+        ]
+      },
+      "role": "jungle",
+      "runes": {
+        "keystone": "conqueror",
+        "secondary": [
+          "brutal",
+          "triumph",
+          "legend-alacrity",
+          "last-stand"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "E",
+          "W"
+        ],
+        "max": [
+          "Q",
+          "E",
+          "W"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "smite"
+      ],
+      "verified": false
+    },
+    {
+      "id": "talon",
+      "items": {
+        "boots": "ionian-boots-of-lucidity",
+        "core": [
+          "youmuus-ghostblade",
+          "duskblade-of-draktharr",
+          "edge-of-night"
+        ],
+        "enchant": "",
+        "situational": [
+          "serpents-fang",
+          "deaths-dance",
+          "guardian-angel"
+        ]
+      },
+      "role": "mid",
+      "runes": {
+        "keystone": "electrocute",
+        "secondary": [
+          "sudden-impact",
+          "eyeball-collector",
+          "relentless-hunter",
+          "brutal"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "E",
+          "W"
+        ],
+        "max": [
+          "Q",
+          "E",
+          "W"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "ignite"
+      ],
+      "verified": false
+    },
+    {
+      "id": "teemo",
+      "items": {
+        "boots": "sorcerers-shoes",
+        "core": [
+          "nashors-tooth",
+          "riftmaker",
+          "liandrys-torment"
+        ],
+        "enchant": "",
+        "situational": [
+          "zhonyas-hourglass",
+          "spirit-visage",
+          "morellonomicon"
+        ]
+      },
+      "role": "baron",
+      "runes": {
+        "keystone": "conqueror",
+        "secondary": [
+          "brutal",
+          "triumph",
+          "legend-alacrity",
+          "last-stand"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "E",
+          "W"
+        ],
+        "max": [
+          "Q",
+          "E",
+          "W"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "teleport"
+      ],
+      "verified": false
+    },
+    {
+      "id": "teemo",
+      "items": {
+        "boots": "sorcerers-shoes",
+        "core": [
+          "nashors-tooth",
+          "ludens-echo",
+          "rabadons-deathcap"
+        ],
+        "enchant": "",
+        "situational": [
+          "zhonyas-hourglass",
+          "morellonomicon",
+          "banshees-veil"
+        ]
+      },
+      "role": "mid",
+      "runes": {
+        "keystone": "electrocute",
+        "secondary": [
+          "sudden-impact",
+          "eyeball-collector",
+          "relentless-hunter",
+          "brutal"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "E",
+          "W"
+        ],
+        "max": [
+          "Q",
+          "E",
+          "W"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "ignite"
+      ],
+      "verified": false
+    },
+    {
+      "id": "thresh",
       "items": {
         "boots": "ionian-boots-of-lucidity",
         "core": [
           "locket-of-the-iron-solari",
           "zekes-convergence",
-          "abyssal-mask"
+          "knights-vow"
         ],
         "enchant": "",
         "situational": [
-          "thornmail",
-          "frozen-heart",
-          "redemption"
+          "redemption",
+          "mikaels-blessing",
+          "thornmail"
         ]
       },
       "role": "support",
@@ -445,7 +7600,1807 @@
       "source": "seed",
       "spells": [
         "flash",
+        "exhaust"
+      ],
+      "verified": false
+    },
+    {
+      "id": "tristana",
+      "items": {
+        "boots": "gluttonous-greaves",
+        "core": [
+          "kraken-slayer",
+          "infinity-edge",
+          "lord-dominiks-regards"
+        ],
+        "enchant": "",
+        "situational": [
+          "guardian-angel",
+          "bloodthirster",
+          "mortal-reminder"
+        ]
+      },
+      "role": "dragon",
+      "runes": {
+        "keystone": "lethal-tempo",
+        "secondary": [
+          "brutal",
+          "triumph",
+          "legend-alacrity",
+          "coup-de-grace"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "W",
+          "E"
+        ],
+        "max": [
+          "Q",
+          "W",
+          "E"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "barrier"
+      ],
+      "verified": false
+    },
+    {
+      "id": "tryndamere",
+      "items": {
+        "boots": "plated-steelcaps",
+        "core": [
+          "immortal-shieldbow",
+          "black-cleaver",
+          "deaths-dance"
+        ],
+        "enchant": "",
+        "situational": [
+          "thornmail",
+          "spirit-visage",
+          "guardian-angel"
+        ]
+      },
+      "role": "baron",
+      "runes": {
+        "keystone": "conqueror",
+        "secondary": [
+          "brutal",
+          "triumph",
+          "legend-alacrity",
+          "last-stand"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "E",
+          "W"
+        ],
+        "max": [
+          "Q",
+          "E",
+          "W"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "teleport"
+      ],
+      "verified": false
+    },
+    {
+      "id": "tryndamere",
+      "items": {
+        "boots": "plated-steelcaps",
+        "core": [
+          "immortal-shieldbow",
+          "black-cleaver",
+          "deaths-dance"
+        ],
+        "enchant": "",
+        "situational": [
+          "thornmail",
+          "spirit-visage",
+          "guardian-angel"
+        ]
+      },
+      "role": "jungle",
+      "runes": {
+        "keystone": "conqueror",
+        "secondary": [
+          "brutal",
+          "triumph",
+          "legend-alacrity",
+          "last-stand"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "E",
+          "W"
+        ],
+        "max": [
+          "Q",
+          "E",
+          "W"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "smite"
+      ],
+      "verified": false
+    },
+    {
+      "id": "twisted-fate",
+      "items": {
+        "boots": "sorcerers-shoes",
+        "core": [
+          "lich-bane",
+          "ludens-echo",
+          "rabadons-deathcap"
+        ],
+        "enchant": "",
+        "situational": [
+          "zhonyas-hourglass",
+          "morellonomicon",
+          "banshees-veil"
+        ]
+      },
+      "role": "mid",
+      "runes": {
+        "keystone": "electrocute",
+        "secondary": [
+          "sudden-impact",
+          "eyeball-collector",
+          "relentless-hunter",
+          "brutal"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "E",
+          "W"
+        ],
+        "max": [
+          "Q",
+          "E",
+          "W"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
         "ignite"
+      ],
+      "verified": false
+    },
+    {
+      "id": "twitch",
+      "items": {
+        "boots": "gluttonous-greaves",
+        "core": [
+          "blade-of-the-ruined-king",
+          "immortal-shieldbow",
+          "terminus"
+        ],
+        "enchant": "",
+        "situational": [
+          "wits-end",
+          "deaths-dance",
+          "guardian-angel"
+        ]
+      },
+      "role": "dragon",
+      "runes": {
+        "keystone": "lethal-tempo",
+        "secondary": [
+          "brutal",
+          "triumph",
+          "legend-alacrity",
+          "last-stand"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "W",
+          "E"
+        ],
+        "max": [
+          "Q",
+          "W",
+          "E"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "heal"
+      ],
+      "verified": false
+    },
+    {
+      "id": "urgot",
+      "items": {
+        "boots": "plated-steelcaps",
+        "core": [
+          "black-cleaver",
+          "sunfire-aegis",
+          "thornmail"
+        ],
+        "enchant": "",
+        "situational": [
+          "randuins-omen",
+          "force-of-nature",
+          "kaenic-rookern"
+        ]
+      },
+      "role": "baron",
+      "runes": {
+        "keystone": "grasp-of-the-undying",
+        "secondary": [
+          "font-of-life",
+          "second-wind",
+          "overgrowth",
+          "demolish"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "E",
+          "W"
+        ],
+        "max": [
+          "Q",
+          "E",
+          "W"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "teleport"
+      ],
+      "verified": false
+    },
+    {
+      "id": "varus",
+      "items": {
+        "boots": "gluttonous-greaves",
+        "core": [
+          "blade-of-the-ruined-king",
+          "immortal-shieldbow",
+          "terminus"
+        ],
+        "enchant": "",
+        "situational": [
+          "wits-end",
+          "deaths-dance",
+          "guardian-angel"
+        ]
+      },
+      "role": "dragon",
+      "runes": {
+        "keystone": "lethal-tempo",
+        "secondary": [
+          "brutal",
+          "triumph",
+          "legend-alacrity",
+          "last-stand"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "W",
+          "E"
+        ],
+        "max": [
+          "Q",
+          "W",
+          "E"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "heal"
+      ],
+      "verified": false
+    },
+    {
+      "id": "vayne",
+      "items": {
+        "boots": "gluttonous-greaves",
+        "core": [
+          "blade-of-the-ruined-king",
+          "immortal-shieldbow",
+          "terminus"
+        ],
+        "enchant": "",
+        "situational": [
+          "wits-end",
+          "deaths-dance",
+          "guardian-angel"
+        ]
+      },
+      "role": "dragon",
+      "runes": {
+        "keystone": "lethal-tempo",
+        "secondary": [
+          "brutal",
+          "triumph",
+          "legend-alacrity",
+          "last-stand"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "W",
+          "E"
+        ],
+        "max": [
+          "Q",
+          "W",
+          "E"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "heal"
+      ],
+      "verified": false
+    },
+    {
+      "id": "veigar",
+      "items": {
+        "boots": "sorcerers-shoes",
+        "core": [
+          "ludens-echo",
+          "rabadons-deathcap",
+          "infinity-orb"
+        ],
+        "enchant": "",
+        "situational": [
+          "zhonyas-hourglass",
+          "morellonomicon",
+          "banshees-veil"
+        ]
+      },
+      "role": "mid",
+      "runes": {
+        "keystone": "electrocute",
+        "secondary": [
+          "sudden-impact",
+          "eyeball-collector",
+          "relentless-hunter",
+          "brutal"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "E",
+          "W"
+        ],
+        "max": [
+          "Q",
+          "E",
+          "W"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "ignite"
+      ],
+      "verified": false
+    },
+    {
+      "id": "veigar",
+      "items": {
+        "boots": "sorcerers-shoes",
+        "core": [
+          "ludens-echo",
+          "horizon-focus",
+          "rabadons-deathcap"
+        ],
+        "enchant": "",
+        "situational": [
+          "zhonyas-hourglass",
+          "morellonomicon",
+          "void-staff"
+        ]
+      },
+      "role": "support",
+      "runes": {
+        "keystone": "arcane-comet",
+        "secondary": [
+          "manaflow-band",
+          "transcendence",
+          "scorch",
+          "gathering-storm"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "E",
+          "W"
+        ],
+        "max": [
+          "Q",
+          "E",
+          "W"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "ignite"
+      ],
+      "verified": false
+    },
+    {
+      "id": "velkoz",
+      "items": {
+        "boots": "sorcerers-shoes",
+        "core": [
+          "liandrys-torment",
+          "ludens-echo",
+          "rabadons-deathcap"
+        ],
+        "enchant": "",
+        "situational": [
+          "zhonyas-hourglass",
+          "morellonomicon",
+          "banshees-veil"
+        ]
+      },
+      "role": "mid",
+      "runes": {
+        "keystone": "electrocute",
+        "secondary": [
+          "sudden-impact",
+          "eyeball-collector",
+          "relentless-hunter",
+          "brutal"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "E",
+          "W"
+        ],
+        "max": [
+          "Q",
+          "E",
+          "W"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "ignite"
+      ],
+      "verified": false
+    },
+    {
+      "id": "velkoz",
+      "items": {
+        "boots": "ionian-boots-of-lucidity",
+        "core": [
+          "liandrys-torment",
+          "ardent-censer",
+          "staff-of-flowing-water"
+        ],
+        "enchant": "",
+        "situational": [
+          "redemption",
+          "harmonic-echo",
+          "shurelyas-battlesong"
+        ]
+      },
+      "role": "support",
+      "runes": {
+        "keystone": "aery",
+        "secondary": [
+          "manaflow-band",
+          "transcendence",
+          "revitalize",
+          "font-of-life"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "E",
+          "W"
+        ],
+        "max": [
+          "Q",
+          "E",
+          "W"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "exhaust"
+      ],
+      "verified": false
+    },
+    {
+      "id": "vex",
+      "items": {
+        "boots": "sorcerers-shoes",
+        "core": [
+          "ludens-echo",
+          "rabadons-deathcap",
+          "infinity-orb"
+        ],
+        "enchant": "",
+        "situational": [
+          "zhonyas-hourglass",
+          "morellonomicon",
+          "banshees-veil"
+        ]
+      },
+      "role": "mid",
+      "runes": {
+        "keystone": "electrocute",
+        "secondary": [
+          "sudden-impact",
+          "eyeball-collector",
+          "relentless-hunter",
+          "brutal"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "E",
+          "W"
+        ],
+        "max": [
+          "Q",
+          "E",
+          "W"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "ignite"
+      ],
+      "verified": false
+    },
+    {
+      "id": "vi",
+      "items": {
+        "boots": "plated-steelcaps",
+        "core": [
+          "trinity-force",
+          "black-cleaver",
+          "deaths-dance"
+        ],
+        "enchant": "",
+        "situational": [
+          "thornmail",
+          "spirit-visage",
+          "guardian-angel"
+        ]
+      },
+      "role": "jungle",
+      "runes": {
+        "keystone": "conqueror",
+        "secondary": [
+          "brutal",
+          "triumph",
+          "legend-alacrity",
+          "last-stand"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "E",
+          "W"
+        ],
+        "max": [
+          "Q",
+          "E",
+          "W"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "smite"
+      ],
+      "verified": false
+    },
+    {
+      "id": "viego",
+      "items": {
+        "boots": "plated-steelcaps",
+        "core": [
+          "blade-of-the-ruined-king",
+          "black-cleaver",
+          "deaths-dance"
+        ],
+        "enchant": "",
+        "situational": [
+          "thornmail",
+          "spirit-visage",
+          "guardian-angel"
+        ]
+      },
+      "role": "baron",
+      "runes": {
+        "keystone": "conqueror",
+        "secondary": [
+          "brutal",
+          "triumph",
+          "legend-alacrity",
+          "last-stand"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "E",
+          "W"
+        ],
+        "max": [
+          "Q",
+          "E",
+          "W"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "teleport"
+      ],
+      "verified": false
+    },
+    {
+      "id": "viego",
+      "items": {
+        "boots": "plated-steelcaps",
+        "core": [
+          "blade-of-the-ruined-king",
+          "black-cleaver",
+          "deaths-dance"
+        ],
+        "enchant": "",
+        "situational": [
+          "thornmail",
+          "spirit-visage",
+          "guardian-angel"
+        ]
+      },
+      "role": "jungle",
+      "runes": {
+        "keystone": "conqueror",
+        "secondary": [
+          "brutal",
+          "triumph",
+          "legend-alacrity",
+          "last-stand"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "E",
+          "W"
+        ],
+        "max": [
+          "Q",
+          "E",
+          "W"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "smite"
+      ],
+      "verified": false
+    },
+    {
+      "id": "viktor",
+      "items": {
+        "boots": "sorcerers-shoes",
+        "core": [
+          "ludens-echo",
+          "rabadons-deathcap",
+          "infinity-orb"
+        ],
+        "enchant": "",
+        "situational": [
+          "zhonyas-hourglass",
+          "morellonomicon",
+          "banshees-veil"
+        ]
+      },
+      "role": "mid",
+      "runes": {
+        "keystone": "electrocute",
+        "secondary": [
+          "sudden-impact",
+          "eyeball-collector",
+          "relentless-hunter",
+          "brutal"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "E",
+          "W"
+        ],
+        "max": [
+          "Q",
+          "E",
+          "W"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "ignite"
+      ],
+      "verified": false
+    },
+    {
+      "id": "vladimir",
+      "items": {
+        "boots": "plated-steelcaps",
+        "core": [
+          "riftmaker",
+          "black-cleaver",
+          "deaths-dance"
+        ],
+        "enchant": "",
+        "situational": [
+          "thornmail",
+          "spirit-visage",
+          "guardian-angel"
+        ]
+      },
+      "role": "baron",
+      "runes": {
+        "keystone": "conqueror",
+        "secondary": [
+          "brutal",
+          "triumph",
+          "legend-alacrity",
+          "last-stand"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "E",
+          "W"
+        ],
+        "max": [
+          "Q",
+          "E",
+          "W"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "teleport"
+      ],
+      "verified": false
+    },
+    {
+      "id": "vladimir",
+      "items": {
+        "boots": "sorcerers-shoes",
+        "core": [
+          "riftmaker",
+          "ludens-echo",
+          "rabadons-deathcap"
+        ],
+        "enchant": "",
+        "situational": [
+          "zhonyas-hourglass",
+          "morellonomicon",
+          "banshees-veil"
+        ]
+      },
+      "role": "mid",
+      "runes": {
+        "keystone": "electrocute",
+        "secondary": [
+          "sudden-impact",
+          "eyeball-collector",
+          "relentless-hunter",
+          "brutal"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "E",
+          "W"
+        ],
+        "max": [
+          "Q",
+          "E",
+          "W"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "ignite"
+      ],
+      "verified": false
+    },
+    {
+      "id": "volibear",
+      "items": {
+        "boots": "plated-steelcaps",
+        "core": [
+          "iceborn-gauntlet",
+          "sunfire-aegis",
+          "thornmail"
+        ],
+        "enchant": "",
+        "situational": [
+          "randuins-omen",
+          "force-of-nature",
+          "kaenic-rookern"
+        ]
+      },
+      "role": "baron",
+      "runes": {
+        "keystone": "grasp-of-the-undying",
+        "secondary": [
+          "font-of-life",
+          "second-wind",
+          "overgrowth",
+          "demolish"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "E",
+          "W"
+        ],
+        "max": [
+          "Q",
+          "E",
+          "W"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "teleport"
+      ],
+      "verified": false
+    },
+    {
+      "id": "volibear",
+      "items": {
+        "boots": "plated-steelcaps",
+        "core": [
+          "iceborn-gauntlet",
+          "sunfire-aegis",
+          "thornmail"
+        ],
+        "enchant": "",
+        "situational": [
+          "randuins-omen",
+          "force-of-nature",
+          "kaenic-rookern"
+        ]
+      },
+      "role": "jungle",
+      "runes": {
+        "keystone": "grasp-of-the-undying",
+        "secondary": [
+          "font-of-life",
+          "second-wind",
+          "overgrowth",
+          "demolish"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "E",
+          "W"
+        ],
+        "max": [
+          "Q",
+          "E",
+          "W"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "smite"
+      ],
+      "verified": false
+    },
+    {
+      "id": "warwick",
+      "items": {
+        "boots": "plated-steelcaps",
+        "core": [
+          "blade-of-the-ruined-king",
+          "sunfire-aegis",
+          "thornmail"
+        ],
+        "enchant": "",
+        "situational": [
+          "randuins-omen",
+          "force-of-nature",
+          "kaenic-rookern"
+        ]
+      },
+      "role": "baron",
+      "runes": {
+        "keystone": "grasp-of-the-undying",
+        "secondary": [
+          "font-of-life",
+          "second-wind",
+          "overgrowth",
+          "demolish"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "E",
+          "W"
+        ],
+        "max": [
+          "Q",
+          "E",
+          "W"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "teleport"
+      ],
+      "verified": false
+    },
+    {
+      "id": "warwick",
+      "items": {
+        "boots": "plated-steelcaps",
+        "core": [
+          "blade-of-the-ruined-king",
+          "sunfire-aegis",
+          "thornmail"
+        ],
+        "enchant": "",
+        "situational": [
+          "randuins-omen",
+          "force-of-nature",
+          "kaenic-rookern"
+        ]
+      },
+      "role": "jungle",
+      "runes": {
+        "keystone": "grasp-of-the-undying",
+        "secondary": [
+          "font-of-life",
+          "second-wind",
+          "overgrowth",
+          "demolish"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "E",
+          "W"
+        ],
+        "max": [
+          "Q",
+          "E",
+          "W"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "smite"
+      ],
+      "verified": false
+    },
+    {
+      "id": "xayah",
+      "items": {
+        "boots": "gluttonous-greaves",
+        "core": [
+          "kraken-slayer",
+          "infinity-edge",
+          "lord-dominiks-regards"
+        ],
+        "enchant": "",
+        "situational": [
+          "guardian-angel",
+          "bloodthirster",
+          "mortal-reminder"
+        ]
+      },
+      "role": "dragon",
+      "runes": {
+        "keystone": "lethal-tempo",
+        "secondary": [
+          "brutal",
+          "triumph",
+          "legend-alacrity",
+          "coup-de-grace"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "W",
+          "E"
+        ],
+        "max": [
+          "Q",
+          "W",
+          "E"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "barrier"
+      ],
+      "verified": false
+    },
+    {
+      "id": "xin-zhao",
+      "items": {
+        "boots": "plated-steelcaps",
+        "core": [
+          "trinity-force",
+          "sunfire-aegis",
+          "thornmail"
+        ],
+        "enchant": "",
+        "situational": [
+          "randuins-omen",
+          "force-of-nature",
+          "kaenic-rookern"
+        ]
+      },
+      "role": "jungle",
+      "runes": {
+        "keystone": "grasp-of-the-undying",
+        "secondary": [
+          "font-of-life",
+          "second-wind",
+          "overgrowth",
+          "demolish"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "E",
+          "W"
+        ],
+        "max": [
+          "Q",
+          "E",
+          "W"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "smite"
+      ],
+      "verified": false
+    },
+    {
+      "id": "yasuo",
+      "items": {
+        "boots": "plated-steelcaps",
+        "core": [
+          "immortal-shieldbow",
+          "black-cleaver",
+          "deaths-dance"
+        ],
+        "enchant": "",
+        "situational": [
+          "thornmail",
+          "spirit-visage",
+          "guardian-angel"
+        ]
+      },
+      "role": "baron",
+      "runes": {
+        "keystone": "conqueror",
+        "secondary": [
+          "brutal",
+          "triumph",
+          "legend-alacrity",
+          "last-stand"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "E",
+          "W"
+        ],
+        "max": [
+          "Q",
+          "E",
+          "W"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "teleport"
+      ],
+      "verified": false
+    },
+    {
+      "id": "yasuo",
+      "items": {
+        "boots": "gluttonous-greaves",
+        "core": [
+          "immortal-shieldbow",
+          "infinity-edge",
+          "bloodthirster"
+        ],
+        "enchant": "",
+        "situational": [
+          "deaths-dance",
+          "guardian-angel",
+          "wits-end"
+        ]
+      },
+      "role": "mid",
+      "runes": {
+        "keystone": "lethal-tempo",
+        "secondary": [
+          "triumph",
+          "legend-alacrity",
+          "last-stand",
+          "bone-plating"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "E",
+          "W"
+        ],
+        "max": [
+          "Q",
+          "E",
+          "W"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "exhaust"
+      ],
+      "verified": false
+    },
+    {
+      "id": "yone",
+      "items": {
+        "boots": "plated-steelcaps",
+        "core": [
+          "immortal-shieldbow",
+          "black-cleaver",
+          "deaths-dance"
+        ],
+        "enchant": "",
+        "situational": [
+          "thornmail",
+          "spirit-visage",
+          "guardian-angel"
+        ]
+      },
+      "role": "baron",
+      "runes": {
+        "keystone": "conqueror",
+        "secondary": [
+          "brutal",
+          "triumph",
+          "legend-alacrity",
+          "last-stand"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "E",
+          "W"
+        ],
+        "max": [
+          "Q",
+          "E",
+          "W"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "teleport"
+      ],
+      "verified": false
+    },
+    {
+      "id": "yone",
+      "items": {
+        "boots": "plated-steelcaps",
+        "core": [
+          "immortal-shieldbow",
+          "black-cleaver",
+          "deaths-dance"
+        ],
+        "enchant": "",
+        "situational": [
+          "thornmail",
+          "spirit-visage",
+          "guardian-angel"
+        ]
+      },
+      "role": "jungle",
+      "runes": {
+        "keystone": "conqueror",
+        "secondary": [
+          "brutal",
+          "triumph",
+          "legend-alacrity",
+          "last-stand"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "E",
+          "W"
+        ],
+        "max": [
+          "Q",
+          "E",
+          "W"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "smite"
+      ],
+      "verified": false
+    },
+    {
+      "id": "yone",
+      "items": {
+        "boots": "ionian-boots-of-lucidity",
+        "core": [
+          "immortal-shieldbow",
+          "youmuus-ghostblade",
+          "duskblade-of-draktharr"
+        ],
+        "enchant": "",
+        "situational": [
+          "serpents-fang",
+          "deaths-dance",
+          "guardian-angel"
+        ]
+      },
+      "role": "mid",
+      "runes": {
+        "keystone": "electrocute",
+        "secondary": [
+          "sudden-impact",
+          "eyeball-collector",
+          "relentless-hunter",
+          "brutal"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "E",
+          "W"
+        ],
+        "max": [
+          "Q",
+          "E",
+          "W"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "ignite"
+      ],
+      "verified": false
+    },
+    {
+      "id": "yunara",
+      "items": {
+        "boots": "gluttonous-greaves",
+        "core": [
+          "kraken-slayer",
+          "infinity-edge",
+          "lord-dominiks-regards"
+        ],
+        "enchant": "",
+        "situational": [
+          "guardian-angel",
+          "bloodthirster",
+          "mortal-reminder"
+        ]
+      },
+      "role": "dragon",
+      "runes": {
+        "keystone": "lethal-tempo",
+        "secondary": [
+          "brutal",
+          "triumph",
+          "legend-alacrity",
+          "coup-de-grace"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "W",
+          "E"
+        ],
+        "max": [
+          "Q",
+          "W",
+          "E"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "barrier"
+      ],
+      "verified": false
+    },
+    {
+      "id": "yuumi",
+      "items": {
+        "boots": "ionian-boots-of-lucidity",
+        "core": [
+          "ardent-censer",
+          "staff-of-flowing-water",
+          "mikaels-blessing"
+        ],
+        "enchant": "",
+        "situational": [
+          "redemption",
+          "harmonic-echo",
+          "shurelyas-battlesong"
+        ]
+      },
+      "role": "support",
+      "runes": {
+        "keystone": "aery",
+        "secondary": [
+          "manaflow-band",
+          "transcendence",
+          "revitalize",
+          "font-of-life"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "E",
+          "W"
+        ],
+        "max": [
+          "Q",
+          "E",
+          "W"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "exhaust"
+      ],
+      "verified": false
+    },
+    {
+      "id": "zed",
+      "items": {
+        "boots": "plated-steelcaps",
+        "core": [
+          "youmuus-ghostblade",
+          "black-cleaver",
+          "deaths-dance"
+        ],
+        "enchant": "",
+        "situational": [
+          "thornmail",
+          "spirit-visage",
+          "guardian-angel"
+        ]
+      },
+      "role": "jungle",
+      "runes": {
+        "keystone": "conqueror",
+        "secondary": [
+          "brutal",
+          "triumph",
+          "legend-alacrity",
+          "last-stand"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "E",
+          "W"
+        ],
+        "max": [
+          "Q",
+          "E",
+          "W"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "smite"
+      ],
+      "verified": false
+    },
+    {
+      "id": "zed",
+      "items": {
+        "boots": "ionian-boots-of-lucidity",
+        "core": [
+          "youmuus-ghostblade",
+          "duskblade-of-draktharr",
+          "edge-of-night"
+        ],
+        "enchant": "",
+        "situational": [
+          "serpents-fang",
+          "deaths-dance",
+          "guardian-angel"
+        ]
+      },
+      "role": "mid",
+      "runes": {
+        "keystone": "electrocute",
+        "secondary": [
+          "sudden-impact",
+          "eyeball-collector",
+          "relentless-hunter",
+          "brutal"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "E",
+          "W"
+        ],
+        "max": [
+          "Q",
+          "E",
+          "W"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "ignite"
+      ],
+      "verified": false
+    },
+    {
+      "id": "zeri",
+      "items": {
+        "boots": "gluttonous-greaves",
+        "core": [
+          "kraken-slayer",
+          "infinity-edge",
+          "lord-dominiks-regards"
+        ],
+        "enchant": "",
+        "situational": [
+          "guardian-angel",
+          "bloodthirster",
+          "mortal-reminder"
+        ]
+      },
+      "role": "dragon",
+      "runes": {
+        "keystone": "lethal-tempo",
+        "secondary": [
+          "brutal",
+          "triumph",
+          "legend-alacrity",
+          "coup-de-grace"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "W",
+          "E"
+        ],
+        "max": [
+          "Q",
+          "W",
+          "E"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "barrier"
+      ],
+      "verified": false
+    },
+    {
+      "id": "ziggs",
+      "items": {
+        "boots": "sorcerers-shoes",
+        "core": [
+          "ludens-echo",
+          "rabadons-deathcap",
+          "infinity-orb"
+        ],
+        "enchant": "",
+        "situational": [
+          "zhonyas-hourglass",
+          "morellonomicon",
+          "banshees-veil"
+        ]
+      },
+      "role": "mid",
+      "runes": {
+        "keystone": "electrocute",
+        "secondary": [
+          "sudden-impact",
+          "eyeball-collector",
+          "relentless-hunter",
+          "brutal"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "E",
+          "W"
+        ],
+        "max": [
+          "Q",
+          "E",
+          "W"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "ignite"
+      ],
+      "verified": false
+    },
+    {
+      "id": "zilean",
+      "items": {
+        "boots": "ionian-boots-of-lucidity",
+        "core": [
+          "staff-of-flowing-water",
+          "ardent-censer",
+          "mikaels-blessing"
+        ],
+        "enchant": "",
+        "situational": [
+          "redemption",
+          "harmonic-echo",
+          "shurelyas-battlesong"
+        ]
+      },
+      "role": "support",
+      "runes": {
+        "keystone": "aery",
+        "secondary": [
+          "manaflow-band",
+          "transcendence",
+          "revitalize",
+          "font-of-life"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "E",
+          "W"
+        ],
+        "max": [
+          "Q",
+          "E",
+          "W"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "exhaust"
+      ],
+      "verified": false
+    },
+    {
+      "id": "zoe",
+      "items": {
+        "boots": "sorcerers-shoes",
+        "core": [
+          "ludens-echo",
+          "rabadons-deathcap",
+          "infinity-orb"
+        ],
+        "enchant": "",
+        "situational": [
+          "zhonyas-hourglass",
+          "morellonomicon",
+          "banshees-veil"
+        ]
+      },
+      "role": "mid",
+      "runes": {
+        "keystone": "electrocute",
+        "secondary": [
+          "sudden-impact",
+          "eyeball-collector",
+          "relentless-hunter",
+          "brutal"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "E",
+          "W"
+        ],
+        "max": [
+          "Q",
+          "E",
+          "W"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "ignite"
+      ],
+      "verified": false
+    },
+    {
+      "id": "zyra",
+      "items": {
+        "boots": "sorcerers-shoes",
+        "core": [
+          "liandrys-torment",
+          "ludens-echo",
+          "rabadons-deathcap"
+        ],
+        "enchant": "",
+        "situational": [
+          "zhonyas-hourglass",
+          "morellonomicon",
+          "banshees-veil"
+        ]
+      },
+      "role": "mid",
+      "runes": {
+        "keystone": "electrocute",
+        "secondary": [
+          "sudden-impact",
+          "eyeball-collector",
+          "relentless-hunter",
+          "brutal"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "E",
+          "W"
+        ],
+        "max": [
+          "Q",
+          "E",
+          "W"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "ignite"
+      ],
+      "verified": false
+    },
+    {
+      "id": "zyra",
+      "items": {
+        "boots": "ionian-boots-of-lucidity",
+        "core": [
+          "liandrys-torment",
+          "ardent-censer",
+          "staff-of-flowing-water"
+        ],
+        "enchant": "",
+        "situational": [
+          "redemption",
+          "harmonic-echo",
+          "shurelyas-battlesong"
+        ]
+      },
+      "role": "support",
+      "runes": {
+        "keystone": "aery",
+        "secondary": [
+          "manaflow-band",
+          "transcendence",
+          "revitalize",
+          "font-of-life"
+        ]
+      },
+      "skillOrder": {
+        "first3": [
+          "Q",
+          "E",
+          "W"
+        ],
+        "max": [
+          "Q",
+          "E",
+          "W"
+        ]
+      },
+      "source": "seed",
+      "spells": [
+        "flash",
+        "exhaust"
       ],
       "verified": false
     }

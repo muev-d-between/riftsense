@@ -1,0 +1,46 @@
+{
+  "id": "ekko",
+  "items": {
+    "boots": "sorcerers-shoes",
+    "core": [
+      "hextech-rocketbelt",
+      "riftmaker",
+      "liandrys-torment"
+    ],
+    "enchant": "",
+    "situational": [
+      "zhonyas-hourglass",
+      "spirit-visage",
+      "morellonomicon"
+    ]
+  },
+  "patch": "7.3g",
+  "role": "jungle",
+  "runes": {
+    "keystone": "conqueror",
+    "secondary": [
+      "brutal",
+      "triumph",
+      "legend-alacrity",
+      "last-stand"
+    ]
+  },
+  "skillOrder": {
+    "first3": [
+      "Q",
+      "E",
+      "W"
+    ],
+    "max": [
+      "Q",
+      "E",
+      "W"
+    ]
+  },
+  "source": "seed",
+  "spells": [
+    "flash",
+    "smite"
+  ],
+  "verified": false
+}

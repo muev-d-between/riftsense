@@ -1,0 +1,46 @@
+{
+  "id": "irelia",
+  "items": {
+    "boots": "plated-steelcaps",
+    "core": [
+      "blade-of-the-ruined-king",
+      "black-cleaver",
+      "deaths-dance"
+    ],
+    "enchant": "",
+    "situational": [
+      "thornmail",
+      "spirit-visage",
+      "guardian-angel"
+    ]
+  },
+  "patch": "7.3g",
+  "role": "baron",
+  "runes": {
+    "keystone": "conqueror",
+    "secondary": [
+      "brutal",
+      "triumph",
+      "legend-alacrity",
+      "last-stand"
+    ]
+  },
+  "skillOrder": {
+    "first3": [
+      "Q",
+      "E",
+      "W"
+    ],
+    "max": [
+      "Q",
+      "E",
+      "W"
+    ]
+  },
+  "source": "seed",
+  "spells": [
+    "flash",
+    "teleport"
+  ],
+  "verified": false
+}

@@ -3,11 +3,13 @@
 from __future__ import annotations
 
 import json
+import subprocess
+import sys
 import tempfile
 import unittest
 from pathlib import Path
 
-from riftsense_pipeline.build import build_snapshot
+from riftsense_pipeline.build import BuildError, _validate_coverage, build_snapshot
 from riftsense_pipeline.validate import validate_dir
 
 PIPELINE_ROOT = Path(__file__).resolve().parents[1]
@@ -19,24 +21,7 @@ ASSETS = REPO_ROOT / "android" / "app" / "src" / "main" / "assets" / "rift-data"
 PATCH = "7.3g"
 GENERATED_AT = "2026-12-04T00:00:00Z"
 
-SEEDED_ROLES = {
-    "ahri": ("mid",),
-    "yasuo": ("mid",),
-    "jinx": ("dragon",),
-    "thresh": ("support",),
-    "lee-sin": ("jungle",),
-    "garen": ("baron",),
-    "lux": ("mid", "support"),
-    "amumu": ("jungle", "support"),
-}
-
-EXPECTED_TIERS = {
-    "baron": {"garen"},
-    "jungle": {"lee-sin", "amumu"},
-    "mid": {"ahri", "yasuo", "lux"},
-    "dragon": {"jinx"},
-    "support": {"thresh", "lux", "amumu"},
-}
+ROLE_ORDER = ("baron", "jungle", "mid", "dragon", "support")
 
 
 def load_json(path: Path) -> dict:
@@ -61,6 +46,11 @@ class SeedSnapshotTest(unittest.TestCase):
         cls.items = load_json(cls.patch_dir / "items.json")["items"]
         cls.runes = load_json(cls.patch_dir / "runes.json")["runes"]
         cls.spells = load_json(cls.patch_dir / "spells.json")["spells"]
+        cls.all_build_pairs = {
+            (champion["id"], role)
+            for champion in cls.champions
+            for role in champion["roles"]
+        }
 
     @classmethod
     def tearDownClass(cls) -> None:
@@ -99,14 +89,16 @@ class SeedSnapshotTest(unittest.TestCase):
         spell_ids = {spell["id"] for spell in self.spells}
         champion_ids = {champion["id"] for champion in self.champions}
         build_files = sorted((self.patch_dir / "builds").glob("*.json"))
-        self.assertEqual(len(build_files), sum(len(roles) for roles in SEEDED_ROLES.values()))
+        self.assertEqual(len(build_files), len(self.all_build_pairs))
 
         seen: set[tuple[str, str]] = set()
         for path in build_files:
             build = load_json(path)
             with self.subTest(build=path.name):
                 self.assertIn(build["id"], champion_ids)
-                self.assertIn(build["role"], SEEDED_ROLES[build["id"]])
+                self.assertIn(build["role"], next(
+                    champion["roles"] for champion in self.champions if champion["id"] == build["id"]
+                ))
                 self.assertFalse(build["verified"])
                 self.assertEqual(build["source"], "seed")
                 self.assertEqual(build["patch"], PATCH)
@@ -132,21 +124,12 @@ class SeedSnapshotTest(unittest.TestCase):
                 self.assertEqual(build["skillOrder"]["first3"][0], "Q")
                 self.assertEqual(len(build["skillOrder"]["first3"]), 3)
 
-        expected = {
-            (champion_id, role)
-            for champion_id, roles in SEEDED_ROLES.items()
-            for role in roles
-        }
-        self.assertEqual(seen, expected)
+        self.assertEqual(seen, self.all_build_pairs)
 
     def test_matchups_have_at_least_five_entries_per_seeded_role(self) -> None:
         champion_ids = {champion["id"] for champion in self.champions}
         files = sorted((self.patch_dir / "matchups").rglob("*.json"))
-        expected = {
-            (role, champion_id)
-            for champion_id, roles in SEEDED_ROLES.items()
-            for role in roles
-        }
+        expected = {(role, champion_id) for champion_id, role in self.all_build_pairs}
         found = set()
         for path in files:
             matchup = load_json(path)
@@ -169,15 +152,34 @@ class SeedSnapshotTest(unittest.TestCase):
             found.add((role, champion_id))
         self.assertEqual(found, expected)
 
-    def test_tiers_contain_only_seeded_champions(self) -> None:
-        for role, seeded in EXPECTED_TIERS.items():
+    def test_tiers_cover_every_champion_role_exactly_once(self) -> None:
+        for role in ROLE_ORDER:
             tier = load_json(self.patch_dir / "tiers" / f"{role}.json")
+            expected = {
+                champion["id"] for champion in self.champions if role in champion["roles"]
+            }
             with self.subTest(role=role):
                 self.assertEqual(tier["role"], role)
                 self.assertEqual(set(tier["tiers"]), {"S+", "S", "A", "B", "C", "D"})
                 listed = [champion for champions in tier["tiers"].values() for champion in champions]
                 self.assertEqual(len(listed), len(set(listed)))
-                self.assertEqual(set(listed), seeded)
+                self.assertEqual(set(listed), expected)
+
+    def test_every_champion_has_complete_tags(self) -> None:
+        required = {
+            "damage", "cc", "frontline", "engage", "peel", "waveclear",
+            "mobility", "range", "scaling", "healing", "tankiness",
+        }
+        for champion in self.champions:
+            with self.subTest(champion=champion["id"]):
+                self.assertEqual(set(champion["tags"]), required)
+                self.assertIn(champion["tags"]["damage"], {"AD", "AP"})
+                self.assertIn(champion["tags"]["range"], {"melee", "ranged"})
+                self.assertIn(champion["tags"]["scaling"], {"early", "mid", "late"})
+                for key in required - {"damage", "range", "scaling"}:
+                    self.assertIsInstance(champion["tags"][key], int)
+                    self.assertGreaterEqual(champion["tags"][key], 0)
+                    self.assertLessEqual(champion["tags"][key], 3)
 
     def test_all_seed_records_are_unverified(self) -> None:
         snapshot_records = (
@@ -212,6 +214,39 @@ class SeedSnapshotTest(unittest.TestCase):
         latest = DIST.parent / "latest" / "manifest.json"
         self.assertTrue(latest.is_file(), f"missing {latest}")
         self.assertEqual(latest.read_bytes(), (DIST / "manifest.json").read_bytes())
+
+    def test_seed_generator_matches_committed_files(self) -> None:
+        result = subprocess.run(
+            [sys.executable, str(PIPELINE_ROOT / "tools" / "generate_seed.py"), "--check"],
+            capture_output=True,
+            text=True,
+            check=False,
+        )
+        self.assertEqual(result.returncode, 0, result.stderr)
+        self.assertEqual(result.stdout, "")
+
+    def test_coverage_gate_rejects_missing_build(self) -> None:
+        champion = {
+            "id": "ahri",
+            "roles": ["mid"],
+            "tags": {"damage": "AP"},
+        }
+        files = {
+            "matchups/mid/ahri.json": {"id": "ahri", "role": "mid", "vs": []},
+            "tiers/mid.json": {"role": "mid", "tiers": {"B": ["ahri"]}},
+        }
+        with self.assertRaisesRegex(BuildError, "ahri/mid: missing build"):
+            _validate_coverage([champion], files)
+
+    def test_coverage_gate_rejects_missing_tags(self) -> None:
+        champion = {"id": "ahri", "roles": ["mid"], "tags": None}
+        files = {
+            "builds/ahri.json": {"id": "ahri", "role": "mid"},
+            "matchups/mid/ahri.json": {"id": "ahri", "role": "mid", "vs": []},
+            "tiers/mid.json": {"role": "mid", "tiers": {"B": ["ahri"]}},
+        }
+        with self.assertRaisesRegex(BuildError, "ahri: missing champion tags"):
+            _validate_coverage([champion], files)
 
     def test_android_asset_snapshot_matches_dist(self) -> None:
         self.assertTrue(ASSETS.is_dir(), f"missing {ASSETS}")

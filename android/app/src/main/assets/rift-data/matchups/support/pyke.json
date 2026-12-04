@@ -1,0 +1,28 @@
+{
+  "id": "pyke",
+  "patch": "7.3g",
+  "role": "support",
+  "synergy": [],
+  "vs": [
+    {
+      "id": "bard",
+      "rating": 1
+    },
+    {
+      "id": "brand",
+      "rating": 1
+    },
+    {
+      "id": "hwei",
+      "rating": 1
+    },
+    {
+      "id": "rell",
+      "rating": -1
+    },
+    {
+      "id": "thresh",
+      "rating": -1
+    }
+  ]
+}

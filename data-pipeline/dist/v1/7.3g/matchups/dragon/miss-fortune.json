@@ -1,0 +1,28 @@
+{
+  "id": "miss-fortune",
+  "patch": "7.3g",
+  "role": "dragon",
+  "synergy": [],
+  "vs": [
+    {
+      "id": "ashe",
+      "rating": 1
+    },
+    {
+      "id": "caitlyn",
+      "rating": 1
+    },
+    {
+      "id": "corki",
+      "rating": 1
+    },
+    {
+      "id": "twitch",
+      "rating": -2
+    },
+    {
+      "id": "vayne",
+      "rating": -2
+    }
+  ]
+}

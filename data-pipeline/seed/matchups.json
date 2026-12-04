@@ -1,6 +1,64 @@
 {
   "matchups": [
     {
+      "id": "aatrox",
+      "role": "baron",
+      "source": "seed",
+      "synergy": [],
+      "verified": false,
+      "vs": [
+        {
+          "id": "akali",
+          "rating": 1
+        },
+        {
+          "id": "ambessa",
+          "rating": 1
+        },
+        {
+          "id": "camille",
+          "rating": 1
+        },
+        {
+          "id": "kayle",
+          "rating": -2
+        },
+        {
+          "id": "teemo",
+          "rating": -2
+        }
+      ]
+    },
+    {
+      "id": "aatrox",
+      "role": "jungle",
+      "source": "seed",
+      "synergy": [],
+      "verified": false,
+      "vs": [
+        {
+          "id": "ambessa",
+          "rating": 1
+        },
+        {
+          "id": "camille",
+          "rating": 1
+        },
+        {
+          "id": "diana",
+          "rating": 1
+        },
+        {
+          "id": "nunu",
+          "rating": -1
+        },
+        {
+          "id": "taliyah",
+          "rating": -1
+        }
+      ]
+    },
+    {
       "id": "ahri",
       "role": "mid",
       "source": "seed",
@@ -39,19 +97,840 @@
       ]
     },
     {
-      "id": "yasuo",
+      "id": "akali",
+      "role": "baron",
+      "source": "seed",
+      "synergy": [],
+      "verified": false,
+      "vs": [
+        {
+          "id": "kayle",
+          "rating": 2
+        },
+        {
+          "id": "teemo",
+          "rating": 2
+        },
+        {
+          "id": "aurora",
+          "rating": 1
+        },
+        {
+          "id": "volibear",
+          "rating": -2
+        },
+        {
+          "id": "warwick",
+          "rating": -2
+        }
+      ]
+    },
+    {
+      "id": "akali",
       "role": "mid",
+      "source": "seed",
+      "synergy": [],
+      "verified": false,
+      "vs": [
+        {
+          "id": "corki",
+          "rating": 2
+        },
+        {
+          "id": "kayle",
+          "rating": 2
+        },
+        {
+          "id": "teemo",
+          "rating": 2
+        },
+        {
+          "id": "yasuo",
+          "rating": -1
+        },
+        {
+          "id": "yone",
+          "rating": -1
+        }
+      ]
+    },
+    {
+      "id": "akshan",
+      "role": "mid",
+      "source": "seed",
+      "synergy": [],
+      "verified": false,
+      "vs": [
+        {
+          "id": "corki",
+          "rating": 2
+        },
+        {
+          "id": "kayle",
+          "rating": 2
+        },
+        {
+          "id": "teemo",
+          "rating": 2
+        },
+        {
+          "id": "yone",
+          "rating": -1
+        },
+        {
+          "id": "zed",
+          "rating": -1
+        }
+      ]
+    },
+    {
+      "id": "alistar",
+      "role": "support",
+      "source": "seed",
+      "synergy": [],
+      "verified": false,
+      "vs": [
+        {
+          "id": "amumu",
+          "rating": 1
+        },
+        {
+          "id": "blitzcrank",
+          "rating": 1
+        },
+        {
+          "id": "pyke",
+          "rating": 1
+        },
+        {
+          "id": "zilean",
+          "rating": -1
+        },
+        {
+          "id": "zyra",
+          "rating": -1
+        }
+      ]
+    },
+    {
+      "id": "ambessa",
+      "role": "baron",
+      "source": "seed",
+      "synergy": [],
+      "verified": false,
+      "vs": [
+        {
+          "id": "akali",
+          "rating": 1
+        },
+        {
+          "id": "aurora",
+          "rating": 1
+        },
+        {
+          "id": "nidalee",
+          "rating": 1
+        },
+        {
+          "id": "volibear",
+          "rating": -2
+        },
+        {
+          "id": "warwick",
+          "rating": -2
+        }
+      ]
+    },
+    {
+      "id": "ambessa",
+      "role": "jungle",
+      "source": "seed",
+      "synergy": [],
+      "verified": false,
+      "vs": [
+        {
+          "id": "ekko",
+          "rating": 1
+        },
+        {
+          "id": "evelynn",
+          "rating": 1
+        },
+        {
+          "id": "khazix",
+          "rating": 1
+        },
+        {
+          "id": "warwick",
+          "rating": -2
+        },
+        {
+          "id": "xin-zhao",
+          "rating": -2
+        }
+      ]
+    },
+    {
+      "id": "amumu",
+      "role": "jungle",
       "source": "seed",
       "synergy": [
         {
-          "id": "malphite",
+          "id": "yasuo",
+          "rating": 1
+        },
+        {
+          "id": "lux",
+          "rating": 1
+        }
+      ],
+      "verified": false,
+      "vs": [
+        {
+          "id": "lee-sin",
+          "rating": -1
+        },
+        {
+          "id": "warwick",
+          "rating": 0
+        },
+        {
+          "id": "vi",
+          "rating": 1
+        },
+        {
+          "id": "hecarim",
+          "rating": -1
+        },
+        {
+          "id": "evelynn",
+          "rating": 0
+        }
+      ]
+    },
+    {
+      "id": "amumu",
+      "role": "support",
+      "source": "seed",
+      "synergy": [
+        {
+          "id": "jinx",
           "rating": 2
+        },
+        {
+          "id": "lux",
+          "rating": 1
+        }
+      ],
+      "verified": false,
+      "vs": [
+        {
+          "id": "thresh",
+          "rating": 0
+        },
+        {
+          "id": "leona",
+          "rating": -1
+        },
+        {
+          "id": "lulu",
+          "rating": 1
+        },
+        {
+          "id": "blitzcrank",
+          "rating": -1
+        },
+        {
+          "id": "nami",
+          "rating": 0
+        }
+      ]
+    },
+    {
+      "id": "annie",
+      "role": "mid",
+      "source": "seed",
+      "synergy": [],
+      "verified": false,
+      "vs": [
+        {
+          "id": "galio",
+          "rating": 1
+        },
+        {
+          "id": "jayce",
+          "rating": 1
+        },
+        {
+          "id": "rumble",
+          "rating": 1
+        },
+        {
+          "id": "talon",
+          "rating": -1
+        },
+        {
+          "id": "zed",
+          "rating": -1
+        }
+      ]
+    },
+    {
+      "id": "ashe",
+      "role": "dragon",
+      "source": "seed",
+      "synergy": [],
+      "verified": false,
+      "vs": [
+        {
+          "id": "caitlyn",
+          "rating": 1
+        },
+        {
+          "id": "corki",
+          "rating": 1
+        },
+        {
+          "id": "draven",
+          "rating": 1
+        },
+        {
+          "id": "twitch",
+          "rating": -1
+        },
+        {
+          "id": "vayne",
+          "rating": -1
+        }
+      ]
+    },
+    {
+      "id": "aurelion-sol",
+      "role": "mid",
+      "source": "seed",
+      "synergy": [],
+      "verified": false,
+      "vs": [
+        {
+          "id": "galio",
+          "rating": 1
+        },
+        {
+          "id": "jayce",
+          "rating": 1
+        },
+        {
+          "id": "rumble",
+          "rating": 1
+        },
+        {
+          "id": "talon",
+          "rating": -1
+        },
+        {
+          "id": "zed",
+          "rating": -1
+        }
+      ]
+    },
+    {
+      "id": "aurora",
+      "role": "baron",
+      "source": "seed",
+      "synergy": [],
+      "verified": false,
+      "vs": [
+        {
+          "id": "kayle",
+          "rating": 2
+        },
+        {
+          "id": "teemo",
+          "rating": 2
+        },
+        {
+          "id": "chogath",
+          "rating": 1
+        },
+        {
+          "id": "yasuo",
+          "rating": -1
+        },
+        {
+          "id": "yone",
+          "rating": -1
+        }
+      ]
+    },
+    {
+      "id": "aurora",
+      "role": "mid",
+      "source": "seed",
+      "synergy": [],
+      "verified": false,
+      "vs": [
+        {
+          "id": "corki",
+          "rating": 2
+        },
+        {
+          "id": "kayle",
+          "rating": 2
+        },
+        {
+          "id": "teemo",
+          "rating": 2
+        },
+        {
+          "id": "yone",
+          "rating": -1
+        },
+        {
+          "id": "zed",
+          "rating": -1
+        }
+      ]
+    },
+    {
+      "id": "bard",
+      "role": "support",
+      "source": "seed",
+      "synergy": [],
+      "verified": false,
+      "vs": [
+        {
+          "id": "alistar",
+          "rating": 1
         },
         {
           "id": "amumu",
           "rating": 1
+        },
+        {
+          "id": "blitzcrank",
+          "rating": 1
+        },
+        {
+          "id": "pyke",
+          "rating": -1
+        },
+        {
+          "id": "zyra",
+          "rating": -1
         }
-      ],
+      ]
+    },
+    {
+      "id": "blitzcrank",
+      "role": "support",
+      "source": "seed",
+      "synergy": [],
+      "verified": false,
+      "vs": [
+        {
+          "id": "alistar",
+          "rating": 1
+        },
+        {
+          "id": "amumu",
+          "rating": 1
+        },
+        {
+          "id": "pyke",
+          "rating": 1
+        },
+        {
+          "id": "zilean",
+          "rating": -1
+        },
+        {
+          "id": "zyra",
+          "rating": -1
+        }
+      ]
+    },
+    {
+      "id": "brand",
+      "role": "mid",
+      "source": "seed",
+      "synergy": [],
+      "verified": false,
+      "vs": [
+        {
+          "id": "galio",
+          "rating": 1
+        },
+        {
+          "id": "jayce",
+          "rating": 1
+        },
+        {
+          "id": "rumble",
+          "rating": 1
+        },
+        {
+          "id": "talon",
+          "rating": -1
+        },
+        {
+          "id": "zed",
+          "rating": -1
+        }
+      ]
+    },
+    {
+      "id": "brand",
+      "role": "support",
+      "source": "seed",
+      "synergy": [],
+      "verified": false,
+      "vs": [
+        {
+          "id": "alistar",
+          "rating": 1
+        },
+        {
+          "id": "amumu",
+          "rating": 1
+        },
+        {
+          "id": "blitzcrank",
+          "rating": 1
+        },
+        {
+          "id": "pyke",
+          "rating": -1
+        },
+        {
+          "id": "zyra",
+          "rating": -1
+        }
+      ]
+    },
+    {
+      "id": "braum",
+      "role": "support",
+      "source": "seed",
+      "synergy": [],
+      "verified": false,
+      "vs": [
+        {
+          "id": "alistar",
+          "rating": 1
+        },
+        {
+          "id": "amumu",
+          "rating": 1
+        },
+        {
+          "id": "pyke",
+          "rating": 1
+        },
+        {
+          "id": "zilean",
+          "rating": -1
+        },
+        {
+          "id": "zyra",
+          "rating": -1
+        }
+      ]
+    },
+    {
+      "id": "caitlyn",
+      "role": "dragon",
+      "source": "seed",
+      "synergy": [],
+      "verified": false,
+      "vs": [
+        {
+          "id": "ashe",
+          "rating": 1
+        },
+        {
+          "id": "corki",
+          "rating": 1
+        },
+        {
+          "id": "draven",
+          "rating": 1
+        },
+        {
+          "id": "twitch",
+          "rating": -1
+        },
+        {
+          "id": "vayne",
+          "rating": -1
+        }
+      ]
+    },
+    {
+      "id": "camille",
+      "role": "baron",
+      "source": "seed",
+      "synergy": [],
+      "verified": false,
+      "vs": [
+        {
+          "id": "akali",
+          "rating": 1
+        },
+        {
+          "id": "aurora",
+          "rating": 1
+        },
+        {
+          "id": "nidalee",
+          "rating": 1
+        },
+        {
+          "id": "volibear",
+          "rating": -2
+        },
+        {
+          "id": "warwick",
+          "rating": -2
+        }
+      ]
+    },
+    {
+      "id": "camille",
+      "role": "jungle",
+      "source": "seed",
+      "synergy": [],
+      "verified": false,
+      "vs": [
+        {
+          "id": "ekko",
+          "rating": 1
+        },
+        {
+          "id": "evelynn",
+          "rating": 1
+        },
+        {
+          "id": "khazix",
+          "rating": 1
+        },
+        {
+          "id": "warwick",
+          "rating": -2
+        },
+        {
+          "id": "xin-zhao",
+          "rating": -2
+        }
+      ]
+    },
+    {
+      "id": "chogath",
+      "role": "baron",
+      "source": "seed",
+      "synergy": [],
+      "verified": false,
+      "vs": [
+        {
+          "id": "darius",
+          "rating": 2
+        },
+        {
+          "id": "dr-mundo",
+          "rating": 2
+        },
+        {
+          "id": "garen",
+          "rating": 2
+        },
+        {
+          "id": "kayle",
+          "rating": -2
+        },
+        {
+          "id": "teemo",
+          "rating": -2
+        }
+      ]
+    },
+    {
+      "id": "chogath",
+      "role": "jungle",
+      "source": "seed",
+      "synergy": [],
+      "verified": false,
+      "vs": [
+        {
+          "id": "darius",
+          "rating": 2
+        },
+        {
+          "id": "dr-mundo",
+          "rating": 2
+        },
+        {
+          "id": "hecarim",
+          "rating": 2
+        },
+        {
+          "id": "sylas",
+          "rating": -1
+        },
+        {
+          "id": "taliyah",
+          "rating": -1
+        }
+      ]
+    },
+    {
+      "id": "corki",
+      "role": "mid",
+      "source": "seed",
+      "synergy": [],
+      "verified": false,
+      "vs": [
+        {
+          "id": "galio",
+          "rating": 2
+        },
+        {
+          "id": "jayce",
+          "rating": 2
+        },
+        {
+          "id": "rumble",
+          "rating": 2
+        },
+        {
+          "id": "talon",
+          "rating": -2
+        },
+        {
+          "id": "zed",
+          "rating": -2
+        }
+      ]
+    },
+    {
+      "id": "corki",
+      "role": "dragon",
+      "source": "seed",
+      "synergy": [],
+      "verified": false,
+      "vs": [
+        {
+          "id": "ashe",
+          "rating": 1
+        },
+        {
+          "id": "caitlyn",
+          "rating": 1
+        },
+        {
+          "id": "draven",
+          "rating": 1
+        },
+        {
+          "id": "twitch",
+          "rating": -2
+        },
+        {
+          "id": "vayne",
+          "rating": -2
+        }
+      ]
+    },
+    {
+      "id": "darius",
+      "role": "baron",
+      "source": "seed",
+      "synergy": [],
+      "verified": false,
+      "vs": [
+        {
+          "id": "akali",
+          "rating": 2
+        },
+        {
+          "id": "ambessa",
+          "rating": 2
+        },
+        {
+          "id": "camille",
+          "rating": 2
+        },
+        {
+          "id": "kayle",
+          "rating": -2
+        },
+        {
+          "id": "teemo",
+          "rating": -2
+        }
+      ]
+    },
+    {
+      "id": "darius",
+      "role": "jungle",
+      "source": "seed",
+      "synergy": [],
+      "verified": false,
+      "vs": [
+        {
+          "id": "ambessa",
+          "rating": 2
+        },
+        {
+          "id": "camille",
+          "rating": 2
+        },
+        {
+          "id": "diana",
+          "rating": 2
+        },
+        {
+          "id": "nunu",
+          "rating": -2
+        },
+        {
+          "id": "taliyah",
+          "rating": -2
+        }
+      ]
+    },
+    {
+      "id": "diana",
+      "role": "jungle",
+      "source": "seed",
+      "synergy": [],
+      "verified": false,
+      "vs": [
+        {
+          "id": "ekko",
+          "rating": 1
+        },
+        {
+          "id": "evelynn",
+          "rating": 1
+        },
+        {
+          "id": "khazix",
+          "rating": 1
+        },
+        {
+          "id": "warwick",
+          "rating": -2
+        },
+        {
+          "id": "xin-zhao",
+          "rating": -2
+        }
+      ]
+    },
+    {
+      "id": "diana",
+      "role": "mid",
+      "source": "seed",
+      "synergy": [],
       "verified": false,
       "vs": [
         {
@@ -59,20 +938,1015 @@
           "rating": 1
         },
         {
-          "id": "vex",
+          "id": "akali",
+          "rating": 1
+        },
+        {
+          "id": "akshan",
+          "rating": 1
+        },
+        {
+          "id": "rumble",
+          "rating": -1
+        },
+        {
+          "id": "vladimir",
+          "rating": -1
+        }
+      ]
+    },
+    {
+      "id": "dr-mundo",
+      "role": "baron",
+      "source": "seed",
+      "synergy": [],
+      "verified": false,
+      "vs": [
+        {
+          "id": "akali",
+          "rating": 2
+        },
+        {
+          "id": "ambessa",
+          "rating": 2
+        },
+        {
+          "id": "camille",
+          "rating": 2
+        },
+        {
+          "id": "kayle",
           "rating": -2
         },
         {
-          "id": "annie",
+          "id": "teemo",
+          "rating": -2
+        }
+      ]
+    },
+    {
+      "id": "dr-mundo",
+      "role": "jungle",
+      "source": "seed",
+      "synergy": [],
+      "verified": false,
+      "vs": [
+        {
+          "id": "ambessa",
+          "rating": 2
+        },
+        {
+          "id": "camille",
+          "rating": 2
+        },
+        {
+          "id": "diana",
+          "rating": 2
+        },
+        {
+          "id": "nunu",
+          "rating": -2
+        },
+        {
+          "id": "taliyah",
+          "rating": -2
+        }
+      ]
+    },
+    {
+      "id": "draven",
+      "role": "dragon",
+      "source": "seed",
+      "synergy": [],
+      "verified": false,
+      "vs": [
+        {
+          "id": "ashe",
+          "rating": 1
+        },
+        {
+          "id": "caitlyn",
+          "rating": 1
+        },
+        {
+          "id": "corki",
+          "rating": 1
+        },
+        {
+          "id": "twitch",
+          "rating": -1
+        },
+        {
+          "id": "vayne",
+          "rating": -1
+        }
+      ]
+    },
+    {
+      "id": "ekko",
+      "role": "jungle",
+      "source": "seed",
+      "synergy": [],
+      "verified": false,
+      "vs": [
+        {
+          "id": "chogath",
+          "rating": 1
+        },
+        {
+          "id": "fiddlesticks",
+          "rating": 1
+        },
+        {
+          "id": "gragas",
+          "rating": 1
+        },
+        {
+          "id": "yone",
           "rating": -1
         },
         {
           "id": "zed",
-          "rating": 0
+          "rating": -1
+        }
+      ]
+    },
+    {
+      "id": "ekko",
+      "role": "mid",
+      "source": "seed",
+      "synergy": [],
+      "verified": false,
+      "vs": [
+        {
+          "id": "corki",
+          "rating": 2
         },
+        {
+          "id": "kayle",
+          "rating": 2
+        },
+        {
+          "id": "teemo",
+          "rating": 2
+        },
+        {
+          "id": "yone",
+          "rating": -1
+        },
+        {
+          "id": "zed",
+          "rating": -1
+        }
+      ]
+    },
+    {
+      "id": "evelynn",
+      "role": "jungle",
+      "source": "seed",
+      "synergy": [],
+      "verified": false,
+      "vs": [
+        {
+          "id": "chogath",
+          "rating": 1
+        },
+        {
+          "id": "fiddlesticks",
+          "rating": 1
+        },
+        {
+          "id": "gragas",
+          "rating": 1
+        },
+        {
+          "id": "yone",
+          "rating": -1
+        },
+        {
+          "id": "zed",
+          "rating": -1
+        }
+      ]
+    },
+    {
+      "id": "ezreal",
+      "role": "dragon",
+      "source": "seed",
+      "synergy": [],
+      "verified": false,
+      "vs": [
+        {
+          "id": "ashe",
+          "rating": 1
+        },
+        {
+          "id": "caitlyn",
+          "rating": 1
+        },
+        {
+          "id": "corki",
+          "rating": 1
+        },
+        {
+          "id": "twitch",
+          "rating": -2
+        },
+        {
+          "id": "vayne",
+          "rating": -2
+        }
+      ]
+    },
+    {
+      "id": "fiddlesticks",
+      "role": "jungle",
+      "source": "seed",
+      "synergy": [],
+      "verified": false,
+      "vs": [
+        {
+          "id": "darius",
+          "rating": 2
+        },
+        {
+          "id": "dr-mundo",
+          "rating": 2
+        },
+        {
+          "id": "hecarim",
+          "rating": 2
+        },
+        {
+          "id": "talon",
+          "rating": -1
+        },
+        {
+          "id": "zed",
+          "rating": -1
+        }
+      ]
+    },
+    {
+      "id": "fiora",
+      "role": "baron",
+      "source": "seed",
+      "synergy": [],
+      "verified": false,
+      "vs": [
+        {
+          "id": "akali",
+          "rating": 1
+        },
+        {
+          "id": "aurora",
+          "rating": 1
+        },
+        {
+          "id": "nidalee",
+          "rating": 1
+        },
+        {
+          "id": "volibear",
+          "rating": -2
+        },
+        {
+          "id": "warwick",
+          "rating": -2
+        }
+      ]
+    },
+    {
+      "id": "fizz",
+      "role": "jungle",
+      "source": "seed",
+      "synergy": [],
+      "verified": false,
+      "vs": [
+        {
+          "id": "ekko",
+          "rating": 1
+        },
+        {
+          "id": "evelynn",
+          "rating": 1
+        },
+        {
+          "id": "khazix",
+          "rating": 1
+        },
+        {
+          "id": "warwick",
+          "rating": -2
+        },
+        {
+          "id": "xin-zhao",
+          "rating": -2
+        }
+      ]
+    },
+    {
+      "id": "fizz",
+      "role": "mid",
+      "source": "seed",
+      "synergy": [],
+      "verified": false,
+      "vs": [
+        {
+          "id": "ahri",
+          "rating": 1
+        },
+        {
+          "id": "akali",
+          "rating": 1
+        },
+        {
+          "id": "akshan",
+          "rating": 1
+        },
+        {
+          "id": "rumble",
+          "rating": -1
+        },
+        {
+          "id": "vladimir",
+          "rating": -1
+        }
+      ]
+    },
+    {
+      "id": "galio",
+      "role": "mid",
+      "source": "seed",
+      "synergy": [],
+      "verified": false,
+      "vs": [
+        {
+          "id": "diana",
+          "rating": 1
+        },
+        {
+          "id": "fizz",
+          "rating": 1
+        },
+        {
+          "id": "irelia",
+          "rating": 1
+        },
+        {
+          "id": "teemo",
+          "rating": -2
+        },
+        {
+          "id": "twisted-fate",
+          "rating": -2
+        }
+      ]
+    },
+    {
+      "id": "galio",
+      "role": "support",
+      "source": "seed",
+      "synergy": [],
+      "verified": false,
+      "vs": [
+        {
+          "id": "alistar",
+          "rating": 1
+        },
+        {
+          "id": "amumu",
+          "rating": 1
+        },
+        {
+          "id": "blitzcrank",
+          "rating": 1
+        },
+        {
+          "id": "zilean",
+          "rating": -1
+        },
+        {
+          "id": "zyra",
+          "rating": -1
+        }
+      ]
+    },
+    {
+      "id": "garen",
+      "role": "baron",
+      "source": "seed",
+      "synergy": [
         {
           "id": "lux",
           "rating": 1
+        },
+        {
+          "id": "thresh",
+          "rating": 1
+        }
+      ],
+      "verified": false,
+      "vs": [
+        {
+          "id": "darius",
+          "rating": -1
+        },
+        {
+          "id": "fiora",
+          "rating": -1
+        },
+        {
+          "id": "malphite",
+          "rating": 1
+        },
+        {
+          "id": "teemo",
+          "rating": -2
+        },
+        {
+          "id": "renekton",
+          "rating": 0
+        }
+      ]
+    },
+    {
+      "id": "gnar",
+      "role": "baron",
+      "source": "seed",
+      "synergy": [],
+      "verified": false,
+      "vs": [
+        {
+          "id": "akali",
+          "rating": 2
+        },
+        {
+          "id": "ambessa",
+          "rating": 2
+        },
+        {
+          "id": "camille",
+          "rating": 2
+        },
+        {
+          "id": "kayle",
+          "rating": -2
+        },
+        {
+          "id": "teemo",
+          "rating": -2
+        }
+      ]
+    },
+    {
+      "id": "gragas",
+      "role": "baron",
+      "source": "seed",
+      "synergy": [],
+      "verified": false,
+      "vs": [
+        {
+          "id": "darius",
+          "rating": 2
+        },
+        {
+          "id": "dr-mundo",
+          "rating": 2
+        },
+        {
+          "id": "garen",
+          "rating": 2
+        },
+        {
+          "id": "kayle",
+          "rating": -2
+        },
+        {
+          "id": "teemo",
+          "rating": -2
+        }
+      ]
+    },
+    {
+      "id": "gragas",
+      "role": "jungle",
+      "source": "seed",
+      "synergy": [],
+      "verified": false,
+      "vs": [
+        {
+          "id": "darius",
+          "rating": 2
+        },
+        {
+          "id": "dr-mundo",
+          "rating": 2
+        },
+        {
+          "id": "hecarim",
+          "rating": 2
+        },
+        {
+          "id": "sylas",
+          "rating": -1
+        },
+        {
+          "id": "taliyah",
+          "rating": -1
+        }
+      ]
+    },
+    {
+      "id": "graves",
+      "role": "jungle",
+      "source": "seed",
+      "synergy": [],
+      "verified": false,
+      "vs": [
+        {
+          "id": "darius",
+          "rating": 2
+        },
+        {
+          "id": "dr-mundo",
+          "rating": 2
+        },
+        {
+          "id": "hecarim",
+          "rating": 2
+        },
+        {
+          "id": "talon",
+          "rating": -1
+        },
+        {
+          "id": "zed",
+          "rating": -1
+        }
+      ]
+    },
+    {
+      "id": "gwen",
+      "role": "baron",
+      "source": "seed",
+      "synergy": [],
+      "verified": false,
+      "vs": [
+        {
+          "id": "akali",
+          "rating": 1
+        },
+        {
+          "id": "ambessa",
+          "rating": 1
+        },
+        {
+          "id": "camille",
+          "rating": 1
+        },
+        {
+          "id": "kayle",
+          "rating": -2
+        },
+        {
+          "id": "teemo",
+          "rating": -2
+        }
+      ]
+    },
+    {
+      "id": "gwen",
+      "role": "jungle",
+      "source": "seed",
+      "synergy": [],
+      "verified": false,
+      "vs": [
+        {
+          "id": "ambessa",
+          "rating": 1
+        },
+        {
+          "id": "camille",
+          "rating": 1
+        },
+        {
+          "id": "diana",
+          "rating": 1
+        },
+        {
+          "id": "nunu",
+          "rating": -1
+        },
+        {
+          "id": "taliyah",
+          "rating": -1
+        }
+      ]
+    },
+    {
+      "id": "hecarim",
+      "role": "jungle",
+      "source": "seed",
+      "synergy": [],
+      "verified": false,
+      "vs": [
+        {
+          "id": "ambessa",
+          "rating": 2
+        },
+        {
+          "id": "camille",
+          "rating": 2
+        },
+        {
+          "id": "diana",
+          "rating": 2
+        },
+        {
+          "id": "nunu",
+          "rating": -2
+        },
+        {
+          "id": "taliyah",
+          "rating": -2
+        }
+      ]
+    },
+    {
+      "id": "heimerdinger",
+      "role": "mid",
+      "source": "seed",
+      "synergy": [],
+      "verified": false,
+      "vs": [
+        {
+          "id": "galio",
+          "rating": 1
+        },
+        {
+          "id": "jayce",
+          "rating": 1
+        },
+        {
+          "id": "rumble",
+          "rating": 1
+        },
+        {
+          "id": "talon",
+          "rating": -1
+        },
+        {
+          "id": "zed",
+          "rating": -1
+        }
+      ]
+    },
+    {
+      "id": "hwei",
+      "role": "mid",
+      "source": "seed",
+      "synergy": [],
+      "verified": false,
+      "vs": [
+        {
+          "id": "galio",
+          "rating": 1
+        },
+        {
+          "id": "jayce",
+          "rating": 1
+        },
+        {
+          "id": "rumble",
+          "rating": 1
+        },
+        {
+          "id": "talon",
+          "rating": -1
+        },
+        {
+          "id": "zed",
+          "rating": -1
+        }
+      ]
+    },
+    {
+      "id": "hwei",
+      "role": "support",
+      "source": "seed",
+      "synergy": [],
+      "verified": false,
+      "vs": [
+        {
+          "id": "alistar",
+          "rating": 1
+        },
+        {
+          "id": "amumu",
+          "rating": 1
+        },
+        {
+          "id": "blitzcrank",
+          "rating": 1
+        },
+        {
+          "id": "pyke",
+          "rating": -1
+        },
+        {
+          "id": "zyra",
+          "rating": -1
+        }
+      ]
+    },
+    {
+      "id": "irelia",
+      "role": "baron",
+      "source": "seed",
+      "synergy": [],
+      "verified": false,
+      "vs": [
+        {
+          "id": "akali",
+          "rating": 1
+        },
+        {
+          "id": "aurora",
+          "rating": 1
+        },
+        {
+          "id": "nidalee",
+          "rating": 1
+        },
+        {
+          "id": "volibear",
+          "rating": -2
+        },
+        {
+          "id": "warwick",
+          "rating": -2
+        }
+      ]
+    },
+    {
+      "id": "irelia",
+      "role": "mid",
+      "source": "seed",
+      "synergy": [],
+      "verified": false,
+      "vs": [
+        {
+          "id": "ahri",
+          "rating": 1
+        },
+        {
+          "id": "akali",
+          "rating": 1
+        },
+        {
+          "id": "akshan",
+          "rating": 1
+        },
+        {
+          "id": "rumble",
+          "rating": -1
+        },
+        {
+          "id": "vladimir",
+          "rating": -1
+        }
+      ]
+    },
+    {
+      "id": "janna",
+      "role": "support",
+      "source": "seed",
+      "synergy": [],
+      "verified": false,
+      "vs": [
+        {
+          "id": "alistar",
+          "rating": 1
+        },
+        {
+          "id": "amumu",
+          "rating": 1
+        },
+        {
+          "id": "blitzcrank",
+          "rating": 1
+        },
+        {
+          "id": "pyke",
+          "rating": -1
+        },
+        {
+          "id": "zyra",
+          "rating": -1
+        }
+      ]
+    },
+    {
+      "id": "jarvan-iv",
+      "role": "baron",
+      "source": "seed",
+      "synergy": [],
+      "verified": false,
+      "vs": [
+        {
+          "id": "akali",
+          "rating": 2
+        },
+        {
+          "id": "ambessa",
+          "rating": 2
+        },
+        {
+          "id": "camille",
+          "rating": 2
+        },
+        {
+          "id": "kayle",
+          "rating": -2
+        },
+        {
+          "id": "teemo",
+          "rating": -2
+        }
+      ]
+    },
+    {
+      "id": "jarvan-iv",
+      "role": "jungle",
+      "source": "seed",
+      "synergy": [],
+      "verified": false,
+      "vs": [
+        {
+          "id": "ambessa",
+          "rating": 2
+        },
+        {
+          "id": "camille",
+          "rating": 2
+        },
+        {
+          "id": "diana",
+          "rating": 2
+        },
+        {
+          "id": "nunu",
+          "rating": -2
+        },
+        {
+          "id": "taliyah",
+          "rating": -2
+        }
+      ]
+    },
+    {
+      "id": "jax",
+      "role": "baron",
+      "source": "seed",
+      "synergy": [],
+      "verified": false,
+      "vs": [
+        {
+          "id": "akali",
+          "rating": 1
+        },
+        {
+          "id": "ambessa",
+          "rating": 1
+        },
+        {
+          "id": "camille",
+          "rating": 1
+        },
+        {
+          "id": "kayle",
+          "rating": -2
+        },
+        {
+          "id": "teemo",
+          "rating": -2
+        }
+      ]
+    },
+    {
+      "id": "jax",
+      "role": "jungle",
+      "source": "seed",
+      "synergy": [],
+      "verified": false,
+      "vs": [
+        {
+          "id": "ambessa",
+          "rating": 1
+        },
+        {
+          "id": "camille",
+          "rating": 1
+        },
+        {
+          "id": "diana",
+          "rating": 1
+        },
+        {
+          "id": "nunu",
+          "rating": -1
+        },
+        {
+          "id": "taliyah",
+          "rating": -1
+        }
+      ]
+    },
+    {
+      "id": "jayce",
+      "role": "baron",
+      "source": "seed",
+      "synergy": [],
+      "verified": false,
+      "vs": [
+        {
+          "id": "darius",
+          "rating": 2
+        },
+        {
+          "id": "dr-mundo",
+          "rating": 2
+        },
+        {
+          "id": "garen",
+          "rating": 2
+        },
+        {
+          "id": "kayle",
+          "rating": -2
+        },
+        {
+          "id": "teemo",
+          "rating": -2
+        }
+      ]
+    },
+    {
+      "id": "jayce",
+      "role": "mid",
+      "source": "seed",
+      "synergy": [],
+      "verified": false,
+      "vs": [
+        {
+          "id": "diana",
+          "rating": 1
+        },
+        {
+          "id": "fizz",
+          "rating": 1
+        },
+        {
+          "id": "irelia",
+          "rating": 1
+        },
+        {
+          "id": "teemo",
+          "rating": -2
+        },
+        {
+          "id": "twisted-fate",
+          "rating": -2
+        }
+      ]
+    },
+    {
+      "id": "jhin",
+      "role": "dragon",
+      "source": "seed",
+      "synergy": [],
+      "verified": false,
+      "vs": [
+        {
+          "id": "ashe",
+          "rating": 1
+        },
+        {
+          "id": "caitlyn",
+          "rating": 1
+        },
+        {
+          "id": "corki",
+          "rating": 1
+        },
+        {
+          "id": "twitch",
+          "rating": -2
+        },
+        {
+          "id": "vayne",
+          "rating": -2
         }
       ]
     },
@@ -115,40 +1989,437 @@
       ]
     },
     {
-      "id": "thresh",
-      "role": "support",
+      "id": "k-sante",
+      "role": "baron",
       "source": "seed",
-      "synergy": [
-        {
-          "id": "jinx",
-          "rating": 2
-        },
-        {
-          "id": "kaisa",
-          "rating": 1
-        }
-      ],
+      "synergy": [],
       "verified": false,
       "vs": [
         {
-          "id": "blitzcrank",
-          "rating": 0
+          "id": "akali",
+          "rating": 2
         },
         {
-          "id": "leona",
-          "rating": -1
+          "id": "ambessa",
+          "rating": 2
         },
         {
-          "id": "lulu",
+          "id": "camille",
+          "rating": 2
+        },
+        {
+          "id": "kayle",
+          "rating": -2
+        },
+        {
+          "id": "teemo",
+          "rating": -2
+        }
+      ]
+    },
+    {
+      "id": "kaisa",
+      "role": "dragon",
+      "source": "seed",
+      "synergy": [],
+      "verified": false,
+      "vs": [
+        {
+          "id": "ashe",
           "rating": 1
         },
         {
-          "id": "nami",
+          "id": "caitlyn",
+          "rating": 1
+        },
+        {
+          "id": "corki",
+          "rating": 1
+        },
+        {
+          "id": "twitch",
+          "rating": -2
+        },
+        {
+          "id": "vayne",
+          "rating": -2
+        }
+      ]
+    },
+    {
+      "id": "kalista",
+      "role": "dragon",
+      "source": "seed",
+      "synergy": [],
+      "verified": false,
+      "vs": [
+        {
+          "id": "ashe",
+          "rating": 1
+        },
+        {
+          "id": "caitlyn",
+          "rating": 1
+        },
+        {
+          "id": "corki",
+          "rating": 1
+        },
+        {
+          "id": "twitch",
+          "rating": -1
+        },
+        {
+          "id": "vayne",
+          "rating": -1
+        }
+      ]
+    },
+    {
+      "id": "karma",
+      "role": "mid",
+      "source": "seed",
+      "synergy": [],
+      "verified": false,
+      "vs": [
+        {
+          "id": "galio",
+          "rating": 1
+        },
+        {
+          "id": "jayce",
+          "rating": 1
+        },
+        {
+          "id": "rumble",
+          "rating": 1
+        },
+        {
+          "id": "talon",
+          "rating": -1
+        },
+        {
+          "id": "zed",
+          "rating": -1
+        }
+      ]
+    },
+    {
+      "id": "karma",
+      "role": "support",
+      "source": "seed",
+      "synergy": [],
+      "verified": false,
+      "vs": [
+        {
+          "id": "alistar",
+          "rating": 1
+        },
+        {
+          "id": "amumu",
+          "rating": 1
+        },
+        {
+          "id": "blitzcrank",
           "rating": 1
         },
         {
           "id": "pyke",
           "rating": -1
+        },
+        {
+          "id": "zyra",
+          "rating": -1
+        }
+      ]
+    },
+    {
+      "id": "kassadin",
+      "role": "mid",
+      "source": "seed",
+      "synergy": [],
+      "verified": false,
+      "vs": [
+        {
+          "id": "corki",
+          "rating": 2
+        },
+        {
+          "id": "kayle",
+          "rating": 2
+        },
+        {
+          "id": "teemo",
+          "rating": 2
+        },
+        {
+          "id": "yone",
+          "rating": -1
+        },
+        {
+          "id": "zed",
+          "rating": -1
+        }
+      ]
+    },
+    {
+      "id": "katarina",
+      "role": "mid",
+      "source": "seed",
+      "synergy": [],
+      "verified": false,
+      "vs": [
+        {
+          "id": "corki",
+          "rating": 2
+        },
+        {
+          "id": "kayle",
+          "rating": 2
+        },
+        {
+          "id": "teemo",
+          "rating": 2
+        },
+        {
+          "id": "yone",
+          "rating": -1
+        },
+        {
+          "id": "zed",
+          "rating": -1
+        }
+      ]
+    },
+    {
+      "id": "kayle",
+      "role": "baron",
+      "source": "seed",
+      "synergy": [],
+      "verified": false,
+      "vs": [
+        {
+          "id": "darius",
+          "rating": 2
+        },
+        {
+          "id": "dr-mundo",
+          "rating": 2
+        },
+        {
+          "id": "garen",
+          "rating": 2
+        },
+        {
+          "id": "nidalee",
+          "rating": -2
+        },
+        {
+          "id": "sylas",
+          "rating": -2
+        }
+      ]
+    },
+    {
+      "id": "kayle",
+      "role": "mid",
+      "source": "seed",
+      "synergy": [],
+      "verified": false,
+      "vs": [
+        {
+          "id": "galio",
+          "rating": 2
+        },
+        {
+          "id": "jayce",
+          "rating": 2
+        },
+        {
+          "id": "rumble",
+          "rating": 2
+        },
+        {
+          "id": "talon",
+          "rating": -2
+        },
+        {
+          "id": "zed",
+          "rating": -2
+        }
+      ]
+    },
+    {
+      "id": "kayn",
+      "role": "jungle",
+      "source": "seed",
+      "synergy": [],
+      "verified": false,
+      "vs": [
+        {
+          "id": "ekko",
+          "rating": 1
+        },
+        {
+          "id": "evelynn",
+          "rating": 1
+        },
+        {
+          "id": "khazix",
+          "rating": 1
+        },
+        {
+          "id": "warwick",
+          "rating": -2
+        },
+        {
+          "id": "xin-zhao",
+          "rating": -2
+        }
+      ]
+    },
+    {
+      "id": "kennen",
+      "role": "baron",
+      "source": "seed",
+      "synergy": [],
+      "verified": false,
+      "vs": [
+        {
+          "id": "darius",
+          "rating": 2
+        },
+        {
+          "id": "dr-mundo",
+          "rating": 2
+        },
+        {
+          "id": "garen",
+          "rating": 2
+        },
+        {
+          "id": "nidalee",
+          "rating": -1
+        },
+        {
+          "id": "sylas",
+          "rating": -1
+        }
+      ]
+    },
+    {
+      "id": "kennen",
+      "role": "mid",
+      "source": "seed",
+      "synergy": [],
+      "verified": false,
+      "vs": [
+        {
+          "id": "galio",
+          "rating": 1
+        },
+        {
+          "id": "jayce",
+          "rating": 1
+        },
+        {
+          "id": "rumble",
+          "rating": 1
+        },
+        {
+          "id": "talon",
+          "rating": -1
+        },
+        {
+          "id": "zed",
+          "rating": -1
+        }
+      ]
+    },
+    {
+      "id": "khazix",
+      "role": "jungle",
+      "source": "seed",
+      "synergy": [],
+      "verified": false,
+      "vs": [
+        {
+          "id": "ekko",
+          "rating": 1
+        },
+        {
+          "id": "evelynn",
+          "rating": 1
+        },
+        {
+          "id": "fiddlesticks",
+          "rating": 1
+        },
+        {
+          "id": "warwick",
+          "rating": -2
+        },
+        {
+          "id": "xin-zhao",
+          "rating": -2
+        }
+      ]
+    },
+    {
+      "id": "kindred",
+      "role": "jungle",
+      "source": "seed",
+      "synergy": [],
+      "verified": false,
+      "vs": [
+        {
+          "id": "darius",
+          "rating": 2
+        },
+        {
+          "id": "dr-mundo",
+          "rating": 2
+        },
+        {
+          "id": "hecarim",
+          "rating": 2
+        },
+        {
+          "id": "talon",
+          "rating": -1
+        },
+        {
+          "id": "zed",
+          "rating": -1
+        }
+      ]
+    },
+    {
+      "id": "kog-maw",
+      "role": "dragon",
+      "source": "seed",
+      "synergy": [],
+      "verified": false,
+      "vs": [
+        {
+          "id": "ashe",
+          "rating": 1
+        },
+        {
+          "id": "caitlyn",
+          "rating": 1
+        },
+        {
+          "id": "corki",
+          "rating": 1
+        },
+        {
+          "id": "twitch",
+          "rating": -2
+        },
+        {
+          "id": "vayne",
+          "rating": -2
         }
       ]
     },
@@ -191,40 +2462,147 @@
       ]
     },
     {
-      "id": "garen",
-      "role": "baron",
+      "id": "leona",
+      "role": "support",
       "source": "seed",
-      "synergy": [
+      "synergy": [],
+      "verified": false,
+      "vs": [
         {
-          "id": "lux",
+          "id": "alistar",
           "rating": 1
         },
         {
-          "id": "thresh",
+          "id": "amumu",
           "rating": 1
+        },
+        {
+          "id": "pyke",
+          "rating": 1
+        },
+        {
+          "id": "zilean",
+          "rating": -1
+        },
+        {
+          "id": "zyra",
+          "rating": -1
         }
-      ],
+      ]
+    },
+    {
+      "id": "lillia",
+      "role": "jungle",
+      "source": "seed",
+      "synergy": [],
       "verified": false,
       "vs": [
         {
           "id": "darius",
+          "rating": 2
+        },
+        {
+          "id": "dr-mundo",
+          "rating": 2
+        },
+        {
+          "id": "hecarim",
+          "rating": 2
+        },
+        {
+          "id": "sylas",
           "rating": -1
         },
         {
-          "id": "fiora",
+          "id": "taliyah",
           "rating": -1
-        },
+        }
+      ]
+    },
+    {
+      "id": "lissandra",
+      "role": "mid",
+      "source": "seed",
+      "synergy": [],
+      "verified": false,
+      "vs": [
         {
-          "id": "malphite",
+          "id": "galio",
           "rating": 1
         },
         {
-          "id": "teemo",
-          "rating": -2
+          "id": "jayce",
+          "rating": 1
         },
         {
-          "id": "renekton",
-          "rating": 0
+          "id": "rumble",
+          "rating": 1
+        },
+        {
+          "id": "talon",
+          "rating": -1
+        },
+        {
+          "id": "zed",
+          "rating": -1
+        }
+      ]
+    },
+    {
+      "id": "lucian",
+      "role": "dragon",
+      "source": "seed",
+      "synergy": [],
+      "verified": false,
+      "vs": [
+        {
+          "id": "corki",
+          "rating": 2
+        },
+        {
+          "id": "ezreal",
+          "rating": 2
+        },
+        {
+          "id": "jhin",
+          "rating": 2
+        },
+        {
+          "id": "twitch",
+          "rating": -1
+        },
+        {
+          "id": "vayne",
+          "rating": -1
+        }
+      ]
+    },
+    {
+      "id": "lulu",
+      "role": "support",
+      "source": "seed",
+      "synergy": [],
+      "verified": false,
+      "vs": [
+        {
+          "id": "alistar",
+          "rating": 1
+        },
+        {
+          "id": "amumu",
+          "rating": 1
+        },
+        {
+          "id": "blitzcrank",
+          "rating": 1
+        },
+        {
+          "id": "pyke",
+          "rating": -1
+        },
+        {
+          "id": "zyra",
+          "rating": -1
         }
       ]
     },
@@ -305,45 +2683,2269 @@
       ]
     },
     {
-      "id": "amumu",
-      "role": "jungle",
+      "id": "malphite",
+      "role": "baron",
       "source": "seed",
-      "synergy": [
-        {
-          "id": "yasuo",
-          "rating": 1
-        },
-        {
-          "id": "lux",
-          "rating": 1
-        }
-      ],
+      "synergy": [],
       "verified": false,
       "vs": [
         {
-          "id": "lee-sin",
-          "rating": -1
+          "id": "darius",
+          "rating": 2
         },
         {
-          "id": "warwick",
-          "rating": 0
+          "id": "dr-mundo",
+          "rating": 2
         },
         {
-          "id": "vi",
-          "rating": 1
+          "id": "garen",
+          "rating": 2
         },
         {
-          "id": "hecarim",
-          "rating": -1
+          "id": "kayle",
+          "rating": -2
         },
         {
-          "id": "evelynn",
-          "rating": 0
+          "id": "teemo",
+          "rating": -2
         }
       ]
     },
     {
-      "id": "amumu",
+      "id": "malphite",
+      "role": "support",
+      "source": "seed",
+      "synergy": [],
+      "verified": false,
+      "vs": [
+        {
+          "id": "alistar",
+          "rating": 1
+        },
+        {
+          "id": "amumu",
+          "rating": 1
+        },
+        {
+          "id": "blitzcrank",
+          "rating": 1
+        },
+        {
+          "id": "zilean",
+          "rating": -1
+        },
+        {
+          "id": "zyra",
+          "rating": -1
+        }
+      ]
+    },
+    {
+      "id": "maokai",
+      "role": "baron",
+      "source": "seed",
+      "synergy": [],
+      "verified": false,
+      "vs": [
+        {
+          "id": "akali",
+          "rating": 1
+        },
+        {
+          "id": "ambessa",
+          "rating": 1
+        },
+        {
+          "id": "camille",
+          "rating": 1
+        },
+        {
+          "id": "kayle",
+          "rating": -2
+        },
+        {
+          "id": "teemo",
+          "rating": -2
+        }
+      ]
+    },
+    {
+      "id": "maokai",
+      "role": "jungle",
+      "source": "seed",
+      "synergy": [],
+      "verified": false,
+      "vs": [
+        {
+          "id": "ambessa",
+          "rating": 1
+        },
+        {
+          "id": "camille",
+          "rating": 1
+        },
+        {
+          "id": "diana",
+          "rating": 1
+        },
+        {
+          "id": "nunu",
+          "rating": -1
+        },
+        {
+          "id": "taliyah",
+          "rating": -1
+        }
+      ]
+    },
+    {
+      "id": "maokai",
+      "role": "support",
+      "source": "seed",
+      "synergy": [],
+      "verified": false,
+      "vs": [
+        {
+          "id": "alistar",
+          "rating": 1
+        },
+        {
+          "id": "amumu",
+          "rating": 1
+        },
+        {
+          "id": "pyke",
+          "rating": 1
+        },
+        {
+          "id": "zilean",
+          "rating": -1
+        },
+        {
+          "id": "zyra",
+          "rating": -1
+        }
+      ]
+    },
+    {
+      "id": "master-yi",
+      "role": "jungle",
+      "source": "seed",
+      "synergy": [],
+      "verified": false,
+      "vs": [
+        {
+          "id": "ekko",
+          "rating": 1
+        },
+        {
+          "id": "evelynn",
+          "rating": 1
+        },
+        {
+          "id": "khazix",
+          "rating": 1
+        },
+        {
+          "id": "warwick",
+          "rating": -2
+        },
+        {
+          "id": "xin-zhao",
+          "rating": -2
+        }
+      ]
+    },
+    {
+      "id": "mel",
+      "role": "mid",
+      "source": "seed",
+      "synergy": [],
+      "verified": false,
+      "vs": [
+        {
+          "id": "galio",
+          "rating": 1
+        },
+        {
+          "id": "jayce",
+          "rating": 1
+        },
+        {
+          "id": "rumble",
+          "rating": 1
+        },
+        {
+          "id": "talon",
+          "rating": -1
+        },
+        {
+          "id": "zed",
+          "rating": -1
+        }
+      ]
+    },
+    {
+      "id": "milio",
+      "role": "support",
+      "source": "seed",
+      "synergy": [],
+      "verified": false,
+      "vs": [
+        {
+          "id": "alistar",
+          "rating": 1
+        },
+        {
+          "id": "amumu",
+          "rating": 1
+        },
+        {
+          "id": "blitzcrank",
+          "rating": 1
+        },
+        {
+          "id": "pyke",
+          "rating": -1
+        },
+        {
+          "id": "zyra",
+          "rating": -1
+        }
+      ]
+    },
+    {
+      "id": "miss-fortune",
+      "role": "dragon",
+      "source": "seed",
+      "synergy": [],
+      "verified": false,
+      "vs": [
+        {
+          "id": "ashe",
+          "rating": 1
+        },
+        {
+          "id": "caitlyn",
+          "rating": 1
+        },
+        {
+          "id": "corki",
+          "rating": 1
+        },
+        {
+          "id": "twitch",
+          "rating": -2
+        },
+        {
+          "id": "vayne",
+          "rating": -2
+        }
+      ]
+    },
+    {
+      "id": "monkey-king",
+      "role": "baron",
+      "source": "seed",
+      "synergy": [],
+      "verified": false,
+      "vs": [
+        {
+          "id": "akali",
+          "rating": 2
+        },
+        {
+          "id": "ambessa",
+          "rating": 2
+        },
+        {
+          "id": "camille",
+          "rating": 2
+        },
+        {
+          "id": "kayle",
+          "rating": -2
+        },
+        {
+          "id": "teemo",
+          "rating": -2
+        }
+      ]
+    },
+    {
+      "id": "monkey-king",
+      "role": "jungle",
+      "source": "seed",
+      "synergy": [],
+      "verified": false,
+      "vs": [
+        {
+          "id": "ambessa",
+          "rating": 2
+        },
+        {
+          "id": "camille",
+          "rating": 2
+        },
+        {
+          "id": "diana",
+          "rating": 2
+        },
+        {
+          "id": "nunu",
+          "rating": -2
+        },
+        {
+          "id": "taliyah",
+          "rating": -2
+        }
+      ]
+    },
+    {
+      "id": "mordekaiser",
+      "role": "baron",
+      "source": "seed",
+      "synergy": [],
+      "verified": false,
+      "vs": [
+        {
+          "id": "darius",
+          "rating": 2
+        },
+        {
+          "id": "dr-mundo",
+          "rating": 2
+        },
+        {
+          "id": "garen",
+          "rating": 2
+        },
+        {
+          "id": "kayle",
+          "rating": -2
+        },
+        {
+          "id": "teemo",
+          "rating": -2
+        }
+      ]
+    },
+    {
+      "id": "morgana",
+      "role": "jungle",
+      "source": "seed",
+      "synergy": [],
+      "verified": false,
+      "vs": [
+        {
+          "id": "darius",
+          "rating": 2
+        },
+        {
+          "id": "dr-mundo",
+          "rating": 2
+        },
+        {
+          "id": "hecarim",
+          "rating": 2
+        },
+        {
+          "id": "talon",
+          "rating": -1
+        },
+        {
+          "id": "zed",
+          "rating": -1
+        }
+      ]
+    },
+    {
+      "id": "morgana",
+      "role": "mid",
+      "source": "seed",
+      "synergy": [],
+      "verified": false,
+      "vs": [
+        {
+          "id": "galio",
+          "rating": 1
+        },
+        {
+          "id": "jayce",
+          "rating": 1
+        },
+        {
+          "id": "rumble",
+          "rating": 1
+        },
+        {
+          "id": "talon",
+          "rating": -1
+        },
+        {
+          "id": "zed",
+          "rating": -1
+        }
+      ]
+    },
+    {
+      "id": "morgana",
+      "role": "support",
+      "source": "seed",
+      "synergy": [],
+      "verified": false,
+      "vs": [
+        {
+          "id": "alistar",
+          "rating": 1
+        },
+        {
+          "id": "amumu",
+          "rating": 1
+        },
+        {
+          "id": "blitzcrank",
+          "rating": 1
+        },
+        {
+          "id": "pyke",
+          "rating": -1
+        },
+        {
+          "id": "zyra",
+          "rating": -1
+        }
+      ]
+    },
+    {
+      "id": "nami",
+      "role": "support",
+      "source": "seed",
+      "synergy": [],
+      "verified": false,
+      "vs": [
+        {
+          "id": "alistar",
+          "rating": 1
+        },
+        {
+          "id": "amumu",
+          "rating": 1
+        },
+        {
+          "id": "blitzcrank",
+          "rating": 1
+        },
+        {
+          "id": "pyke",
+          "rating": -1
+        },
+        {
+          "id": "zyra",
+          "rating": -1
+        }
+      ]
+    },
+    {
+      "id": "nasus",
+      "role": "baron",
+      "source": "seed",
+      "synergy": [],
+      "verified": false,
+      "vs": [
+        {
+          "id": "akali",
+          "rating": 2
+        },
+        {
+          "id": "ambessa",
+          "rating": 2
+        },
+        {
+          "id": "camille",
+          "rating": 2
+        },
+        {
+          "id": "kayle",
+          "rating": -2
+        },
+        {
+          "id": "teemo",
+          "rating": -2
+        }
+      ]
+    },
+    {
+      "id": "nautilus",
+      "role": "baron",
+      "source": "seed",
+      "synergy": [],
+      "verified": false,
+      "vs": [
+        {
+          "id": "akali",
+          "rating": 1
+        },
+        {
+          "id": "ambessa",
+          "rating": 1
+        },
+        {
+          "id": "camille",
+          "rating": 1
+        },
+        {
+          "id": "kayle",
+          "rating": -2
+        },
+        {
+          "id": "teemo",
+          "rating": -2
+        }
+      ]
+    },
+    {
+      "id": "nautilus",
+      "role": "jungle",
+      "source": "seed",
+      "synergy": [],
+      "verified": false,
+      "vs": [
+        {
+          "id": "ambessa",
+          "rating": 1
+        },
+        {
+          "id": "camille",
+          "rating": 1
+        },
+        {
+          "id": "diana",
+          "rating": 1
+        },
+        {
+          "id": "nunu",
+          "rating": -1
+        },
+        {
+          "id": "taliyah",
+          "rating": -1
+        }
+      ]
+    },
+    {
+      "id": "nautilus",
+      "role": "support",
+      "source": "seed",
+      "synergy": [],
+      "verified": false,
+      "vs": [
+        {
+          "id": "alistar",
+          "rating": 1
+        },
+        {
+          "id": "amumu",
+          "rating": 1
+        },
+        {
+          "id": "pyke",
+          "rating": 1
+        },
+        {
+          "id": "zilean",
+          "rating": -1
+        },
+        {
+          "id": "zyra",
+          "rating": -1
+        }
+      ]
+    },
+    {
+      "id": "nidalee",
+      "role": "baron",
+      "source": "seed",
+      "synergy": [],
+      "verified": false,
+      "vs": [
+        {
+          "id": "kayle",
+          "rating": 2
+        },
+        {
+          "id": "teemo",
+          "rating": 2
+        },
+        {
+          "id": "chogath",
+          "rating": 1
+        },
+        {
+          "id": "yasuo",
+          "rating": -1
+        },
+        {
+          "id": "yone",
+          "rating": -1
+        }
+      ]
+    },
+    {
+      "id": "nidalee",
+      "role": "jungle",
+      "source": "seed",
+      "synergy": [],
+      "verified": false,
+      "vs": [
+        {
+          "id": "chogath",
+          "rating": 1
+        },
+        {
+          "id": "fiddlesticks",
+          "rating": 1
+        },
+        {
+          "id": "gragas",
+          "rating": 1
+        },
+        {
+          "id": "yone",
+          "rating": -1
+        },
+        {
+          "id": "zed",
+          "rating": -1
+        }
+      ]
+    },
+    {
+      "id": "nilah",
+      "role": "jungle",
+      "source": "seed",
+      "synergy": [],
+      "verified": false,
+      "vs": [
+        {
+          "id": "ekko",
+          "rating": 1
+        },
+        {
+          "id": "evelynn",
+          "rating": 1
+        },
+        {
+          "id": "khazix",
+          "rating": 1
+        },
+        {
+          "id": "warwick",
+          "rating": -2
+        },
+        {
+          "id": "xin-zhao",
+          "rating": -2
+        }
+      ]
+    },
+    {
+      "id": "nocturne",
+      "role": "jungle",
+      "source": "seed",
+      "synergy": [],
+      "verified": false,
+      "vs": [
+        {
+          "id": "ekko",
+          "rating": 1
+        },
+        {
+          "id": "evelynn",
+          "rating": 1
+        },
+        {
+          "id": "khazix",
+          "rating": 1
+        },
+        {
+          "id": "warwick",
+          "rating": -2
+        },
+        {
+          "id": "xin-zhao",
+          "rating": -2
+        }
+      ]
+    },
+    {
+      "id": "nunu",
+      "role": "jungle",
+      "source": "seed",
+      "synergy": [],
+      "verified": false,
+      "vs": [
+        {
+          "id": "darius",
+          "rating": 2
+        },
+        {
+          "id": "dr-mundo",
+          "rating": 2
+        },
+        {
+          "id": "hecarim",
+          "rating": 2
+        },
+        {
+          "id": "sylas",
+          "rating": -1
+        },
+        {
+          "id": "taliyah",
+          "rating": -1
+        }
+      ]
+    },
+    {
+      "id": "olaf",
+      "role": "baron",
+      "source": "seed",
+      "synergy": [],
+      "verified": false,
+      "vs": [
+        {
+          "id": "akali",
+          "rating": 2
+        },
+        {
+          "id": "ambessa",
+          "rating": 2
+        },
+        {
+          "id": "camille",
+          "rating": 2
+        },
+        {
+          "id": "kayle",
+          "rating": -2
+        },
+        {
+          "id": "teemo",
+          "rating": -2
+        }
+      ]
+    },
+    {
+      "id": "olaf",
+      "role": "jungle",
+      "source": "seed",
+      "synergy": [],
+      "verified": false,
+      "vs": [
+        {
+          "id": "ambessa",
+          "rating": 2
+        },
+        {
+          "id": "camille",
+          "rating": 2
+        },
+        {
+          "id": "diana",
+          "rating": 2
+        },
+        {
+          "id": "nunu",
+          "rating": -2
+        },
+        {
+          "id": "taliyah",
+          "rating": -2
+        }
+      ]
+    },
+    {
+      "id": "orianna",
+      "role": "mid",
+      "source": "seed",
+      "synergy": [],
+      "verified": false,
+      "vs": [
+        {
+          "id": "galio",
+          "rating": 1
+        },
+        {
+          "id": "jayce",
+          "rating": 1
+        },
+        {
+          "id": "rumble",
+          "rating": 1
+        },
+        {
+          "id": "talon",
+          "rating": -1
+        },
+        {
+          "id": "zed",
+          "rating": -1
+        }
+      ]
+    },
+    {
+      "id": "ornn",
+      "role": "baron",
+      "source": "seed",
+      "synergy": [],
+      "verified": false,
+      "vs": [
+        {
+          "id": "akali",
+          "rating": 1
+        },
+        {
+          "id": "ambessa",
+          "rating": 1
+        },
+        {
+          "id": "camille",
+          "rating": 1
+        },
+        {
+          "id": "kayle",
+          "rating": -2
+        },
+        {
+          "id": "teemo",
+          "rating": -2
+        }
+      ]
+    },
+    {
+      "id": "ornn",
+      "role": "support",
+      "source": "seed",
+      "synergy": [],
+      "verified": false,
+      "vs": [
+        {
+          "id": "alistar",
+          "rating": 1
+        },
+        {
+          "id": "amumu",
+          "rating": 1
+        },
+        {
+          "id": "pyke",
+          "rating": 1
+        },
+        {
+          "id": "zilean",
+          "rating": -1
+        },
+        {
+          "id": "zyra",
+          "rating": -1
+        }
+      ]
+    },
+    {
+      "id": "pantheon",
+      "role": "baron",
+      "source": "seed",
+      "synergy": [],
+      "verified": false,
+      "vs": [
+        {
+          "id": "akali",
+          "rating": 1
+        },
+        {
+          "id": "aurora",
+          "rating": 1
+        },
+        {
+          "id": "nidalee",
+          "rating": 1
+        },
+        {
+          "id": "volibear",
+          "rating": -2
+        },
+        {
+          "id": "warwick",
+          "rating": -2
+        }
+      ]
+    },
+    {
+      "id": "pantheon",
+      "role": "jungle",
+      "source": "seed",
+      "synergy": [],
+      "verified": false,
+      "vs": [
+        {
+          "id": "ekko",
+          "rating": 1
+        },
+        {
+          "id": "evelynn",
+          "rating": 1
+        },
+        {
+          "id": "khazix",
+          "rating": 1
+        },
+        {
+          "id": "warwick",
+          "rating": -2
+        },
+        {
+          "id": "xin-zhao",
+          "rating": -2
+        }
+      ]
+    },
+    {
+      "id": "poppy",
+      "role": "baron",
+      "source": "seed",
+      "synergy": [],
+      "verified": false,
+      "vs": [
+        {
+          "id": "akali",
+          "rating": 2
+        },
+        {
+          "id": "ambessa",
+          "rating": 2
+        },
+        {
+          "id": "camille",
+          "rating": 2
+        },
+        {
+          "id": "kayle",
+          "rating": -2
+        },
+        {
+          "id": "teemo",
+          "rating": -2
+        }
+      ]
+    },
+    {
+      "id": "poppy",
+      "role": "jungle",
+      "source": "seed",
+      "synergy": [],
+      "verified": false,
+      "vs": [
+        {
+          "id": "ambessa",
+          "rating": 2
+        },
+        {
+          "id": "camille",
+          "rating": 2
+        },
+        {
+          "id": "diana",
+          "rating": 2
+        },
+        {
+          "id": "nunu",
+          "rating": -2
+        },
+        {
+          "id": "taliyah",
+          "rating": -2
+        }
+      ]
+    },
+    {
+      "id": "pyke",
+      "role": "support",
+      "source": "seed",
+      "synergy": [],
+      "verified": false,
+      "vs": [
+        {
+          "id": "bard",
+          "rating": 1
+        },
+        {
+          "id": "brand",
+          "rating": 1
+        },
+        {
+          "id": "hwei",
+          "rating": 1
+        },
+        {
+          "id": "rell",
+          "rating": -1
+        },
+        {
+          "id": "thresh",
+          "rating": -1
+        }
+      ]
+    },
+    {
+      "id": "rakan",
+      "role": "support",
+      "source": "seed",
+      "synergy": [],
+      "verified": false,
+      "vs": [
+        {
+          "id": "alistar",
+          "rating": 1
+        },
+        {
+          "id": "amumu",
+          "rating": 1
+        },
+        {
+          "id": "bard",
+          "rating": 1
+        },
+        {
+          "id": "zilean",
+          "rating": -1
+        },
+        {
+          "id": "zyra",
+          "rating": -1
+        }
+      ]
+    },
+    {
+      "id": "rammus",
+      "role": "jungle",
+      "source": "seed",
+      "synergy": [],
+      "verified": false,
+      "vs": [
+        {
+          "id": "ambessa",
+          "rating": 1
+        },
+        {
+          "id": "camille",
+          "rating": 1
+        },
+        {
+          "id": "diana",
+          "rating": 1
+        },
+        {
+          "id": "nunu",
+          "rating": -1
+        },
+        {
+          "id": "taliyah",
+          "rating": -1
+        }
+      ]
+    },
+    {
+      "id": "rek-sai",
+      "role": "baron",
+      "source": "seed",
+      "synergy": [],
+      "verified": false,
+      "vs": [
+        {
+          "id": "akali",
+          "rating": 2
+        },
+        {
+          "id": "ambessa",
+          "rating": 2
+        },
+        {
+          "id": "camille",
+          "rating": 2
+        },
+        {
+          "id": "kayle",
+          "rating": -2
+        },
+        {
+          "id": "teemo",
+          "rating": -2
+        }
+      ]
+    },
+    {
+      "id": "rek-sai",
+      "role": "jungle",
+      "source": "seed",
+      "synergy": [],
+      "verified": false,
+      "vs": [
+        {
+          "id": "ambessa",
+          "rating": 2
+        },
+        {
+          "id": "camille",
+          "rating": 2
+        },
+        {
+          "id": "diana",
+          "rating": 2
+        },
+        {
+          "id": "nunu",
+          "rating": -2
+        },
+        {
+          "id": "taliyah",
+          "rating": -2
+        }
+      ]
+    },
+    {
+      "id": "rell",
+      "role": "support",
+      "source": "seed",
+      "synergy": [],
+      "verified": false,
+      "vs": [
+        {
+          "id": "alistar",
+          "rating": 1
+        },
+        {
+          "id": "amumu",
+          "rating": 1
+        },
+        {
+          "id": "pyke",
+          "rating": 1
+        },
+        {
+          "id": "zilean",
+          "rating": -1
+        },
+        {
+          "id": "zyra",
+          "rating": -1
+        }
+      ]
+    },
+    {
+      "id": "renekton",
+      "role": "baron",
+      "source": "seed",
+      "synergy": [],
+      "verified": false,
+      "vs": [
+        {
+          "id": "akali",
+          "rating": 2
+        },
+        {
+          "id": "ambessa",
+          "rating": 2
+        },
+        {
+          "id": "camille",
+          "rating": 2
+        },
+        {
+          "id": "kayle",
+          "rating": -2
+        },
+        {
+          "id": "teemo",
+          "rating": -2
+        }
+      ]
+    },
+    {
+      "id": "rengar",
+      "role": "jungle",
+      "source": "seed",
+      "synergy": [],
+      "verified": false,
+      "vs": [
+        {
+          "id": "ekko",
+          "rating": 1
+        },
+        {
+          "id": "evelynn",
+          "rating": 1
+        },
+        {
+          "id": "khazix",
+          "rating": 1
+        },
+        {
+          "id": "warwick",
+          "rating": -2
+        },
+        {
+          "id": "xin-zhao",
+          "rating": -2
+        }
+      ]
+    },
+    {
+      "id": "riven",
+      "role": "baron",
+      "source": "seed",
+      "synergy": [],
+      "verified": false,
+      "vs": [
+        {
+          "id": "akali",
+          "rating": 1
+        },
+        {
+          "id": "aurora",
+          "rating": 1
+        },
+        {
+          "id": "nidalee",
+          "rating": 1
+        },
+        {
+          "id": "volibear",
+          "rating": -2
+        },
+        {
+          "id": "warwick",
+          "rating": -2
+        }
+      ]
+    },
+    {
+      "id": "riven",
+      "role": "jungle",
+      "source": "seed",
+      "synergy": [],
+      "verified": false,
+      "vs": [
+        {
+          "id": "ekko",
+          "rating": 1
+        },
+        {
+          "id": "evelynn",
+          "rating": 1
+        },
+        {
+          "id": "khazix",
+          "rating": 1
+        },
+        {
+          "id": "warwick",
+          "rating": -2
+        },
+        {
+          "id": "xin-zhao",
+          "rating": -2
+        }
+      ]
+    },
+    {
+      "id": "rumble",
+      "role": "baron",
+      "source": "seed",
+      "synergy": [],
+      "verified": false,
+      "vs": [
+        {
+          "id": "darius",
+          "rating": 2
+        },
+        {
+          "id": "dr-mundo",
+          "rating": 2
+        },
+        {
+          "id": "garen",
+          "rating": 2
+        },
+        {
+          "id": "kayle",
+          "rating": -2
+        },
+        {
+          "id": "teemo",
+          "rating": -2
+        }
+      ]
+    },
+    {
+      "id": "rumble",
+      "role": "mid",
+      "source": "seed",
+      "synergy": [],
+      "verified": false,
+      "vs": [
+        {
+          "id": "diana",
+          "rating": 1
+        },
+        {
+          "id": "fizz",
+          "rating": 1
+        },
+        {
+          "id": "irelia",
+          "rating": 1
+        },
+        {
+          "id": "teemo",
+          "rating": -2
+        },
+        {
+          "id": "twisted-fate",
+          "rating": -2
+        }
+      ]
+    },
+    {
+      "id": "ryze",
+      "role": "baron",
+      "source": "seed",
+      "synergy": [],
+      "verified": false,
+      "vs": [
+        {
+          "id": "darius",
+          "rating": 2
+        },
+        {
+          "id": "dr-mundo",
+          "rating": 2
+        },
+        {
+          "id": "garen",
+          "rating": 2
+        },
+        {
+          "id": "nidalee",
+          "rating": -1
+        },
+        {
+          "id": "sylas",
+          "rating": -1
+        }
+      ]
+    },
+    {
+      "id": "ryze",
+      "role": "mid",
+      "source": "seed",
+      "synergy": [],
+      "verified": false,
+      "vs": [
+        {
+          "id": "galio",
+          "rating": 1
+        },
+        {
+          "id": "jayce",
+          "rating": 1
+        },
+        {
+          "id": "rumble",
+          "rating": 1
+        },
+        {
+          "id": "talon",
+          "rating": -1
+        },
+        {
+          "id": "zed",
+          "rating": -1
+        }
+      ]
+    },
+    {
+      "id": "samira",
+      "role": "dragon",
+      "source": "seed",
+      "synergy": [],
+      "verified": false,
+      "vs": [
+        {
+          "id": "corki",
+          "rating": 2
+        },
+        {
+          "id": "ezreal",
+          "rating": 2
+        },
+        {
+          "id": "jhin",
+          "rating": 2
+        },
+        {
+          "id": "twitch",
+          "rating": -1
+        },
+        {
+          "id": "vayne",
+          "rating": -1
+        }
+      ]
+    },
+    {
+      "id": "senna",
+      "role": "dragon",
+      "source": "seed",
+      "synergy": [],
+      "verified": false,
+      "vs": [
+        {
+          "id": "ashe",
+          "rating": 1
+        },
+        {
+          "id": "caitlyn",
+          "rating": 1
+        },
+        {
+          "id": "corki",
+          "rating": 1
+        },
+        {
+          "id": "twitch",
+          "rating": -1
+        },
+        {
+          "id": "vayne",
+          "rating": -1
+        }
+      ]
+    },
+    {
+      "id": "senna",
+      "role": "support",
+      "source": "seed",
+      "synergy": [],
+      "verified": false,
+      "vs": [
+        {
+          "id": "alistar",
+          "rating": 1
+        },
+        {
+          "id": "amumu",
+          "rating": 1
+        },
+        {
+          "id": "blitzcrank",
+          "rating": 1
+        },
+        {
+          "id": "pyke",
+          "rating": -1
+        },
+        {
+          "id": "zyra",
+          "rating": -1
+        }
+      ]
+    },
+    {
+      "id": "seraphine",
+      "role": "mid",
+      "source": "seed",
+      "synergy": [],
+      "verified": false,
+      "vs": [
+        {
+          "id": "galio",
+          "rating": 1
+        },
+        {
+          "id": "jayce",
+          "rating": 1
+        },
+        {
+          "id": "rumble",
+          "rating": 1
+        },
+        {
+          "id": "talon",
+          "rating": -1
+        },
+        {
+          "id": "zed",
+          "rating": -1
+        }
+      ]
+    },
+    {
+      "id": "seraphine",
+      "role": "support",
+      "source": "seed",
+      "synergy": [],
+      "verified": false,
+      "vs": [
+        {
+          "id": "alistar",
+          "rating": 1
+        },
+        {
+          "id": "amumu",
+          "rating": 1
+        },
+        {
+          "id": "blitzcrank",
+          "rating": 1
+        },
+        {
+          "id": "pyke",
+          "rating": -1
+        },
+        {
+          "id": "zyra",
+          "rating": -1
+        }
+      ]
+    },
+    {
+      "id": "sett",
+      "role": "baron",
+      "source": "seed",
+      "synergy": [],
+      "verified": false,
+      "vs": [
+        {
+          "id": "akali",
+          "rating": 2
+        },
+        {
+          "id": "ambessa",
+          "rating": 2
+        },
+        {
+          "id": "camille",
+          "rating": 2
+        },
+        {
+          "id": "kayle",
+          "rating": -2
+        },
+        {
+          "id": "teemo",
+          "rating": -2
+        }
+      ]
+    },
+    {
+      "id": "shen",
+      "role": "baron",
+      "source": "seed",
+      "synergy": [],
+      "verified": false,
+      "vs": [
+        {
+          "id": "akali",
+          "rating": 1
+        },
+        {
+          "id": "ambessa",
+          "rating": 1
+        },
+        {
+          "id": "camille",
+          "rating": 1
+        },
+        {
+          "id": "kayle",
+          "rating": -2
+        },
+        {
+          "id": "teemo",
+          "rating": -2
+        }
+      ]
+    },
+    {
+      "id": "shen",
+      "role": "jungle",
+      "source": "seed",
+      "synergy": [],
+      "verified": false,
+      "vs": [
+        {
+          "id": "ambessa",
+          "rating": 1
+        },
+        {
+          "id": "camille",
+          "rating": 1
+        },
+        {
+          "id": "diana",
+          "rating": 1
+        },
+        {
+          "id": "nunu",
+          "rating": -1
+        },
+        {
+          "id": "taliyah",
+          "rating": -1
+        }
+      ]
+    },
+    {
+      "id": "shyvana",
+      "role": "jungle",
+      "source": "seed",
+      "synergy": [],
+      "verified": false,
+      "vs": [
+        {
+          "id": "ambessa",
+          "rating": 2
+        },
+        {
+          "id": "camille",
+          "rating": 2
+        },
+        {
+          "id": "diana",
+          "rating": 2
+        },
+        {
+          "id": "nunu",
+          "rating": -2
+        },
+        {
+          "id": "taliyah",
+          "rating": -2
+        }
+      ]
+    },
+    {
+      "id": "singed",
+      "role": "baron",
+      "source": "seed",
+      "synergy": [],
+      "verified": false,
+      "vs": [
+        {
+          "id": "darius",
+          "rating": 2
+        },
+        {
+          "id": "dr-mundo",
+          "rating": 2
+        },
+        {
+          "id": "garen",
+          "rating": 2
+        },
+        {
+          "id": "kayle",
+          "rating": -2
+        },
+        {
+          "id": "teemo",
+          "rating": -2
+        }
+      ]
+    },
+    {
+      "id": "sion",
+      "role": "baron",
+      "source": "seed",
+      "synergy": [],
+      "verified": false,
+      "vs": [
+        {
+          "id": "akali",
+          "rating": 2
+        },
+        {
+          "id": "ambessa",
+          "rating": 2
+        },
+        {
+          "id": "camille",
+          "rating": 2
+        },
+        {
+          "id": "kayle",
+          "rating": -2
+        },
+        {
+          "id": "teemo",
+          "rating": -2
+        }
+      ]
+    },
+    {
+      "id": "sivir",
+      "role": "dragon",
+      "source": "seed",
+      "synergy": [],
+      "verified": false,
+      "vs": [
+        {
+          "id": "ashe",
+          "rating": 1
+        },
+        {
+          "id": "caitlyn",
+          "rating": 1
+        },
+        {
+          "id": "corki",
+          "rating": 1
+        },
+        {
+          "id": "twitch",
+          "rating": -1
+        },
+        {
+          "id": "vayne",
+          "rating": -1
+        }
+      ]
+    },
+    {
+      "id": "skarner",
+      "role": "baron",
+      "source": "seed",
+      "synergy": [],
+      "verified": false,
+      "vs": [
+        {
+          "id": "akali",
+          "rating": 2
+        },
+        {
+          "id": "ambessa",
+          "rating": 2
+        },
+        {
+          "id": "camille",
+          "rating": 2
+        },
+        {
+          "id": "kayle",
+          "rating": -2
+        },
+        {
+          "id": "teemo",
+          "rating": -2
+        }
+      ]
+    },
+    {
+      "id": "skarner",
+      "role": "jungle",
+      "source": "seed",
+      "synergy": [],
+      "verified": false,
+      "vs": [
+        {
+          "id": "ambessa",
+          "rating": 2
+        },
+        {
+          "id": "camille",
+          "rating": 2
+        },
+        {
+          "id": "diana",
+          "rating": 2
+        },
+        {
+          "id": "nunu",
+          "rating": -2
+        },
+        {
+          "id": "taliyah",
+          "rating": -2
+        }
+      ]
+    },
+    {
+      "id": "smolder",
+      "role": "dragon",
+      "source": "seed",
+      "synergy": [],
+      "verified": false,
+      "vs": [
+        {
+          "id": "ashe",
+          "rating": 1
+        },
+        {
+          "id": "caitlyn",
+          "rating": 1
+        },
+        {
+          "id": "corki",
+          "rating": 1
+        },
+        {
+          "id": "twitch",
+          "rating": -2
+        },
+        {
+          "id": "vayne",
+          "rating": -2
+        }
+      ]
+    },
+    {
+      "id": "sona",
+      "role": "support",
+      "source": "seed",
+      "synergy": [],
+      "verified": false,
+      "vs": [
+        {
+          "id": "alistar",
+          "rating": 1
+        },
+        {
+          "id": "amumu",
+          "rating": 1
+        },
+        {
+          "id": "blitzcrank",
+          "rating": 1
+        },
+        {
+          "id": "pyke",
+          "rating": -1
+        },
+        {
+          "id": "zyra",
+          "rating": -1
+        }
+      ]
+    },
+    {
+      "id": "soraka",
+      "role": "support",
+      "source": "seed",
+      "synergy": [],
+      "verified": false,
+      "vs": [
+        {
+          "id": "alistar",
+          "rating": 1
+        },
+        {
+          "id": "amumu",
+          "rating": 1
+        },
+        {
+          "id": "blitzcrank",
+          "rating": 1
+        },
+        {
+          "id": "pyke",
+          "rating": -1
+        },
+        {
+          "id": "zyra",
+          "rating": -1
+        }
+      ]
+    },
+    {
+      "id": "swain",
+      "role": "baron",
+      "source": "seed",
+      "synergy": [],
+      "verified": false,
+      "vs": [
+        {
+          "id": "darius",
+          "rating": 2
+        },
+        {
+          "id": "dr-mundo",
+          "rating": 2
+        },
+        {
+          "id": "garen",
+          "rating": 2
+        },
+        {
+          "id": "nidalee",
+          "rating": -1
+        },
+        {
+          "id": "sylas",
+          "rating": -1
+        }
+      ]
+    },
+    {
+      "id": "swain",
+      "role": "mid",
+      "source": "seed",
+      "synergy": [],
+      "verified": false,
+      "vs": [
+        {
+          "id": "galio",
+          "rating": 1
+        },
+        {
+          "id": "jayce",
+          "rating": 1
+        },
+        {
+          "id": "rumble",
+          "rating": 1
+        },
+        {
+          "id": "talon",
+          "rating": -1
+        },
+        {
+          "id": "zed",
+          "rating": -1
+        }
+      ]
+    },
+    {
+      "id": "swain",
+      "role": "support",
+      "source": "seed",
+      "synergy": [],
+      "verified": false,
+      "vs": [
+        {
+          "id": "alistar",
+          "rating": 1
+        },
+        {
+          "id": "amumu",
+          "rating": 1
+        },
+        {
+          "id": "blitzcrank",
+          "rating": 1
+        },
+        {
+          "id": "pyke",
+          "rating": -1
+        },
+        {
+          "id": "zyra",
+          "rating": -1
+        }
+      ]
+    },
+    {
+      "id": "sylas",
+      "role": "baron",
+      "source": "seed",
+      "synergy": [],
+      "verified": false,
+      "vs": [
+        {
+          "id": "kayle",
+          "rating": 2
+        },
+        {
+          "id": "teemo",
+          "rating": 2
+        },
+        {
+          "id": "chogath",
+          "rating": 1
+        },
+        {
+          "id": "yasuo",
+          "rating": -1
+        },
+        {
+          "id": "yone",
+          "rating": -1
+        }
+      ]
+    },
+    {
+      "id": "sylas",
+      "role": "jungle",
+      "source": "seed",
+      "synergy": [],
+      "verified": false,
+      "vs": [
+        {
+          "id": "chogath",
+          "rating": 1
+        },
+        {
+          "id": "fiddlesticks",
+          "rating": 1
+        },
+        {
+          "id": "gragas",
+          "rating": 1
+        },
+        {
+          "id": "yone",
+          "rating": -1
+        },
+        {
+          "id": "zed",
+          "rating": -1
+        }
+      ]
+    },
+    {
+      "id": "sylas",
+      "role": "mid",
+      "source": "seed",
+      "synergy": [],
+      "verified": false,
+      "vs": [
+        {
+          "id": "corki",
+          "rating": 2
+        },
+        {
+          "id": "kayle",
+          "rating": 2
+        },
+        {
+          "id": "teemo",
+          "rating": 2
+        },
+        {
+          "id": "yone",
+          "rating": -1
+        },
+        {
+          "id": "zed",
+          "rating": -1
+        }
+      ]
+    },
+    {
+      "id": "syndra",
+      "role": "mid",
+      "source": "seed",
+      "synergy": [],
+      "verified": false,
+      "vs": [
+        {
+          "id": "galio",
+          "rating": 1
+        },
+        {
+          "id": "jayce",
+          "rating": 1
+        },
+        {
+          "id": "rumble",
+          "rating": 1
+        },
+        {
+          "id": "talon",
+          "rating": -1
+        },
+        {
+          "id": "zed",
+          "rating": -1
+        }
+      ]
+    },
+    {
+      "id": "taliyah",
+      "role": "jungle",
+      "source": "seed",
+      "synergy": [],
+      "verified": false,
+      "vs": [
+        {
+          "id": "darius",
+          "rating": 2
+        },
+        {
+          "id": "dr-mundo",
+          "rating": 2
+        },
+        {
+          "id": "hecarim",
+          "rating": 2
+        },
+        {
+          "id": "talon",
+          "rating": -1
+        },
+        {
+          "id": "zed",
+          "rating": -1
+        }
+      ]
+    },
+    {
+      "id": "taliyah",
+      "role": "mid",
+      "source": "seed",
+      "synergy": [],
+      "verified": false,
+      "vs": [
+        {
+          "id": "galio",
+          "rating": 1
+        },
+        {
+          "id": "jayce",
+          "rating": 1
+        },
+        {
+          "id": "rumble",
+          "rating": 1
+        },
+        {
+          "id": "talon",
+          "rating": -1
+        },
+        {
+          "id": "zed",
+          "rating": -1
+        }
+      ]
+    },
+    {
+      "id": "talon",
+      "role": "jungle",
+      "source": "seed",
+      "synergy": [],
+      "verified": false,
+      "vs": [
+        {
+          "id": "ekko",
+          "rating": 1
+        },
+        {
+          "id": "evelynn",
+          "rating": 1
+        },
+        {
+          "id": "fiddlesticks",
+          "rating": 1
+        },
+        {
+          "id": "warwick",
+          "rating": -2
+        },
+        {
+          "id": "xin-zhao",
+          "rating": -2
+        }
+      ]
+    },
+    {
+      "id": "talon",
+      "role": "mid",
+      "source": "seed",
+      "synergy": [],
+      "verified": false,
+      "vs": [
+        {
+          "id": "corki",
+          "rating": 2
+        },
+        {
+          "id": "kayle",
+          "rating": 2
+        },
+        {
+          "id": "teemo",
+          "rating": 2
+        },
+        {
+          "id": "yasuo",
+          "rating": -1
+        },
+        {
+          "id": "yone",
+          "rating": -1
+        }
+      ]
+    },
+    {
+      "id": "teemo",
+      "role": "baron",
+      "source": "seed",
+      "synergy": [],
+      "verified": false,
+      "vs": [
+        {
+          "id": "darius",
+          "rating": 2
+        },
+        {
+          "id": "dr-mundo",
+          "rating": 2
+        },
+        {
+          "id": "garen",
+          "rating": 2
+        },
+        {
+          "id": "nidalee",
+          "rating": -2
+        },
+        {
+          "id": "sylas",
+          "rating": -2
+        }
+      ]
+    },
+    {
+      "id": "teemo",
+      "role": "mid",
+      "source": "seed",
+      "synergy": [],
+      "verified": false,
+      "vs": [
+        {
+          "id": "galio",
+          "rating": 2
+        },
+        {
+          "id": "jayce",
+          "rating": 2
+        },
+        {
+          "id": "rumble",
+          "rating": 2
+        },
+        {
+          "id": "talon",
+          "rating": -2
+        },
+        {
+          "id": "zed",
+          "rating": -2
+        }
+      ]
+    },
+    {
+      "id": "thresh",
       "role": "support",
       "source": "seed",
       "synergy": [
@@ -352,14 +4954,14 @@
           "rating": 2
         },
         {
-          "id": "lux",
+          "id": "kaisa",
           "rating": 1
         }
       ],
       "verified": false,
       "vs": [
         {
-          "id": "thresh",
+          "id": "blitzcrank",
           "rating": 0
         },
         {
@@ -371,12 +4973,1181 @@
           "rating": 1
         },
         {
-          "id": "blitzcrank",
+          "id": "nami",
+          "rating": 1
+        },
+        {
+          "id": "pyke",
+          "rating": -1
+        }
+      ]
+    },
+    {
+      "id": "tristana",
+      "role": "dragon",
+      "source": "seed",
+      "synergy": [],
+      "verified": false,
+      "vs": [
+        {
+          "id": "corki",
+          "rating": 2
+        },
+        {
+          "id": "ezreal",
+          "rating": 2
+        },
+        {
+          "id": "jhin",
+          "rating": 2
+        },
+        {
+          "id": "twitch",
           "rating": -1
         },
         {
-          "id": "nami",
+          "id": "vayne",
+          "rating": -1
+        }
+      ]
+    },
+    {
+      "id": "tryndamere",
+      "role": "baron",
+      "source": "seed",
+      "synergy": [],
+      "verified": false,
+      "vs": [
+        {
+          "id": "akali",
+          "rating": 1
+        },
+        {
+          "id": "aurora",
+          "rating": 1
+        },
+        {
+          "id": "nidalee",
+          "rating": 1
+        },
+        {
+          "id": "volibear",
+          "rating": -2
+        },
+        {
+          "id": "warwick",
+          "rating": -2
+        }
+      ]
+    },
+    {
+      "id": "tryndamere",
+      "role": "jungle",
+      "source": "seed",
+      "synergy": [],
+      "verified": false,
+      "vs": [
+        {
+          "id": "ekko",
+          "rating": 1
+        },
+        {
+          "id": "evelynn",
+          "rating": 1
+        },
+        {
+          "id": "khazix",
+          "rating": 1
+        },
+        {
+          "id": "warwick",
+          "rating": -2
+        },
+        {
+          "id": "xin-zhao",
+          "rating": -2
+        }
+      ]
+    },
+    {
+      "id": "twisted-fate",
+      "role": "mid",
+      "source": "seed",
+      "synergy": [],
+      "verified": false,
+      "vs": [
+        {
+          "id": "galio",
+          "rating": 2
+        },
+        {
+          "id": "jayce",
+          "rating": 2
+        },
+        {
+          "id": "rumble",
+          "rating": 2
+        },
+        {
+          "id": "talon",
+          "rating": -2
+        },
+        {
+          "id": "zed",
+          "rating": -2
+        }
+      ]
+    },
+    {
+      "id": "twitch",
+      "role": "dragon",
+      "source": "seed",
+      "synergy": [],
+      "verified": false,
+      "vs": [
+        {
+          "id": "corki",
+          "rating": 2
+        },
+        {
+          "id": "ezreal",
+          "rating": 2
+        },
+        {
+          "id": "jhin",
+          "rating": 2
+        },
+        {
+          "id": "tristana",
+          "rating": -1
+        },
+        {
+          "id": "vayne",
+          "rating": -1
+        }
+      ]
+    },
+    {
+      "id": "urgot",
+      "role": "baron",
+      "source": "seed",
+      "synergy": [],
+      "verified": false,
+      "vs": [
+        {
+          "id": "akali",
+          "rating": 2
+        },
+        {
+          "id": "ambessa",
+          "rating": 2
+        },
+        {
+          "id": "camille",
+          "rating": 2
+        },
+        {
+          "id": "kayle",
+          "rating": -2
+        },
+        {
+          "id": "teemo",
+          "rating": -2
+        }
+      ]
+    },
+    {
+      "id": "varus",
+      "role": "dragon",
+      "source": "seed",
+      "synergy": [],
+      "verified": false,
+      "vs": [
+        {
+          "id": "ashe",
+          "rating": 1
+        },
+        {
+          "id": "caitlyn",
+          "rating": 1
+        },
+        {
+          "id": "corki",
+          "rating": 1
+        },
+        {
+          "id": "twitch",
+          "rating": -2
+        },
+        {
+          "id": "vayne",
+          "rating": -2
+        }
+      ]
+    },
+    {
+      "id": "vayne",
+      "role": "dragon",
+      "source": "seed",
+      "synergy": [],
+      "verified": false,
+      "vs": [
+        {
+          "id": "corki",
+          "rating": 2
+        },
+        {
+          "id": "ezreal",
+          "rating": 2
+        },
+        {
+          "id": "jhin",
+          "rating": 2
+        },
+        {
+          "id": "tristana",
+          "rating": -1
+        },
+        {
+          "id": "twitch",
+          "rating": -1
+        }
+      ]
+    },
+    {
+      "id": "veigar",
+      "role": "mid",
+      "source": "seed",
+      "synergy": [],
+      "verified": false,
+      "vs": [
+        {
+          "id": "galio",
+          "rating": 1
+        },
+        {
+          "id": "jayce",
+          "rating": 1
+        },
+        {
+          "id": "rumble",
+          "rating": 1
+        },
+        {
+          "id": "talon",
+          "rating": -1
+        },
+        {
+          "id": "zed",
+          "rating": -1
+        }
+      ]
+    },
+    {
+      "id": "veigar",
+      "role": "support",
+      "source": "seed",
+      "synergy": [],
+      "verified": false,
+      "vs": [
+        {
+          "id": "alistar",
+          "rating": 1
+        },
+        {
+          "id": "amumu",
+          "rating": 1
+        },
+        {
+          "id": "blitzcrank",
+          "rating": 1
+        },
+        {
+          "id": "pyke",
+          "rating": -1
+        },
+        {
+          "id": "zyra",
+          "rating": -1
+        }
+      ]
+    },
+    {
+      "id": "velkoz",
+      "role": "mid",
+      "source": "seed",
+      "synergy": [],
+      "verified": false,
+      "vs": [
+        {
+          "id": "galio",
+          "rating": 1
+        },
+        {
+          "id": "jayce",
+          "rating": 1
+        },
+        {
+          "id": "rumble",
+          "rating": 1
+        },
+        {
+          "id": "talon",
+          "rating": -1
+        },
+        {
+          "id": "zed",
+          "rating": -1
+        }
+      ]
+    },
+    {
+      "id": "velkoz",
+      "role": "support",
+      "source": "seed",
+      "synergy": [],
+      "verified": false,
+      "vs": [
+        {
+          "id": "alistar",
+          "rating": 1
+        },
+        {
+          "id": "amumu",
+          "rating": 1
+        },
+        {
+          "id": "blitzcrank",
+          "rating": 1
+        },
+        {
+          "id": "pyke",
+          "rating": -1
+        },
+        {
+          "id": "zyra",
+          "rating": -1
+        }
+      ]
+    },
+    {
+      "id": "vex",
+      "role": "mid",
+      "source": "seed",
+      "synergy": [],
+      "verified": false,
+      "vs": [
+        {
+          "id": "galio",
+          "rating": 1
+        },
+        {
+          "id": "jayce",
+          "rating": 1
+        },
+        {
+          "id": "rumble",
+          "rating": 1
+        },
+        {
+          "id": "talon",
+          "rating": -1
+        },
+        {
+          "id": "zed",
+          "rating": -1
+        }
+      ]
+    },
+    {
+      "id": "vi",
+      "role": "jungle",
+      "source": "seed",
+      "synergy": [],
+      "verified": false,
+      "vs": [
+        {
+          "id": "ekko",
+          "rating": 1
+        },
+        {
+          "id": "evelynn",
+          "rating": 1
+        },
+        {
+          "id": "khazix",
+          "rating": 1
+        },
+        {
+          "id": "warwick",
+          "rating": -2
+        },
+        {
+          "id": "xin-zhao",
+          "rating": -2
+        }
+      ]
+    },
+    {
+      "id": "viego",
+      "role": "baron",
+      "source": "seed",
+      "synergy": [],
+      "verified": false,
+      "vs": [
+        {
+          "id": "akali",
+          "rating": 1
+        },
+        {
+          "id": "aurora",
+          "rating": 1
+        },
+        {
+          "id": "nidalee",
+          "rating": 1
+        },
+        {
+          "id": "volibear",
+          "rating": -2
+        },
+        {
+          "id": "warwick",
+          "rating": -2
+        }
+      ]
+    },
+    {
+      "id": "viego",
+      "role": "jungle",
+      "source": "seed",
+      "synergy": [],
+      "verified": false,
+      "vs": [
+        {
+          "id": "ekko",
+          "rating": 1
+        },
+        {
+          "id": "evelynn",
+          "rating": 1
+        },
+        {
+          "id": "khazix",
+          "rating": 1
+        },
+        {
+          "id": "warwick",
+          "rating": -2
+        },
+        {
+          "id": "xin-zhao",
+          "rating": -2
+        }
+      ]
+    },
+    {
+      "id": "viktor",
+      "role": "mid",
+      "source": "seed",
+      "synergy": [],
+      "verified": false,
+      "vs": [
+        {
+          "id": "galio",
+          "rating": 1
+        },
+        {
+          "id": "jayce",
+          "rating": 1
+        },
+        {
+          "id": "rumble",
+          "rating": 1
+        },
+        {
+          "id": "talon",
+          "rating": -1
+        },
+        {
+          "id": "zed",
+          "rating": -1
+        }
+      ]
+    },
+    {
+      "id": "vladimir",
+      "role": "baron",
+      "source": "seed",
+      "synergy": [],
+      "verified": false,
+      "vs": [
+        {
+          "id": "darius",
+          "rating": 2
+        },
+        {
+          "id": "dr-mundo",
+          "rating": 2
+        },
+        {
+          "id": "garen",
+          "rating": 2
+        },
+        {
+          "id": "kayle",
+          "rating": -2
+        },
+        {
+          "id": "teemo",
+          "rating": -2
+        }
+      ]
+    },
+    {
+      "id": "vladimir",
+      "role": "mid",
+      "source": "seed",
+      "synergy": [],
+      "verified": false,
+      "vs": [
+        {
+          "id": "diana",
+          "rating": 1
+        },
+        {
+          "id": "fizz",
+          "rating": 1
+        },
+        {
+          "id": "irelia",
+          "rating": 1
+        },
+        {
+          "id": "teemo",
+          "rating": -2
+        },
+        {
+          "id": "twisted-fate",
+          "rating": -2
+        }
+      ]
+    },
+    {
+      "id": "volibear",
+      "role": "baron",
+      "source": "seed",
+      "synergy": [],
+      "verified": false,
+      "vs": [
+        {
+          "id": "akali",
+          "rating": 2
+        },
+        {
+          "id": "ambessa",
+          "rating": 2
+        },
+        {
+          "id": "camille",
+          "rating": 2
+        },
+        {
+          "id": "kayle",
+          "rating": -2
+        },
+        {
+          "id": "teemo",
+          "rating": -2
+        }
+      ]
+    },
+    {
+      "id": "volibear",
+      "role": "jungle",
+      "source": "seed",
+      "synergy": [],
+      "verified": false,
+      "vs": [
+        {
+          "id": "ambessa",
+          "rating": 2
+        },
+        {
+          "id": "camille",
+          "rating": 2
+        },
+        {
+          "id": "diana",
+          "rating": 2
+        },
+        {
+          "id": "nunu",
+          "rating": -2
+        },
+        {
+          "id": "taliyah",
+          "rating": -2
+        }
+      ]
+    },
+    {
+      "id": "warwick",
+      "role": "baron",
+      "source": "seed",
+      "synergy": [],
+      "verified": false,
+      "vs": [
+        {
+          "id": "akali",
+          "rating": 2
+        },
+        {
+          "id": "ambessa",
+          "rating": 2
+        },
+        {
+          "id": "camille",
+          "rating": 2
+        },
+        {
+          "id": "kayle",
+          "rating": -2
+        },
+        {
+          "id": "teemo",
+          "rating": -2
+        }
+      ]
+    },
+    {
+      "id": "warwick",
+      "role": "jungle",
+      "source": "seed",
+      "synergy": [],
+      "verified": false,
+      "vs": [
+        {
+          "id": "ambessa",
+          "rating": 2
+        },
+        {
+          "id": "camille",
+          "rating": 2
+        },
+        {
+          "id": "diana",
+          "rating": 2
+        },
+        {
+          "id": "nunu",
+          "rating": -2
+        },
+        {
+          "id": "taliyah",
+          "rating": -2
+        }
+      ]
+    },
+    {
+      "id": "xayah",
+      "role": "dragon",
+      "source": "seed",
+      "synergy": [],
+      "verified": false,
+      "vs": [
+        {
+          "id": "ashe",
+          "rating": 1
+        },
+        {
+          "id": "caitlyn",
+          "rating": 1
+        },
+        {
+          "id": "corki",
+          "rating": 1
+        },
+        {
+          "id": "twitch",
+          "rating": -1
+        },
+        {
+          "id": "vayne",
+          "rating": -1
+        }
+      ]
+    },
+    {
+      "id": "xin-zhao",
+      "role": "jungle",
+      "source": "seed",
+      "synergy": [],
+      "verified": false,
+      "vs": [
+        {
+          "id": "ambessa",
+          "rating": 2
+        },
+        {
+          "id": "camille",
+          "rating": 2
+        },
+        {
+          "id": "diana",
+          "rating": 2
+        },
+        {
+          "id": "nunu",
+          "rating": -2
+        },
+        {
+          "id": "taliyah",
+          "rating": -2
+        }
+      ]
+    },
+    {
+      "id": "yasuo",
+      "role": "baron",
+      "source": "seed",
+      "synergy": [],
+      "verified": false,
+      "vs": [
+        {
+          "id": "akali",
+          "rating": 1
+        },
+        {
+          "id": "aurora",
+          "rating": 1
+        },
+        {
+          "id": "nidalee",
+          "rating": 1
+        },
+        {
+          "id": "volibear",
+          "rating": -2
+        },
+        {
+          "id": "warwick",
+          "rating": -2
+        }
+      ]
+    },
+    {
+      "id": "yasuo",
+      "role": "mid",
+      "source": "seed",
+      "synergy": [
+        {
+          "id": "malphite",
+          "rating": 2
+        },
+        {
+          "id": "amumu",
+          "rating": 1
+        }
+      ],
+      "verified": false,
+      "vs": [
+        {
+          "id": "ahri",
+          "rating": 1
+        },
+        {
+          "id": "vex",
+          "rating": -2
+        },
+        {
+          "id": "annie",
+          "rating": -1
+        },
+        {
+          "id": "zed",
           "rating": 0
+        },
+        {
+          "id": "lux",
+          "rating": 1
+        }
+      ]
+    },
+    {
+      "id": "yone",
+      "role": "baron",
+      "source": "seed",
+      "synergy": [],
+      "verified": false,
+      "vs": [
+        {
+          "id": "akali",
+          "rating": 1
+        },
+        {
+          "id": "aurora",
+          "rating": 1
+        },
+        {
+          "id": "nidalee",
+          "rating": 1
+        },
+        {
+          "id": "volibear",
+          "rating": -2
+        },
+        {
+          "id": "warwick",
+          "rating": -2
+        }
+      ]
+    },
+    {
+      "id": "yone",
+      "role": "jungle",
+      "source": "seed",
+      "synergy": [],
+      "verified": false,
+      "vs": [
+        {
+          "id": "ekko",
+          "rating": 1
+        },
+        {
+          "id": "evelynn",
+          "rating": 1
+        },
+        {
+          "id": "khazix",
+          "rating": 1
+        },
+        {
+          "id": "warwick",
+          "rating": -2
+        },
+        {
+          "id": "xin-zhao",
+          "rating": -2
+        }
+      ]
+    },
+    {
+      "id": "yone",
+      "role": "mid",
+      "source": "seed",
+      "synergy": [],
+      "verified": false,
+      "vs": [
+        {
+          "id": "ahri",
+          "rating": 1
+        },
+        {
+          "id": "akali",
+          "rating": 1
+        },
+        {
+          "id": "akshan",
+          "rating": 1
+        },
+        {
+          "id": "rumble",
+          "rating": -1
+        },
+        {
+          "id": "vladimir",
+          "rating": -1
+        }
+      ]
+    },
+    {
+      "id": "yunara",
+      "role": "dragon",
+      "source": "seed",
+      "synergy": [],
+      "verified": false,
+      "vs": [
+        {
+          "id": "ashe",
+          "rating": 1
+        },
+        {
+          "id": "caitlyn",
+          "rating": 1
+        },
+        {
+          "id": "corki",
+          "rating": 1
+        },
+        {
+          "id": "twitch",
+          "rating": -1
+        },
+        {
+          "id": "vayne",
+          "rating": -1
+        }
+      ]
+    },
+    {
+      "id": "yuumi",
+      "role": "support",
+      "source": "seed",
+      "synergy": [],
+      "verified": false,
+      "vs": [
+        {
+          "id": "alistar",
+          "rating": 1
+        },
+        {
+          "id": "amumu",
+          "rating": 1
+        },
+        {
+          "id": "blitzcrank",
+          "rating": 1
+        },
+        {
+          "id": "pyke",
+          "rating": -1
+        },
+        {
+          "id": "zyra",
+          "rating": -1
+        }
+      ]
+    },
+    {
+      "id": "zed",
+      "role": "jungle",
+      "source": "seed",
+      "synergy": [],
+      "verified": false,
+      "vs": [
+        {
+          "id": "ekko",
+          "rating": 1
+        },
+        {
+          "id": "evelynn",
+          "rating": 1
+        },
+        {
+          "id": "fiddlesticks",
+          "rating": 1
+        },
+        {
+          "id": "warwick",
+          "rating": -2
+        },
+        {
+          "id": "xin-zhao",
+          "rating": -2
+        }
+      ]
+    },
+    {
+      "id": "zed",
+      "role": "mid",
+      "source": "seed",
+      "synergy": [],
+      "verified": false,
+      "vs": [
+        {
+          "id": "corki",
+          "rating": 2
+        },
+        {
+          "id": "kayle",
+          "rating": 2
+        },
+        {
+          "id": "teemo",
+          "rating": 2
+        },
+        {
+          "id": "yasuo",
+          "rating": -1
+        },
+        {
+          "id": "yone",
+          "rating": -1
+        }
+      ]
+    },
+    {
+      "id": "zeri",
+      "role": "dragon",
+      "source": "seed",
+      "synergy": [],
+      "verified": false,
+      "vs": [
+        {
+          "id": "ashe",
+          "rating": 1
+        },
+        {
+          "id": "caitlyn",
+          "rating": 1
+        },
+        {
+          "id": "corki",
+          "rating": 1
+        },
+        {
+          "id": "twitch",
+          "rating": -1
+        },
+        {
+          "id": "vayne",
+          "rating": -1
+        }
+      ]
+    },
+    {
+      "id": "ziggs",
+      "role": "mid",
+      "source": "seed",
+      "synergy": [],
+      "verified": false,
+      "vs": [
+        {
+          "id": "galio",
+          "rating": 1
+        },
+        {
+          "id": "jayce",
+          "rating": 1
+        },
+        {
+          "id": "rumble",
+          "rating": 1
+        },
+        {
+          "id": "talon",
+          "rating": -1
+        },
+        {
+          "id": "zed",
+          "rating": -1
+        }
+      ]
+    },
+    {
+      "id": "zilean",
+      "role": "support",
+      "source": "seed",
+      "synergy": [],
+      "verified": false,
+      "vs": [
+        {
+          "id": "alistar",
+          "rating": 1
+        },
+        {
+          "id": "amumu",
+          "rating": 1
+        },
+        {
+          "id": "blitzcrank",
+          "rating": 1
+        },
+        {
+          "id": "pyke",
+          "rating": -1
+        },
+        {
+          "id": "zyra",
+          "rating": -1
+        }
+      ]
+    },
+    {
+      "id": "zoe",
+      "role": "mid",
+      "source": "seed",
+      "synergy": [],
+      "verified": false,
+      "vs": [
+        {
+          "id": "galio",
+          "rating": 1
+        },
+        {
+          "id": "jayce",
+          "rating": 1
+        },
+        {
+          "id": "rumble",
+          "rating": 1
+        },
+        {
+          "id": "talon",
+          "rating": -1
+        },
+        {
+          "id": "zed",
+          "rating": -1
+        }
+      ]
+    },
+    {
+      "id": "zyra",
+      "role": "mid",
+      "source": "seed",
+      "synergy": [],
+      "verified": false,
+      "vs": [
+        {
+          "id": "galio",
+          "rating": 1
+        },
+        {
+          "id": "jayce",
+          "rating": 1
+        },
+        {
+          "id": "rumble",
+          "rating": 1
+        },
+        {
+          "id": "talon",
+          "rating": -1
+        },
+        {
+          "id": "zed",
+          "rating": -1
+        }
+      ]
+    },
+    {
+      "id": "zyra",
+      "role": "support",
+      "source": "seed",
+      "synergy": [],
+      "verified": false,
+      "vs": [
+        {
+          "id": "alistar",
+          "rating": 1
+        },
+        {
+          "id": "amumu",
+          "rating": 1
+        },
+        {
+          "id": "blitzcrank",
+          "rating": 1
+        },
+        {
+          "id": "pyke",
+          "rating": -1
+        },
+        {
+          "id": "zilean",
+          "rating": -1
         }
       ]
     }

@@ -3,16 +3,62 @@
   "role": "mid",
   "tiers": {
     "A": [
-      "lux"
+      "lux",
+      "akali",
+      "katarina",
+      "diana",
+      "yone",
+      "aurora"
     ],
-    "B": [],
-    "C": [],
+    "B": [
+      "akshan",
+      "annie",
+      "aurelion-sol",
+      "brand",
+      "corki",
+      "ekko",
+      "fizz",
+      "galio",
+      "heimerdinger",
+      "hwei",
+      "irelia",
+      "jayce",
+      "karma",
+      "kassadin",
+      "kennen",
+      "lissandra",
+      "mel",
+      "morgana",
+      "rumble",
+      "ryze",
+      "seraphine",
+      "swain",
+      "sylas",
+      "taliyah",
+      "talon",
+      "twisted-fate",
+      "veigar",
+      "velkoz",
+      "viktor",
+      "vladimir",
+      "zed",
+      "ziggs",
+      "zyra"
+    ],
+    "C": [
+      "teemo",
+      "kayle"
+    ],
     "D": [],
     "S": [
-      "yasuo"
+      "syndra",
+      "zoe",
+      "orianna",
+      "vex"
     ],
     "S+": [
-      "ahri"
+      "ahri",
+      "yasuo"
     ]
   }
 }

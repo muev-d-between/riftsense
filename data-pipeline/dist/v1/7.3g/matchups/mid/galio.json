@@ -1,0 +1,28 @@
+{
+  "id": "galio",
+  "patch": "7.3g",
+  "role": "mid",
+  "synergy": [],
+  "vs": [
+    {
+      "id": "diana",
+      "rating": 1
+    },
+    {
+      "id": "fizz",
+      "rating": 1
+    },
+    {
+      "id": "irelia",
+      "rating": 1
+    },
+    {
+      "id": "teemo",
+      "rating": -2
+    },
+    {
+      "id": "twisted-fate",
+      "rating": -2
+    }
+  ]
+}

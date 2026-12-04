@@ -1,0 +1,28 @@
+{
+  "id": "akshan",
+  "patch": "7.3g",
+  "role": "mid",
+  "synergy": [],
+  "vs": [
+    {
+      "id": "corki",
+      "rating": 2
+    },
+    {
+      "id": "kayle",
+      "rating": 2
+    },
+    {
+      "id": "teemo",
+      "rating": 2
+    },
+    {
+      "id": "yone",
+      "rating": -1
+    },
+    {
+      "id": "zed",
+      "rating": -1
+    }
+  ]
+}

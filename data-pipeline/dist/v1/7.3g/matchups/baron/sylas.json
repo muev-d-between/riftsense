@@ -1,0 +1,28 @@
+{
+  "id": "sylas",
+  "patch": "7.3g",
+  "role": "baron",
+  "synergy": [],
+  "vs": [
+    {
+      "id": "kayle",
+      "rating": 2
+    },
+    {
+      "id": "teemo",
+      "rating": 2
+    },
+    {
+      "id": "chogath",
+      "rating": 1
+    },
+    {
+      "id": "yasuo",
+      "rating": -1
+    },
+    {
+      "id": "yone",
+      "rating": -1
+    }
+  ]
+}

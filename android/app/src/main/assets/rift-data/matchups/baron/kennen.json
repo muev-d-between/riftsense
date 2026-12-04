@@ -1,0 +1,28 @@
+{
+  "id": "kennen",
+  "patch": "7.3g",
+  "role": "baron",
+  "synergy": [],
+  "vs": [
+    {
+      "id": "darius",
+      "rating": 2
+    },
+    {
+      "id": "dr-mundo",
+      "rating": 2
+    },
+    {
+      "id": "garen",
+      "rating": 2
+    },
+    {
+      "id": "nidalee",
+      "rating": -1
+    },
+    {
+      "id": "sylas",
+      "rating": -1
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "id": "rammus",
+  "patch": "7.3g",
+  "role": "jungle",
+  "synergy": [],
+  "vs": [
+    {
+      "id": "ambessa",
+      "rating": 1
+    },
+    {
+      "id": "camille",
+      "rating": 1
+    },
+    {
+      "id": "diana",
+      "rating": 1
+    },
+    {
+      "id": "nunu",
+      "rating": -1
+    },
+    {
+      "id": "taliyah",
+      "rating": -1
+    }
+  ]
+}

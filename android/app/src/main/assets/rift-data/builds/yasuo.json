@@ -1,28 +1,28 @@
 {
   "id": "yasuo",
   "items": {
-    "boots": "gluttonous-greaves",
+    "boots": "plated-steelcaps",
     "core": [
       "immortal-shieldbow",
-      "infinity-edge",
-      "bloodthirster"
+      "black-cleaver",
+      "deaths-dance"
     ],
     "enchant": "",
     "situational": [
-      "deaths-dance",
-      "guardian-angel",
-      "wits-end"
+      "thornmail",
+      "spirit-visage",
+      "guardian-angel"
     ]
   },
   "patch": "7.3g",
-  "role": "mid",
+  "role": "baron",
   "runes": {
-    "keystone": "lethal-tempo",
+    "keystone": "conqueror",
     "secondary": [
+      "brutal",
       "triumph",
       "legend-alacrity",
-      "last-stand",
-      "bone-plating"
+      "last-stand"
     ]
   },
   "skillOrder": {
@@ -40,7 +40,7 @@
   "source": "seed",
   "spells": [
     "flash",
-    "exhaust"
+    "teleport"
   ],
   "verified": false
 }

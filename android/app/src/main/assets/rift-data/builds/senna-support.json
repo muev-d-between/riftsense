@@ -1,0 +1,46 @@
+{
+  "id": "senna",
+  "items": {
+    "boots": "ionian-boots-of-lucidity",
+    "core": [
+      "black-cleaver",
+      "youmuus-ghostblade",
+      "edge-of-night"
+    ],
+    "enchant": "",
+    "situational": [
+      "mortal-reminder",
+      "guardian-angel",
+      "serpents-fang"
+    ]
+  },
+  "patch": "7.3g",
+  "role": "support",
+  "runes": {
+    "keystone": "fleet-footwork",
+    "secondary": [
+      "brutal",
+      "triumph",
+      "legend-alacrity",
+      "coup-de-grace"
+    ]
+  },
+  "skillOrder": {
+    "first3": [
+      "Q",
+      "W",
+      "E"
+    ],
+    "max": [
+      "Q",
+      "W",
+      "E"
+    ]
+  },
+  "source": "seed",
+  "spells": [
+    "flash",
+    "exhaust"
+  ],
+  "verified": false
+}

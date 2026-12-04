@@ -1,0 +1,28 @@
+{
+  "id": "camille",
+  "patch": "7.3g",
+  "role": "jungle",
+  "synergy": [],
+  "vs": [
+    {
+      "id": "ekko",
+      "rating": 1
+    },
+    {
+      "id": "evelynn",
+      "rating": 1
+    },
+    {
+      "id": "khazix",
+      "rating": 1
+    },
+    {
+      "id": "warwick",
+      "rating": -2
+    },
+    {
+      "id": "xin-zhao",
+      "rating": -2
+    }
+  ]
+}

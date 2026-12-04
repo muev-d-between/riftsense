@@ -3,14 +3,68 @@
   "role": "jungle",
   "tiers": {
     "A": [
-      "amumu"
+      "amumu",
+      "jarvan-iv",
+      "viego",
+      "xin-zhao",
+      "lillia"
     ],
-    "B": [],
-    "C": [],
+    "B": [
+      "aatrox",
+      "ambessa",
+      "camille",
+      "chogath",
+      "darius",
+      "dr-mundo",
+      "ekko",
+      "evelynn",
+      "fiddlesticks",
+      "fizz",
+      "gragas",
+      "graves",
+      "gwen",
+      "jax",
+      "khazix",
+      "kindred",
+      "maokai",
+      "master-yi",
+      "monkey-king",
+      "morgana",
+      "nautilus",
+      "nidalee",
+      "nilah",
+      "nocturne",
+      "olaf",
+      "pantheon",
+      "poppy",
+      "rek-sai",
+      "rengar",
+      "riven",
+      "shen",
+      "shyvana",
+      "skarner",
+      "sylas",
+      "taliyah",
+      "talon",
+      "tryndamere",
+      "volibear",
+      "warwick",
+      "yone",
+      "zed"
+    ],
+    "C": [
+      "nunu",
+      "rammus"
+    ],
     "D": [],
     "S": [
-      "lee-sin"
+      "hecarim",
+      "kayn",
+      "diana"
     ],
-    "S+": []
+    "S+": [
+      "lee-sin",
+      "vi"
+    ]
   }
 }

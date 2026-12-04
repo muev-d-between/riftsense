@@ -16,6 +16,19 @@
         "jungle"
       ],
       "source": "seed",
+      "tags": {
+        "cc": 1,
+        "damage": "AD",
+        "engage": 1,
+        "frontline": 2,
+        "healing": 2,
+        "mobility": 1,
+        "peel": 0,
+        "range": "melee",
+        "scaling": "mid",
+        "tankiness": 2,
+        "waveclear": 1
+      },
       "verified": false
     },
     {
@@ -65,6 +78,19 @@
         "mid"
       ],
       "source": "seed",
+      "tags": {
+        "cc": 1,
+        "damage": "AP",
+        "engage": 0,
+        "frontline": 0,
+        "healing": 0,
+        "mobility": 3,
+        "peel": 0,
+        "range": "melee",
+        "scaling": "mid",
+        "tankiness": 0,
+        "waveclear": 1
+      },
       "verified": false
     },
     {
@@ -83,6 +109,19 @@
         "mid"
       ],
       "source": "seed",
+      "tags": {
+        "cc": 1,
+        "damage": "AD",
+        "engage": 0,
+        "frontline": 0,
+        "healing": 0,
+        "mobility": 3,
+        "peel": 0,
+        "range": "melee",
+        "scaling": "late",
+        "tankiness": 0,
+        "waveclear": 2
+      },
       "verified": false
     },
     {
@@ -101,6 +140,19 @@
         "support"
       ],
       "source": "seed",
+      "tags": {
+        "cc": 3,
+        "damage": "AD",
+        "engage": 3,
+        "frontline": 3,
+        "healing": 2,
+        "mobility": 0,
+        "peel": 2,
+        "range": "melee",
+        "scaling": "early",
+        "tankiness": 3,
+        "waveclear": 1
+      },
       "verified": false
     },
     {
@@ -120,6 +172,19 @@
         "jungle"
       ],
       "source": "seed",
+      "tags": {
+        "cc": 1,
+        "damage": "AD",
+        "engage": 1,
+        "frontline": 2,
+        "healing": 1,
+        "mobility": 3,
+        "peel": 0,
+        "range": "melee",
+        "scaling": "mid",
+        "tankiness": 2,
+        "waveclear": 1
+      },
       "verified": false
     },
     {
@@ -170,6 +235,19 @@
         "mid"
       ],
       "source": "seed",
+      "tags": {
+        "cc": 3,
+        "damage": "AP",
+        "engage": 1,
+        "frontline": 1,
+        "healing": 1,
+        "mobility": 0,
+        "peel": 2,
+        "range": "ranged",
+        "scaling": "late",
+        "tankiness": 1,
+        "waveclear": 3
+      },
       "verified": false
     },
     {
@@ -188,6 +266,19 @@
         "dragon"
       ],
       "source": "seed",
+      "tags": {
+        "cc": 3,
+        "damage": "AD",
+        "engage": 1,
+        "frontline": 1,
+        "healing": 1,
+        "mobility": 2,
+        "peel": 2,
+        "range": "ranged",
+        "scaling": "late",
+        "tankiness": 1,
+        "waveclear": 2
+      },
       "verified": false
     },
     {
@@ -208,6 +299,19 @@
         "mid"
       ],
       "source": "seed",
+      "tags": {
+        "cc": 1,
+        "damage": "AP",
+        "engage": 0,
+        "frontline": 0,
+        "healing": 0,
+        "mobility": 0,
+        "peel": 0,
+        "range": "ranged",
+        "scaling": "late",
+        "tankiness": 0,
+        "waveclear": 3
+      },
       "verified": false
     },
     {
@@ -227,6 +331,19 @@
         "mid"
       ],
       "source": "seed",
+      "tags": {
+        "cc": 1,
+        "damage": "AP",
+        "engage": 0,
+        "frontline": 0,
+        "healing": 0,
+        "mobility": 3,
+        "peel": 0,
+        "range": "melee",
+        "scaling": "late",
+        "tankiness": 0,
+        "waveclear": 3
+      },
       "verified": false
     },
     {
@@ -245,6 +362,19 @@
         "support"
       ],
       "source": "seed",
+      "tags": {
+        "cc": 2,
+        "damage": "AP",
+        "engage": 1,
+        "frontline": 1,
+        "healing": 2,
+        "mobility": 0,
+        "peel": 2,
+        "range": "ranged",
+        "scaling": "late",
+        "tankiness": 1,
+        "waveclear": 3
+      },
       "verified": false
     },
     {
@@ -263,6 +393,19 @@
         "support"
       ],
       "source": "seed",
+      "tags": {
+        "cc": 2,
+        "damage": "AD",
+        "engage": 2,
+        "frontline": 3,
+        "healing": 1,
+        "mobility": 0,
+        "peel": 2,
+        "range": "melee",
+        "scaling": "early",
+        "tankiness": 3,
+        "waveclear": 1
+      },
       "verified": false
     },
     {
@@ -282,6 +425,19 @@
         "support"
       ],
       "source": "seed",
+      "tags": {
+        "cc": 2,
+        "damage": "AP",
+        "engage": 1,
+        "frontline": 1,
+        "healing": 1,
+        "mobility": 0,
+        "peel": 2,
+        "range": "ranged",
+        "scaling": "late",
+        "tankiness": 1,
+        "waveclear": 3
+      },
       "verified": false
     },
     {
@@ -300,6 +456,19 @@
         "support"
       ],
       "source": "seed",
+      "tags": {
+        "cc": 3,
+        "damage": "AD",
+        "engage": 3,
+        "frontline": 3,
+        "healing": 2,
+        "mobility": 0,
+        "peel": 2,
+        "range": "melee",
+        "scaling": "early",
+        "tankiness": 3,
+        "waveclear": 1
+      },
       "verified": false
     },
     {
@@ -317,6 +486,19 @@
         "dragon"
       ],
       "source": "seed",
+      "tags": {
+        "cc": 1,
+        "damage": "AD",
+        "engage": 0,
+        "frontline": 0,
+        "healing": 0,
+        "mobility": 2,
+        "peel": 0,
+        "range": "ranged",
+        "scaling": "late",
+        "tankiness": 0,
+        "waveclear": 2
+      },
       "verified": false
     },
     {
@@ -336,6 +518,19 @@
         "jungle"
       ],
       "source": "seed",
+      "tags": {
+        "cc": 1,
+        "damage": "AD",
+        "engage": 1,
+        "frontline": 2,
+        "healing": 1,
+        "mobility": 3,
+        "peel": 0,
+        "range": "melee",
+        "scaling": "mid",
+        "tankiness": 2,
+        "waveclear": 1
+      },
       "verified": false
     },
     {
@@ -356,6 +551,19 @@
         "jungle"
       ],
       "source": "seed",
+      "tags": {
+        "cc": 2,
+        "damage": "AD",
+        "engage": 2,
+        "frontline": 3,
+        "healing": 0,
+        "mobility": 0,
+        "peel": 1,
+        "range": "melee",
+        "scaling": "late",
+        "tankiness": 3,
+        "waveclear": 3
+      },
       "verified": false
     },
     {
@@ -375,6 +583,19 @@
         "dragon"
       ],
       "source": "seed",
+      "tags": {
+        "cc": 1,
+        "damage": "AD",
+        "engage": 0,
+        "frontline": 0,
+        "healing": 0,
+        "mobility": 2,
+        "peel": 0,
+        "range": "ranged",
+        "scaling": "late",
+        "tankiness": 0,
+        "waveclear": 3
+      },
       "verified": false
     },
     {
@@ -394,6 +615,19 @@
         "jungle"
       ],
       "source": "seed",
+      "tags": {
+        "cc": 2,
+        "damage": "AD",
+        "engage": 2,
+        "frontline": 3,
+        "healing": 1,
+        "mobility": 1,
+        "peel": 1,
+        "range": "melee",
+        "scaling": "mid",
+        "tankiness": 3,
+        "waveclear": 1
+      },
       "verified": false
     },
     {
@@ -413,6 +647,19 @@
         "mid"
       ],
       "source": "seed",
+      "tags": {
+        "cc": 1,
+        "damage": "AP",
+        "engage": 1,
+        "frontline": 2,
+        "healing": 1,
+        "mobility": 3,
+        "peel": 0,
+        "range": "melee",
+        "scaling": "mid",
+        "tankiness": 2,
+        "waveclear": 1
+      },
       "verified": false
     },
     {
@@ -435,6 +682,19 @@
         "jungle"
       ],
       "source": "seed",
+      "tags": {
+        "cc": 2,
+        "damage": "AD",
+        "engage": 2,
+        "frontline": 3,
+        "healing": 2,
+        "mobility": 1,
+        "peel": 1,
+        "range": "melee",
+        "scaling": "mid",
+        "tankiness": 3,
+        "waveclear": 1
+      },
       "verified": false
     },
     {
@@ -452,6 +712,19 @@
         "dragon"
       ],
       "source": "seed",
+      "tags": {
+        "cc": 1,
+        "damage": "AD",
+        "engage": 0,
+        "frontline": 0,
+        "healing": 0,
+        "mobility": 2,
+        "peel": 0,
+        "range": "ranged",
+        "scaling": "late",
+        "tankiness": 0,
+        "waveclear": 2
+      },
       "verified": false
     },
     {
@@ -471,6 +744,19 @@
         "mid"
       ],
       "source": "seed",
+      "tags": {
+        "cc": 1,
+        "damage": "AP",
+        "engage": 0,
+        "frontline": 0,
+        "healing": 0,
+        "mobility": 3,
+        "peel": 0,
+        "range": "melee",
+        "scaling": "late",
+        "tankiness": 0,
+        "waveclear": 3
+      },
       "verified": false
     },
     {
@@ -489,6 +775,19 @@
         "jungle"
       ],
       "source": "seed",
+      "tags": {
+        "cc": 1,
+        "damage": "AP",
+        "engage": 0,
+        "frontline": 0,
+        "healing": 0,
+        "mobility": 3,
+        "peel": 0,
+        "range": "melee",
+        "scaling": "late",
+        "tankiness": 0,
+        "waveclear": 3
+      },
       "verified": false
     },
     {
@@ -507,6 +806,19 @@
         "dragon"
       ],
       "source": "seed",
+      "tags": {
+        "cc": 1,
+        "damage": "AD",
+        "engage": 0,
+        "frontline": 0,
+        "healing": 0,
+        "mobility": 2,
+        "peel": 0,
+        "range": "ranged",
+        "scaling": "late",
+        "tankiness": 0,
+        "waveclear": 3
+      },
       "verified": false
     },
     {
@@ -525,6 +837,19 @@
         "jungle"
       ],
       "source": "seed",
+      "tags": {
+        "cc": 2,
+        "damage": "AP",
+        "engage": 1,
+        "frontline": 1,
+        "healing": 1,
+        "mobility": 0,
+        "peel": 2,
+        "range": "melee",
+        "scaling": "late",
+        "tankiness": 1,
+        "waveclear": 3
+      },
       "verified": false
     },
     {
@@ -543,6 +868,19 @@
         "baron"
       ],
       "source": "seed",
+      "tags": {
+        "cc": 1,
+        "damage": "AD",
+        "engage": 1,
+        "frontline": 2,
+        "healing": 1,
+        "mobility": 3,
+        "peel": 0,
+        "range": "melee",
+        "scaling": "mid",
+        "tankiness": 2,
+        "waveclear": 1
+      },
       "verified": false
     },
     {
@@ -562,6 +900,19 @@
         "mid"
       ],
       "source": "seed",
+      "tags": {
+        "cc": 1,
+        "damage": "AP",
+        "engage": 1,
+        "frontline": 2,
+        "healing": 1,
+        "mobility": 3,
+        "peel": 0,
+        "range": "melee",
+        "scaling": "mid",
+        "tankiness": 2,
+        "waveclear": 1
+      },
       "verified": false
     },
     {
@@ -581,6 +932,19 @@
         "support"
       ],
       "source": "seed",
+      "tags": {
+        "cc": 2,
+        "damage": "AP",
+        "engage": 2,
+        "frontline": 3,
+        "healing": 0,
+        "mobility": 0,
+        "peel": 1,
+        "range": "ranged",
+        "scaling": "late",
+        "tankiness": 3,
+        "waveclear": 3
+      },
       "verified": false
     },
     {
@@ -630,6 +994,19 @@
         "baron"
       ],
       "source": "seed",
+      "tags": {
+        "cc": 2,
+        "damage": "AD",
+        "engage": 2,
+        "frontline": 3,
+        "healing": 1,
+        "mobility": 1,
+        "peel": 1,
+        "range": "melee",
+        "scaling": "mid",
+        "tankiness": 3,
+        "waveclear": 1
+      },
       "verified": false
     },
     {
@@ -649,6 +1026,19 @@
         "jungle"
       ],
       "source": "seed",
+      "tags": {
+        "cc": 1,
+        "damage": "AP",
+        "engage": 1,
+        "frontline": 2,
+        "healing": 1,
+        "mobility": 1,
+        "peel": 0,
+        "range": "melee",
+        "scaling": "late",
+        "tankiness": 2,
+        "waveclear": 3
+      },
       "verified": false
     },
     {
@@ -666,6 +1056,19 @@
         "jungle"
       ],
       "source": "seed",
+      "tags": {
+        "cc": 1,
+        "damage": "AD",
+        "engage": 0,
+        "frontline": 0,
+        "healing": 0,
+        "mobility": 2,
+        "peel": 0,
+        "range": "ranged",
+        "scaling": "late",
+        "tankiness": 0,
+        "waveclear": 2
+      },
       "verified": false
     },
     {
@@ -684,6 +1087,19 @@
         "jungle"
       ],
       "source": "seed",
+      "tags": {
+        "cc": 1,
+        "damage": "AP",
+        "engage": 1,
+        "frontline": 2,
+        "healing": 2,
+        "mobility": 1,
+        "peel": 0,
+        "range": "melee",
+        "scaling": "mid",
+        "tankiness": 2,
+        "waveclear": 1
+      },
       "verified": false
     },
     {
@@ -702,6 +1118,19 @@
         "jungle"
       ],
       "source": "seed",
+      "tags": {
+        "cc": 2,
+        "damage": "AD",
+        "engage": 2,
+        "frontline": 3,
+        "healing": 1,
+        "mobility": 1,
+        "peel": 1,
+        "range": "melee",
+        "scaling": "mid",
+        "tankiness": 3,
+        "waveclear": 1
+      },
       "verified": false
     },
     {
@@ -720,6 +1149,19 @@
         "mid"
       ],
       "source": "seed",
+      "tags": {
+        "cc": 2,
+        "damage": "AP",
+        "engage": 1,
+        "frontline": 1,
+        "healing": 1,
+        "mobility": 0,
+        "peel": 2,
+        "range": "ranged",
+        "scaling": "late",
+        "tankiness": 1,
+        "waveclear": 3
+      },
       "verified": false
     },
     {
@@ -739,6 +1181,19 @@
         "support"
       ],
       "source": "seed",
+      "tags": {
+        "cc": 2,
+        "damage": "AP",
+        "engage": 1,
+        "frontline": 1,
+        "healing": 1,
+        "mobility": 0,
+        "peel": 2,
+        "range": "ranged",
+        "scaling": "late",
+        "tankiness": 1,
+        "waveclear": 3
+      },
       "verified": false
     },
     {
@@ -758,6 +1213,19 @@
         "mid"
       ],
       "source": "seed",
+      "tags": {
+        "cc": 1,
+        "damage": "AD",
+        "engage": 1,
+        "frontline": 2,
+        "healing": 1,
+        "mobility": 3,
+        "peel": 0,
+        "range": "melee",
+        "scaling": "mid",
+        "tankiness": 2,
+        "waveclear": 1
+      },
       "verified": false
     },
     {
@@ -776,6 +1244,19 @@
         "support"
       ],
       "source": "seed",
+      "tags": {
+        "cc": 3,
+        "damage": "AP",
+        "engage": 1,
+        "frontline": 1,
+        "healing": 2,
+        "mobility": 0,
+        "peel": 2,
+        "range": "ranged",
+        "scaling": "late",
+        "tankiness": 1,
+        "waveclear": 3
+      },
       "verified": false
     },
     {
@@ -799,6 +1280,19 @@
         "jungle"
       ],
       "source": "seed",
+      "tags": {
+        "cc": 2,
+        "damage": "AD",
+        "engage": 2,
+        "frontline": 3,
+        "healing": 1,
+        "mobility": 1,
+        "peel": 1,
+        "range": "melee",
+        "scaling": "mid",
+        "tankiness": 3,
+        "waveclear": 1
+      },
       "verified": false
     },
     {
@@ -817,6 +1311,19 @@
         "jungle"
       ],
       "source": "seed",
+      "tags": {
+        "cc": 1,
+        "damage": "AD",
+        "engage": 1,
+        "frontline": 2,
+        "healing": 1,
+        "mobility": 1,
+        "peel": 0,
+        "range": "melee",
+        "scaling": "mid",
+        "tankiness": 2,
+        "waveclear": 1
+      },
       "verified": false
     },
     {
@@ -836,6 +1343,19 @@
         "mid"
       ],
       "source": "seed",
+      "tags": {
+        "cc": 1,
+        "damage": "AD",
+        "engage": 1,
+        "frontline": 2,
+        "healing": 1,
+        "mobility": 2,
+        "peel": 0,
+        "range": "ranged",
+        "scaling": "late",
+        "tankiness": 2,
+        "waveclear": 2
+      },
       "verified": false
     },
     {
@@ -854,6 +1374,19 @@
         "dragon"
       ],
       "source": "seed",
+      "tags": {
+        "cc": 1,
+        "damage": "AD",
+        "engage": 0,
+        "frontline": 0,
+        "healing": 0,
+        "mobility": 2,
+        "peel": 0,
+        "range": "ranged",
+        "scaling": "late",
+        "tankiness": 0,
+        "waveclear": 3
+      },
       "verified": false
     },
     {
@@ -904,6 +1437,19 @@
         "baron"
       ],
       "source": "seed",
+      "tags": {
+        "cc": 2,
+        "damage": "AD",
+        "engage": 2,
+        "frontline": 3,
+        "healing": 1,
+        "mobility": 1,
+        "peel": 1,
+        "range": "melee",
+        "scaling": "mid",
+        "tankiness": 3,
+        "waveclear": 1
+      },
       "verified": false
     },
     {
@@ -923,6 +1469,19 @@
         "dragon"
       ],
       "source": "seed",
+      "tags": {
+        "cc": 1,
+        "damage": "AD",
+        "engage": 0,
+        "frontline": 0,
+        "healing": 0,
+        "mobility": 2,
+        "peel": 0,
+        "range": "ranged",
+        "scaling": "late",
+        "tankiness": 0,
+        "waveclear": 3
+      },
       "verified": false
     },
     {
@@ -940,6 +1499,19 @@
         "dragon"
       ],
       "source": "seed",
+      "tags": {
+        "cc": 1,
+        "damage": "AD",
+        "engage": 0,
+        "frontline": 0,
+        "healing": 0,
+        "mobility": 2,
+        "peel": 0,
+        "range": "ranged",
+        "scaling": "late",
+        "tankiness": 0,
+        "waveclear": 2
+      },
       "verified": false
     },
     {
@@ -959,6 +1531,19 @@
         "support"
       ],
       "source": "seed",
+      "tags": {
+        "cc": 2,
+        "damage": "AP",
+        "engage": 1,
+        "frontline": 1,
+        "healing": 2,
+        "mobility": 0,
+        "peel": 2,
+        "range": "ranged",
+        "scaling": "late",
+        "tankiness": 1,
+        "waveclear": 3
+      },
       "verified": false
     },
     {
@@ -977,6 +1562,19 @@
         "mid"
       ],
       "source": "seed",
+      "tags": {
+        "cc": 1,
+        "damage": "AP",
+        "engage": 0,
+        "frontline": 0,
+        "healing": 0,
+        "mobility": 3,
+        "peel": 0,
+        "range": "melee",
+        "scaling": "late",
+        "tankiness": 0,
+        "waveclear": 3
+      },
       "verified": false
     },
     {
@@ -995,6 +1593,19 @@
         "mid"
       ],
       "source": "seed",
+      "tags": {
+        "cc": 1,
+        "damage": "AP",
+        "engage": 0,
+        "frontline": 0,
+        "healing": 0,
+        "mobility": 3,
+        "peel": 0,
+        "range": "melee",
+        "scaling": "late",
+        "tankiness": 0,
+        "waveclear": 3
+      },
       "verified": false
     },
     {
@@ -1014,6 +1625,19 @@
         "mid"
       ],
       "source": "seed",
+      "tags": {
+        "cc": 1,
+        "damage": "AP",
+        "engage": 0,
+        "frontline": 0,
+        "healing": 0,
+        "mobility": 2,
+        "peel": 0,
+        "range": "ranged",
+        "scaling": "late",
+        "tankiness": 0,
+        "waveclear": 3
+      },
       "verified": false
     },
     {
@@ -1032,6 +1656,19 @@
         "jungle"
       ],
       "source": "seed",
+      "tags": {
+        "cc": 1,
+        "damage": "AD",
+        "engage": 1,
+        "frontline": 2,
+        "healing": 1,
+        "mobility": 3,
+        "peel": 0,
+        "range": "melee",
+        "scaling": "mid",
+        "tankiness": 2,
+        "waveclear": 1
+      },
       "verified": false
     },
     {
@@ -1050,6 +1687,19 @@
         "mid"
       ],
       "source": "seed",
+      "tags": {
+        "cc": 1,
+        "damage": "AD",
+        "engage": 0,
+        "frontline": 0,
+        "healing": 0,
+        "mobility": 0,
+        "peel": 0,
+        "range": "melee",
+        "scaling": "late",
+        "tankiness": 0,
+        "waveclear": 3
+      },
       "verified": false
     },
     {
@@ -1068,6 +1718,19 @@
         "jungle"
       ],
       "source": "seed",
+      "tags": {
+        "cc": 1,
+        "damage": "AD",
+        "engage": 0,
+        "frontline": 0,
+        "healing": 0,
+        "mobility": 3,
+        "peel": 0,
+        "range": "melee",
+        "scaling": "mid",
+        "tankiness": 0,
+        "waveclear": 1
+      },
       "verified": false
     },
     {
@@ -1085,6 +1748,19 @@
         "jungle"
       ],
       "source": "seed",
+      "tags": {
+        "cc": 1,
+        "damage": "AD",
+        "engage": 0,
+        "frontline": 0,
+        "healing": 0,
+        "mobility": 2,
+        "peel": 0,
+        "range": "ranged",
+        "scaling": "late",
+        "tankiness": 0,
+        "waveclear": 2
+      },
       "verified": false
     },
     {
@@ -1105,6 +1781,19 @@
         "dragon"
       ],
       "source": "seed",
+      "tags": {
+        "cc": 1,
+        "damage": "AD",
+        "engage": 0,
+        "frontline": 0,
+        "healing": 0,
+        "mobility": 2,
+        "peel": 0,
+        "range": "ranged",
+        "scaling": "late",
+        "tankiness": 0,
+        "waveclear": 3
+      },
       "verified": false
     },
     {
@@ -1156,6 +1845,19 @@
         "support"
       ],
       "source": "seed",
+      "tags": {
+        "cc": 3,
+        "damage": "AD",
+        "engage": 3,
+        "frontline": 3,
+        "healing": 1,
+        "mobility": 0,
+        "peel": 2,
+        "range": "melee",
+        "scaling": "early",
+        "tankiness": 3,
+        "waveclear": 1
+      },
       "verified": false
     },
     {
@@ -1174,6 +1876,19 @@
         "jungle"
       ],
       "source": "seed",
+      "tags": {
+        "cc": 1,
+        "damage": "AP",
+        "engage": 1,
+        "frontline": 2,
+        "healing": 1,
+        "mobility": 1,
+        "peel": 0,
+        "range": "ranged",
+        "scaling": "late",
+        "tankiness": 2,
+        "waveclear": 3
+      },
       "verified": false
     },
     {
@@ -1191,6 +1906,19 @@
         "mid"
       ],
       "source": "seed",
+      "tags": {
+        "cc": 1,
+        "damage": "AP",
+        "engage": 0,
+        "frontline": 0,
+        "healing": 0,
+        "mobility": 0,
+        "peel": 0,
+        "range": "ranged",
+        "scaling": "late",
+        "tankiness": 0,
+        "waveclear": 3
+      },
       "verified": false
     },
     {
@@ -1209,6 +1937,19 @@
         "dragon"
       ],
       "source": "seed",
+      "tags": {
+        "cc": 1,
+        "damage": "AD",
+        "engage": 0,
+        "frontline": 0,
+        "healing": 0,
+        "mobility": 3,
+        "peel": 0,
+        "range": "ranged",
+        "scaling": "late",
+        "tankiness": 0,
+        "waveclear": 2
+      },
       "verified": false
     },
     {
@@ -1227,6 +1968,19 @@
         "support"
       ],
       "source": "seed",
+      "tags": {
+        "cc": 3,
+        "damage": "AP",
+        "engage": 1,
+        "frontline": 1,
+        "healing": 2,
+        "mobility": 0,
+        "peel": 2,
+        "range": "ranged",
+        "scaling": "late",
+        "tankiness": 1,
+        "waveclear": 3
+      },
       "verified": false
     },
     {
@@ -1278,6 +2032,19 @@
         "support"
       ],
       "source": "seed",
+      "tags": {
+        "cc": 3,
+        "damage": "AD",
+        "engage": 3,
+        "frontline": 3,
+        "healing": 0,
+        "mobility": 0,
+        "peel": 1,
+        "range": "melee",
+        "scaling": "late",
+        "tankiness": 3,
+        "waveclear": 3
+      },
       "verified": false
     },
     {
@@ -1298,6 +2065,19 @@
         "support"
       ],
       "source": "seed",
+      "tags": {
+        "cc": 3,
+        "damage": "AD",
+        "engage": 3,
+        "frontline": 3,
+        "healing": 1,
+        "mobility": 0,
+        "peel": 2,
+        "range": "melee",
+        "scaling": "early",
+        "tankiness": 3,
+        "waveclear": 1
+      },
       "verified": false
     },
     {
@@ -1318,6 +2098,19 @@
         "jungle"
       ],
       "source": "seed",
+      "tags": {
+        "cc": 1,
+        "damage": "AD",
+        "engage": 1,
+        "frontline": 2,
+        "healing": 1,
+        "mobility": 3,
+        "peel": 0,
+        "range": "melee",
+        "scaling": "mid",
+        "tankiness": 2,
+        "waveclear": 1
+      },
       "verified": false
     },
     {
@@ -1336,6 +2129,19 @@
         "mid"
       ],
       "source": "seed",
+      "tags": {
+        "cc": 2,
+        "damage": "AP",
+        "engage": 1,
+        "frontline": 1,
+        "healing": 1,
+        "mobility": 0,
+        "peel": 2,
+        "range": "ranged",
+        "scaling": "late",
+        "tankiness": 1,
+        "waveclear": 3
+      },
       "verified": false
     },
     {
@@ -1354,6 +2160,19 @@
         "support"
       ],
       "source": "seed",
+      "tags": {
+        "cc": 2,
+        "damage": "AP",
+        "engage": 1,
+        "frontline": 1,
+        "healing": 2,
+        "mobility": 0,
+        "peel": 2,
+        "range": "ranged",
+        "scaling": "late",
+        "tankiness": 1,
+        "waveclear": 3
+      },
       "verified": false
     },
     {
@@ -1375,6 +2194,19 @@
         "dragon"
       ],
       "source": "seed",
+      "tags": {
+        "cc": 1,
+        "damage": "AD",
+        "engage": 0,
+        "frontline": 0,
+        "healing": 0,
+        "mobility": 2,
+        "peel": 0,
+        "range": "ranged",
+        "scaling": "late",
+        "tankiness": 0,
+        "waveclear": 3
+      },
       "verified": false
     },
     {
@@ -1397,6 +2229,19 @@
         "jungle"
       ],
       "source": "seed",
+      "tags": {
+        "cc": 2,
+        "damage": "AD",
+        "engage": 2,
+        "frontline": 3,
+        "healing": 1,
+        "mobility": 1,
+        "peel": 1,
+        "range": "melee",
+        "scaling": "mid",
+        "tankiness": 3,
+        "waveclear": 1
+      },
       "verified": false
     },
     {
@@ -1415,6 +2260,19 @@
         "baron"
       ],
       "source": "seed",
+      "tags": {
+        "cc": 1,
+        "damage": "AP",
+        "engage": 1,
+        "frontline": 2,
+        "healing": 1,
+        "mobility": 1,
+        "peel": 0,
+        "range": "melee",
+        "scaling": "late",
+        "tankiness": 2,
+        "waveclear": 3
+      },
       "verified": false
     },
     {
@@ -1435,6 +2293,19 @@
         "support"
       ],
       "source": "seed",
+      "tags": {
+        "cc": 3,
+        "damage": "AP",
+        "engage": 1,
+        "frontline": 1,
+        "healing": 1,
+        "mobility": 0,
+        "peel": 2,
+        "range": "melee",
+        "scaling": "late",
+        "tankiness": 1,
+        "waveclear": 3
+      },
       "verified": false
     },
     {
@@ -1453,6 +2324,19 @@
         "support"
       ],
       "source": "seed",
+      "tags": {
+        "cc": 3,
+        "damage": "AP",
+        "engage": 1,
+        "frontline": 1,
+        "healing": 2,
+        "mobility": 0,
+        "peel": 2,
+        "range": "ranged",
+        "scaling": "late",
+        "tankiness": 1,
+        "waveclear": 3
+      },
       "verified": false
     },
     {
@@ -1471,6 +2355,19 @@
         "baron"
       ],
       "source": "seed",
+      "tags": {
+        "cc": 2,
+        "damage": "AD",
+        "engage": 2,
+        "frontline": 3,
+        "healing": 2,
+        "mobility": 1,
+        "peel": 1,
+        "range": "melee",
+        "scaling": "mid",
+        "tankiness": 3,
+        "waveclear": 1
+      },
       "verified": false
     },
     {
@@ -1491,6 +2388,19 @@
         "support"
       ],
       "source": "seed",
+      "tags": {
+        "cc": 3,
+        "damage": "AD",
+        "engage": 3,
+        "frontline": 3,
+        "healing": 1,
+        "mobility": 0,
+        "peel": 2,
+        "range": "melee",
+        "scaling": "early",
+        "tankiness": 3,
+        "waveclear": 1
+      },
       "verified": false
     },
     {
@@ -1510,6 +2420,19 @@
         "jungle"
       ],
       "source": "seed",
+      "tags": {
+        "cc": 1,
+        "damage": "AP",
+        "engage": 0,
+        "frontline": 0,
+        "healing": 0,
+        "mobility": 3,
+        "peel": 0,
+        "range": "ranged",
+        "scaling": "late",
+        "tankiness": 0,
+        "waveclear": 3
+      },
       "verified": false
     },
     {
@@ -1528,6 +2451,19 @@
         "jungle"
       ],
       "source": "seed",
+      "tags": {
+        "cc": 1,
+        "damage": "AD",
+        "engage": 1,
+        "frontline": 2,
+        "healing": 1,
+        "mobility": 3,
+        "peel": 0,
+        "range": "melee",
+        "scaling": "mid",
+        "tankiness": 2,
+        "waveclear": 1
+      },
       "verified": false
     },
     {
@@ -1546,6 +2482,19 @@
         "jungle"
       ],
       "source": "seed",
+      "tags": {
+        "cc": 1,
+        "damage": "AD",
+        "engage": 1,
+        "frontline": 2,
+        "healing": 1,
+        "mobility": 3,
+        "peel": 0,
+        "range": "melee",
+        "scaling": "mid",
+        "tankiness": 2,
+        "waveclear": 1
+      },
       "verified": false
     },
     {
@@ -1568,6 +2517,19 @@
         "jungle"
       ],
       "source": "seed",
+      "tags": {
+        "cc": 2,
+        "damage": "AP",
+        "engage": 2,
+        "frontline": 3,
+        "healing": 0,
+        "mobility": 0,
+        "peel": 1,
+        "range": "melee",
+        "scaling": "late",
+        "tankiness": 3,
+        "waveclear": 3
+      },
       "verified": false
     },
     {
@@ -1587,6 +2549,19 @@
         "jungle"
       ],
       "source": "seed",
+      "tags": {
+        "cc": 2,
+        "damage": "AD",
+        "engage": 2,
+        "frontline": 3,
+        "healing": 1,
+        "mobility": 1,
+        "peel": 1,
+        "range": "melee",
+        "scaling": "mid",
+        "tankiness": 3,
+        "waveclear": 1
+      },
       "verified": false
     },
     {
@@ -1605,6 +2580,19 @@
         "mid"
       ],
       "source": "seed",
+      "tags": {
+        "cc": 2,
+        "damage": "AP",
+        "engage": 1,
+        "frontline": 1,
+        "healing": 1,
+        "mobility": 0,
+        "peel": 2,
+        "range": "ranged",
+        "scaling": "late",
+        "tankiness": 1,
+        "waveclear": 3
+      },
       "verified": false
     },
     {
@@ -1623,6 +2611,19 @@
         "support"
       ],
       "source": "seed",
+      "tags": {
+        "cc": 3,
+        "damage": "AD",
+        "engage": 3,
+        "frontline": 3,
+        "healing": 0,
+        "mobility": 0,
+        "peel": 1,
+        "range": "melee",
+        "scaling": "early",
+        "tankiness": 3,
+        "waveclear": 1
+      },
       "verified": false
     },
     {
@@ -1642,6 +2643,19 @@
         "jungle"
       ],
       "source": "seed",
+      "tags": {
+        "cc": 1,
+        "damage": "AD",
+        "engage": 1,
+        "frontline": 2,
+        "healing": 1,
+        "mobility": 3,
+        "peel": 0,
+        "range": "melee",
+        "scaling": "mid",
+        "tankiness": 2,
+        "waveclear": 1
+      },
       "verified": false
     },
     {
@@ -1661,6 +2675,19 @@
         "jungle"
       ],
       "source": "seed",
+      "tags": {
+        "cc": 2,
+        "damage": "AD",
+        "engage": 2,
+        "frontline": 3,
+        "healing": 1,
+        "mobility": 1,
+        "peel": 1,
+        "range": "melee",
+        "scaling": "mid",
+        "tankiness": 3,
+        "waveclear": 1
+      },
       "verified": false
     },
     {
@@ -1679,6 +2706,19 @@
         "support"
       ],
       "source": "seed",
+      "tags": {
+        "cc": 2,
+        "damage": "AD",
+        "engage": 1,
+        "frontline": 1,
+        "healing": 1,
+        "mobility": 3,
+        "peel": 2,
+        "range": "melee",
+        "scaling": "mid",
+        "tankiness": 1,
+        "waveclear": 1
+      },
       "verified": false
     },
     {
@@ -1696,6 +2736,19 @@
         "support"
       ],
       "source": "seed",
+      "tags": {
+        "cc": 3,
+        "damage": "AD",
+        "engage": 1,
+        "frontline": 1,
+        "healing": 2,
+        "mobility": 0,
+        "peel": 2,
+        "range": "ranged",
+        "scaling": "early",
+        "tankiness": 1,
+        "waveclear": 1
+      },
       "verified": false
     },
     {
@@ -1713,6 +2766,19 @@
         "jungle"
       ],
       "source": "seed",
+      "tags": {
+        "cc": 2,
+        "damage": "AD",
+        "engage": 2,
+        "frontline": 3,
+        "healing": 0,
+        "mobility": 0,
+        "peel": 1,
+        "range": "melee",
+        "scaling": "early",
+        "tankiness": 3,
+        "waveclear": 1
+      },
       "verified": false
     },
     {
@@ -1734,6 +2800,19 @@
         "jungle"
       ],
       "source": "seed",
+      "tags": {
+        "cc": 2,
+        "damage": "AD",
+        "engage": 2,
+        "frontline": 3,
+        "healing": 1,
+        "mobility": 1,
+        "peel": 1,
+        "range": "melee",
+        "scaling": "mid",
+        "tankiness": 3,
+        "waveclear": 1
+      },
       "verified": false
     },
     {
@@ -1752,6 +2831,19 @@
         "support"
       ],
       "source": "seed",
+      "tags": {
+        "cc": 3,
+        "damage": "AD",
+        "engage": 3,
+        "frontline": 3,
+        "healing": 1,
+        "mobility": 0,
+        "peel": 2,
+        "range": "melee",
+        "scaling": "early",
+        "tankiness": 3,
+        "waveclear": 1
+      },
       "verified": false
     },
     {
@@ -1770,6 +2862,19 @@
         "baron"
       ],
       "source": "seed",
+      "tags": {
+        "cc": 2,
+        "damage": "AD",
+        "engage": 2,
+        "frontline": 3,
+        "healing": 2,
+        "mobility": 1,
+        "peel": 1,
+        "range": "melee",
+        "scaling": "mid",
+        "tankiness": 3,
+        "waveclear": 1
+      },
       "verified": false
     },
     {
@@ -1788,6 +2893,19 @@
         "jungle"
       ],
       "source": "seed",
+      "tags": {
+        "cc": 1,
+        "damage": "AD",
+        "engage": 1,
+        "frontline": 2,
+        "healing": 1,
+        "mobility": 3,
+        "peel": 0,
+        "range": "melee",
+        "scaling": "mid",
+        "tankiness": 2,
+        "waveclear": 1
+      },
       "verified": false
     },
     {
@@ -1807,6 +2925,19 @@
         "jungle"
       ],
       "source": "seed",
+      "tags": {
+        "cc": 1,
+        "damage": "AD",
+        "engage": 1,
+        "frontline": 2,
+        "healing": 1,
+        "mobility": 3,
+        "peel": 0,
+        "range": "melee",
+        "scaling": "mid",
+        "tankiness": 2,
+        "waveclear": 1
+      },
       "verified": false
     },
     {
@@ -1826,6 +2957,19 @@
         "mid"
       ],
       "source": "seed",
+      "tags": {
+        "cc": 1,
+        "damage": "AP",
+        "engage": 1,
+        "frontline": 2,
+        "healing": 1,
+        "mobility": 1,
+        "peel": 0,
+        "range": "melee",
+        "scaling": "late",
+        "tankiness": 2,
+        "waveclear": 3
+      },
       "verified": false
     },
     {
@@ -1844,6 +2988,19 @@
         "mid"
       ],
       "source": "seed",
+      "tags": {
+        "cc": 1,
+        "damage": "AP",
+        "engage": 0,
+        "frontline": 0,
+        "healing": 0,
+        "mobility": 0,
+        "peel": 0,
+        "range": "melee",
+        "scaling": "late",
+        "tankiness": 0,
+        "waveclear": 3
+      },
       "verified": false
     },
     {
@@ -1862,6 +3019,19 @@
         "dragon"
       ],
       "source": "seed",
+      "tags": {
+        "cc": 1,
+        "damage": "AD",
+        "engage": 0,
+        "frontline": 0,
+        "healing": 0,
+        "mobility": 3,
+        "peel": 0,
+        "range": "ranged",
+        "scaling": "late",
+        "tankiness": 0,
+        "waveclear": 2
+      },
       "verified": false
     },
     {
@@ -1881,6 +3051,19 @@
         "support"
       ],
       "source": "seed",
+      "tags": {
+        "cc": 2,
+        "damage": "AD",
+        "engage": 1,
+        "frontline": 1,
+        "healing": 2,
+        "mobility": 2,
+        "peel": 2,
+        "range": "ranged",
+        "scaling": "late",
+        "tankiness": 1,
+        "waveclear": 2
+      },
       "verified": false
     },
     {
@@ -1900,6 +3083,19 @@
         "support"
       ],
       "source": "seed",
+      "tags": {
+        "cc": 3,
+        "damage": "AP",
+        "engage": 1,
+        "frontline": 1,
+        "healing": 2,
+        "mobility": 0,
+        "peel": 2,
+        "range": "ranged",
+        "scaling": "late",
+        "tankiness": 1,
+        "waveclear": 3
+      },
       "verified": false
     },
     {
@@ -1918,6 +3114,19 @@
         "baron"
       ],
       "source": "seed",
+      "tags": {
+        "cc": 2,
+        "damage": "AD",
+        "engage": 2,
+        "frontline": 3,
+        "healing": 2,
+        "mobility": 1,
+        "peel": 1,
+        "range": "melee",
+        "scaling": "mid",
+        "tankiness": 3,
+        "waveclear": 1
+      },
       "verified": false
     },
     {
@@ -1936,6 +3145,19 @@
         "jungle"
       ],
       "source": "seed",
+      "tags": {
+        "cc": 2,
+        "damage": "AD",
+        "engage": 2,
+        "frontline": 3,
+        "healing": 0,
+        "mobility": 0,
+        "peel": 1,
+        "range": "melee",
+        "scaling": "early",
+        "tankiness": 3,
+        "waveclear": 1
+      },
       "verified": false
     },
     {
@@ -1954,6 +3176,19 @@
         "jungle"
       ],
       "source": "seed",
+      "tags": {
+        "cc": 2,
+        "damage": "AD",
+        "engage": 2,
+        "frontline": 3,
+        "healing": 1,
+        "mobility": 1,
+        "peel": 1,
+        "range": "melee",
+        "scaling": "mid",
+        "tankiness": 3,
+        "waveclear": 1
+      },
       "verified": false
     },
     {
@@ -1972,6 +3207,19 @@
         "baron"
       ],
       "source": "seed",
+      "tags": {
+        "cc": 2,
+        "damage": "AP",
+        "engage": 2,
+        "frontline": 3,
+        "healing": 0,
+        "mobility": 0,
+        "peel": 1,
+        "range": "melee",
+        "scaling": "late",
+        "tankiness": 3,
+        "waveclear": 3
+      },
       "verified": false
     },
     {
@@ -1990,6 +3238,19 @@
         "baron"
       ],
       "source": "seed",
+      "tags": {
+        "cc": 3,
+        "damage": "AD",
+        "engage": 3,
+        "frontline": 3,
+        "healing": 1,
+        "mobility": 1,
+        "peel": 1,
+        "range": "melee",
+        "scaling": "mid",
+        "tankiness": 3,
+        "waveclear": 1
+      },
       "verified": false
     },
     {
@@ -2007,6 +3268,19 @@
         "dragon"
       ],
       "source": "seed",
+      "tags": {
+        "cc": 1,
+        "damage": "AD",
+        "engage": 0,
+        "frontline": 0,
+        "healing": 0,
+        "mobility": 2,
+        "peel": 0,
+        "range": "ranged",
+        "scaling": "late",
+        "tankiness": 0,
+        "waveclear": 2
+      },
       "verified": false
     },
     {
@@ -2026,6 +3300,19 @@
         "jungle"
       ],
       "source": "seed",
+      "tags": {
+        "cc": 2,
+        "damage": "AD",
+        "engage": 2,
+        "frontline": 3,
+        "healing": 1,
+        "mobility": 1,
+        "peel": 1,
+        "range": "melee",
+        "scaling": "mid",
+        "tankiness": 3,
+        "waveclear": 1
+      },
       "verified": false
     },
     {
@@ -2044,6 +3331,19 @@
         "dragon"
       ],
       "source": "seed",
+      "tags": {
+        "cc": 1,
+        "damage": "AD",
+        "engage": 0,
+        "frontline": 0,
+        "healing": 0,
+        "mobility": 2,
+        "peel": 0,
+        "range": "ranged",
+        "scaling": "late",
+        "tankiness": 0,
+        "waveclear": 3
+      },
       "verified": false
     },
     {
@@ -2062,6 +3362,19 @@
         "support"
       ],
       "source": "seed",
+      "tags": {
+        "cc": 2,
+        "damage": "AP",
+        "engage": 1,
+        "frontline": 1,
+        "healing": 2,
+        "mobility": 0,
+        "peel": 2,
+        "range": "ranged",
+        "scaling": "late",
+        "tankiness": 1,
+        "waveclear": 3
+      },
       "verified": false
     },
     {
@@ -2080,6 +3393,19 @@
         "support"
       ],
       "source": "seed",
+      "tags": {
+        "cc": 2,
+        "damage": "AP",
+        "engage": 1,
+        "frontline": 1,
+        "healing": 2,
+        "mobility": 0,
+        "peel": 2,
+        "range": "ranged",
+        "scaling": "late",
+        "tankiness": 1,
+        "waveclear": 3
+      },
       "verified": false
     },
     {
@@ -2100,6 +3426,19 @@
         "support"
       ],
       "source": "seed",
+      "tags": {
+        "cc": 2,
+        "damage": "AP",
+        "engage": 1,
+        "frontline": 1,
+        "healing": 2,
+        "mobility": 0,
+        "peel": 2,
+        "range": "melee",
+        "scaling": "late",
+        "tankiness": 1,
+        "waveclear": 3
+      },
       "verified": false
     },
     {
@@ -2120,6 +3459,19 @@
         "mid"
       ],
       "source": "seed",
+      "tags": {
+        "cc": 1,
+        "damage": "AP",
+        "engage": 0,
+        "frontline": 0,
+        "healing": 2,
+        "mobility": 3,
+        "peel": 0,
+        "range": "melee",
+        "scaling": "late",
+        "tankiness": 0,
+        "waveclear": 3
+      },
       "verified": false
     },
     {
@@ -2137,6 +3489,19 @@
         "mid"
       ],
       "source": "seed",
+      "tags": {
+        "cc": 1,
+        "damage": "AP",
+        "engage": 0,
+        "frontline": 0,
+        "healing": 0,
+        "mobility": 0,
+        "peel": 0,
+        "range": "ranged",
+        "scaling": "late",
+        "tankiness": 0,
+        "waveclear": 3
+      },
       "verified": false
     },
     {
@@ -2156,6 +3521,19 @@
         "mid"
       ],
       "source": "seed",
+      "tags": {
+        "cc": 2,
+        "damage": "AP",
+        "engage": 1,
+        "frontline": 1,
+        "healing": 1,
+        "mobility": 0,
+        "peel": 2,
+        "range": "melee",
+        "scaling": "late",
+        "tankiness": 1,
+        "waveclear": 3
+      },
       "verified": false
     },
     {
@@ -2174,6 +3552,19 @@
         "mid"
       ],
       "source": "seed",
+      "tags": {
+        "cc": 1,
+        "damage": "AD",
+        "engage": 0,
+        "frontline": 0,
+        "healing": 0,
+        "mobility": 3,
+        "peel": 0,
+        "range": "melee",
+        "scaling": "mid",
+        "tankiness": 0,
+        "waveclear": 1
+      },
       "verified": false
     },
     {
@@ -2193,6 +3584,19 @@
         "mid"
       ],
       "source": "seed",
+      "tags": {
+        "cc": 1,
+        "damage": "AP",
+        "engage": 0,
+        "frontline": 0,
+        "healing": 0,
+        "mobility": 2,
+        "peel": 0,
+        "range": "ranged",
+        "scaling": "late",
+        "tankiness": 0,
+        "waveclear": 3
+      },
       "verified": false
     },
     {
@@ -2242,6 +3646,19 @@
         "dragon"
       ],
       "source": "seed",
+      "tags": {
+        "cc": 1,
+        "damage": "AD",
+        "engage": 0,
+        "frontline": 0,
+        "healing": 0,
+        "mobility": 3,
+        "peel": 0,
+        "range": "ranged",
+        "scaling": "late",
+        "tankiness": 0,
+        "waveclear": 2
+      },
       "verified": false
     },
     {
@@ -2261,6 +3678,19 @@
         "jungle"
       ],
       "source": "seed",
+      "tags": {
+        "cc": 1,
+        "damage": "AD",
+        "engage": 1,
+        "frontline": 2,
+        "healing": 2,
+        "mobility": 3,
+        "peel": 0,
+        "range": "melee",
+        "scaling": "mid",
+        "tankiness": 2,
+        "waveclear": 1
+      },
       "verified": false
     },
     {
@@ -2282,6 +3712,19 @@
         "mid"
       ],
       "source": "seed",
+      "tags": {
+        "cc": 1,
+        "damage": "AP",
+        "engage": 0,
+        "frontline": 0,
+        "healing": 0,
+        "mobility": 2,
+        "peel": 0,
+        "range": "ranged",
+        "scaling": "late",
+        "tankiness": 0,
+        "waveclear": 3
+      },
       "verified": false
     },
     {
@@ -2300,6 +3743,19 @@
         "dragon"
       ],
       "source": "seed",
+      "tags": {
+        "cc": 1,
+        "damage": "AD",
+        "engage": 0,
+        "frontline": 0,
+        "healing": 0,
+        "mobility": 3,
+        "peel": 0,
+        "range": "ranged",
+        "scaling": "late",
+        "tankiness": 0,
+        "waveclear": 2
+      },
       "verified": false
     },
     {
@@ -2318,6 +3774,19 @@
         "baron"
       ],
       "source": "seed",
+      "tags": {
+        "cc": 2,
+        "damage": "AD",
+        "engage": 2,
+        "frontline": 3,
+        "healing": 1,
+        "mobility": 1,
+        "peel": 1,
+        "range": "melee",
+        "scaling": "mid",
+        "tankiness": 3,
+        "waveclear": 1
+      },
       "verified": false
     },
     {
@@ -2336,6 +3805,19 @@
         "dragon"
       ],
       "source": "seed",
+      "tags": {
+        "cc": 1,
+        "damage": "AD",
+        "engage": 0,
+        "frontline": 0,
+        "healing": 0,
+        "mobility": 2,
+        "peel": 0,
+        "range": "ranged",
+        "scaling": "late",
+        "tankiness": 0,
+        "waveclear": 3
+      },
       "verified": false
     },
     {
@@ -2354,6 +3836,19 @@
         "dragon"
       ],
       "source": "seed",
+      "tags": {
+        "cc": 1,
+        "damage": "AD",
+        "engage": 0,
+        "frontline": 0,
+        "healing": 0,
+        "mobility": 3,
+        "peel": 0,
+        "range": "ranged",
+        "scaling": "late",
+        "tankiness": 0,
+        "waveclear": 2
+      },
       "verified": false
     },
     {
@@ -2372,6 +3867,19 @@
         "support"
       ],
       "source": "seed",
+      "tags": {
+        "cc": 1,
+        "damage": "AP",
+        "engage": 0,
+        "frontline": 0,
+        "healing": 0,
+        "mobility": 0,
+        "peel": 0,
+        "range": "ranged",
+        "scaling": "late",
+        "tankiness": 0,
+        "waveclear": 3
+      },
       "verified": false
     },
     {
@@ -2392,6 +3900,19 @@
         "support"
       ],
       "source": "seed",
+      "tags": {
+        "cc": 2,
+        "damage": "AP",
+        "engage": 1,
+        "frontline": 1,
+        "healing": 1,
+        "mobility": 0,
+        "peel": 2,
+        "range": "ranged",
+        "scaling": "late",
+        "tankiness": 1,
+        "waveclear": 3
+      },
       "verified": false
     },
     {
@@ -2409,6 +3930,19 @@
         "mid"
       ],
       "source": "seed",
+      "tags": {
+        "cc": 1,
+        "damage": "AP",
+        "engage": 0,
+        "frontline": 0,
+        "healing": 0,
+        "mobility": 0,
+        "peel": 0,
+        "range": "ranged",
+        "scaling": "late",
+        "tankiness": 0,
+        "waveclear": 3
+      },
       "verified": false
     },
     {
@@ -2427,6 +3961,19 @@
         "jungle"
       ],
       "source": "seed",
+      "tags": {
+        "cc": 3,
+        "damage": "AD",
+        "engage": 1,
+        "frontline": 2,
+        "healing": 1,
+        "mobility": 3,
+        "peel": 0,
+        "range": "melee",
+        "scaling": "mid",
+        "tankiness": 2,
+        "waveclear": 1
+      },
       "verified": false
     },
     {
@@ -2446,6 +3993,19 @@
         "jungle"
       ],
       "source": "seed",
+      "tags": {
+        "cc": 1,
+        "damage": "AD",
+        "engage": 1,
+        "frontline": 2,
+        "healing": 1,
+        "mobility": 3,
+        "peel": 0,
+        "range": "melee",
+        "scaling": "mid",
+        "tankiness": 2,
+        "waveclear": 1
+      },
       "verified": false
     },
     {
@@ -2463,6 +4023,19 @@
         "mid"
       ],
       "source": "seed",
+      "tags": {
+        "cc": 1,
+        "damage": "AP",
+        "engage": 0,
+        "frontline": 0,
+        "healing": 0,
+        "mobility": 0,
+        "peel": 0,
+        "range": "ranged",
+        "scaling": "late",
+        "tankiness": 0,
+        "waveclear": 3
+      },
       "verified": false
     },
     {
@@ -2482,6 +4055,19 @@
         "mid"
       ],
       "source": "seed",
+      "tags": {
+        "cc": 1,
+        "damage": "AP",
+        "engage": 1,
+        "frontline": 2,
+        "healing": 2,
+        "mobility": 1,
+        "peel": 0,
+        "range": "melee",
+        "scaling": "late",
+        "tankiness": 2,
+        "waveclear": 3
+      },
       "verified": false
     },
     {
@@ -2501,6 +4087,19 @@
         "jungle"
       ],
       "source": "seed",
+      "tags": {
+        "cc": 2,
+        "damage": "AD",
+        "engage": 2,
+        "frontline": 3,
+        "healing": 1,
+        "mobility": 1,
+        "peel": 1,
+        "range": "melee",
+        "scaling": "mid",
+        "tankiness": 3,
+        "waveclear": 1
+      },
       "verified": false
     },
     {
@@ -2520,6 +4119,19 @@
         "jungle"
       ],
       "source": "seed",
+      "tags": {
+        "cc": 2,
+        "damage": "AD",
+        "engage": 2,
+        "frontline": 3,
+        "healing": 2,
+        "mobility": 1,
+        "peel": 1,
+        "range": "melee",
+        "scaling": "mid",
+        "tankiness": 3,
+        "waveclear": 1
+      },
       "verified": false
     },
     {
@@ -2537,6 +4149,19 @@
         "dragon"
       ],
       "source": "seed",
+      "tags": {
+        "cc": 1,
+        "damage": "AD",
+        "engage": 0,
+        "frontline": 0,
+        "healing": 0,
+        "mobility": 2,
+        "peel": 0,
+        "range": "ranged",
+        "scaling": "late",
+        "tankiness": 0,
+        "waveclear": 2
+      },
       "verified": false
     },
     {
@@ -2557,6 +4182,19 @@
         "jungle"
       ],
       "source": "seed",
+      "tags": {
+        "cc": 2,
+        "damage": "AD",
+        "engage": 2,
+        "frontline": 3,
+        "healing": 1,
+        "mobility": 1,
+        "peel": 1,
+        "range": "melee",
+        "scaling": "mid",
+        "tankiness": 3,
+        "waveclear": 1
+      },
       "verified": false
     },
     {
@@ -2609,6 +4247,19 @@
         "mid"
       ],
       "source": "seed",
+      "tags": {
+        "cc": 1,
+        "damage": "AD",
+        "engage": 1,
+        "frontline": 2,
+        "healing": 1,
+        "mobility": 3,
+        "peel": 0,
+        "range": "melee",
+        "scaling": "mid",
+        "tankiness": 2,
+        "waveclear": 1
+      },
       "verified": false
     },
     {
@@ -2626,6 +4277,19 @@
         "dragon"
       ],
       "source": "seed",
+      "tags": {
+        "cc": 1,
+        "damage": "AD",
+        "engage": 0,
+        "frontline": 0,
+        "healing": 0,
+        "mobility": 2,
+        "peel": 0,
+        "range": "ranged",
+        "scaling": "late",
+        "tankiness": 0,
+        "waveclear": 2
+      },
       "verified": false
     },
     {
@@ -2644,6 +4308,19 @@
         "support"
       ],
       "source": "seed",
+      "tags": {
+        "cc": 2,
+        "damage": "AP",
+        "engage": 1,
+        "frontline": 1,
+        "healing": 2,
+        "mobility": 0,
+        "peel": 2,
+        "range": "ranged",
+        "scaling": "late",
+        "tankiness": 1,
+        "waveclear": 3
+      },
       "verified": false
     },
     {
@@ -2662,6 +4339,19 @@
         "mid"
       ],
       "source": "seed",
+      "tags": {
+        "cc": 1,
+        "damage": "AD",
+        "engage": 0,
+        "frontline": 0,
+        "healing": 0,
+        "mobility": 3,
+        "peel": 0,
+        "range": "melee",
+        "scaling": "mid",
+        "tankiness": 0,
+        "waveclear": 1
+      },
       "verified": false
     },
     {
@@ -2679,6 +4369,19 @@
         "dragon"
       ],
       "source": "seed",
+      "tags": {
+        "cc": 1,
+        "damage": "AD",
+        "engage": 0,
+        "frontline": 0,
+        "healing": 0,
+        "mobility": 2,
+        "peel": 0,
+        "range": "ranged",
+        "scaling": "late",
+        "tankiness": 0,
+        "waveclear": 2
+      },
       "verified": false
     },
     {
@@ -2696,6 +4399,19 @@
         "mid"
       ],
       "source": "seed",
+      "tags": {
+        "cc": 1,
+        "damage": "AP",
+        "engage": 0,
+        "frontline": 0,
+        "healing": 0,
+        "mobility": 0,
+        "peel": 0,
+        "range": "ranged",
+        "scaling": "late",
+        "tankiness": 0,
+        "waveclear": 3
+      },
       "verified": false
     },
     {
@@ -2714,6 +4430,19 @@
         "support"
       ],
       "source": "seed",
+      "tags": {
+        "cc": 2,
+        "damage": "AP",
+        "engage": 1,
+        "frontline": 1,
+        "healing": 2,
+        "mobility": 0,
+        "peel": 2,
+        "range": "ranged",
+        "scaling": "late",
+        "tankiness": 1,
+        "waveclear": 3
+      },
       "verified": false
     },
     {
@@ -2731,6 +4460,19 @@
         "mid"
       ],
       "source": "seed",
+      "tags": {
+        "cc": 1,
+        "damage": "AP",
+        "engage": 0,
+        "frontline": 0,
+        "healing": 0,
+        "mobility": 0,
+        "peel": 0,
+        "range": "ranged",
+        "scaling": "late",
+        "tankiness": 0,
+        "waveclear": 3
+      },
       "verified": false
     },
     {
@@ -2750,6 +4492,19 @@
         "support"
       ],
       "source": "seed",
+      "tags": {
+        "cc": 3,
+        "damage": "AP",
+        "engage": 1,
+        "frontline": 1,
+        "healing": 1,
+        "mobility": 0,
+        "peel": 2,
+        "range": "ranged",
+        "scaling": "late",
+        "tankiness": 1,
+        "waveclear": 3
+      },
       "verified": false
     }
   ],

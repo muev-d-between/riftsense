@@ -1,0 +1,28 @@
+{
+  "id": "malphite",
+  "patch": "7.3g",
+  "role": "support",
+  "synergy": [],
+  "vs": [
+    {
+      "id": "alistar",
+      "rating": 1
+    },
+    {
+      "id": "amumu",
+      "rating": 1
+    },
+    {
+      "id": "blitzcrank",
+      "rating": 1
+    },
+    {
+      "id": "zilean",
+      "rating": -1
+    },
+    {
+      "id": "zyra",
+      "rating": -1
+    }
+  ]
+}

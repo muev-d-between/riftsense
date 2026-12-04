@@ -2,13 +2,68 @@
   "patch": "7.3g",
   "role": "baron",
   "tiers": {
-    "A": [],
-    "B": [],
-    "C": [],
+    "A": [
+      "jax",
+      "sett",
+      "riven",
+      "renekton",
+      "yone",
+      "urgot",
+      "k-sante"
+    ],
+    "B": [
+      "akali",
+      "ambessa",
+      "aurora",
+      "chogath",
+      "dr-mundo",
+      "gnar",
+      "gragas",
+      "gwen",
+      "jarvan-iv",
+      "jayce",
+      "kayle",
+      "kennen",
+      "malphite",
+      "maokai",
+      "monkey-king",
+      "mordekaiser",
+      "nasus",
+      "nautilus",
+      "nidalee",
+      "olaf",
+      "ornn",
+      "pantheon",
+      "poppy",
+      "rek-sai",
+      "rumble",
+      "ryze",
+      "shen",
+      "sion",
+      "skarner",
+      "swain",
+      "sylas",
+      "tryndamere",
+      "viego",
+      "vladimir",
+      "volibear",
+      "warwick",
+      "yasuo"
+    ],
+    "C": [
+      "singed",
+      "teemo"
+    ],
     "D": [],
     "S": [
-      "garen"
+      "darius",
+      "fiora",
+      "camille",
+      "aatrox"
     ],
-    "S+": []
+    "S+": [
+      "garen",
+      "irelia"
+    ]
   }
 }

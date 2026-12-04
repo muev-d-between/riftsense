@@ -5,14 +5,69 @@
       "role": "baron",
       "source": "seed",
       "tiers": {
-        "A": [],
-        "B": [],
-        "C": [],
+        "A": [
+          "jax",
+          "sett",
+          "riven",
+          "renekton",
+          "yone",
+          "urgot",
+          "k-sante"
+        ],
+        "B": [
+          "akali",
+          "ambessa",
+          "aurora",
+          "chogath",
+          "dr-mundo",
+          "gnar",
+          "gragas",
+          "gwen",
+          "jarvan-iv",
+          "jayce",
+          "kayle",
+          "kennen",
+          "malphite",
+          "maokai",
+          "monkey-king",
+          "mordekaiser",
+          "nasus",
+          "nautilus",
+          "nidalee",
+          "olaf",
+          "ornn",
+          "pantheon",
+          "poppy",
+          "rek-sai",
+          "rumble",
+          "ryze",
+          "shen",
+          "sion",
+          "skarner",
+          "swain",
+          "sylas",
+          "tryndamere",
+          "viego",
+          "vladimir",
+          "volibear",
+          "warwick",
+          "yasuo"
+        ],
+        "C": [
+          "singed",
+          "teemo"
+        ],
         "D": [],
         "S": [
-          "garen"
+          "darius",
+          "fiora",
+          "camille",
+          "aatrox"
         ],
-        "S+": []
+        "S+": [
+          "garen",
+          "irelia"
+        ]
       },
       "verified": false
     },
@@ -22,15 +77,69 @@
       "source": "seed",
       "tiers": {
         "A": [
-          "amumu"
+          "amumu",
+          "jarvan-iv",
+          "viego",
+          "xin-zhao",
+          "lillia"
         ],
-        "B": [],
-        "C": [],
+        "B": [
+          "aatrox",
+          "ambessa",
+          "camille",
+          "chogath",
+          "darius",
+          "dr-mundo",
+          "ekko",
+          "evelynn",
+          "fiddlesticks",
+          "fizz",
+          "gragas",
+          "graves",
+          "gwen",
+          "jax",
+          "khazix",
+          "kindred",
+          "maokai",
+          "master-yi",
+          "monkey-king",
+          "morgana",
+          "nautilus",
+          "nidalee",
+          "nilah",
+          "nocturne",
+          "olaf",
+          "pantheon",
+          "poppy",
+          "rek-sai",
+          "rengar",
+          "riven",
+          "shen",
+          "shyvana",
+          "skarner",
+          "sylas",
+          "taliyah",
+          "talon",
+          "tryndamere",
+          "volibear",
+          "warwick",
+          "yone",
+          "zed"
+        ],
+        "C": [
+          "nunu",
+          "rammus"
+        ],
         "D": [],
         "S": [
-          "lee-sin"
+          "hecarim",
+          "kayn",
+          "diana"
         ],
-        "S+": []
+        "S+": [
+          "lee-sin",
+          "vi"
+        ]
       },
       "verified": false
     },
@@ -40,16 +149,62 @@
       "source": "seed",
       "tiers": {
         "A": [
-          "lux"
+          "lux",
+          "akali",
+          "katarina",
+          "diana",
+          "yone",
+          "aurora"
         ],
-        "B": [],
-        "C": [],
+        "B": [
+          "akshan",
+          "annie",
+          "aurelion-sol",
+          "brand",
+          "corki",
+          "ekko",
+          "fizz",
+          "galio",
+          "heimerdinger",
+          "hwei",
+          "irelia",
+          "jayce",
+          "karma",
+          "kassadin",
+          "kennen",
+          "lissandra",
+          "mel",
+          "morgana",
+          "rumble",
+          "ryze",
+          "seraphine",
+          "swain",
+          "sylas",
+          "taliyah",
+          "talon",
+          "twisted-fate",
+          "veigar",
+          "velkoz",
+          "viktor",
+          "vladimir",
+          "zed",
+          "ziggs",
+          "zyra"
+        ],
+        "C": [
+          "teemo",
+          "kayle"
+        ],
         "D": [],
         "S": [
-          "yasuo"
+          "syndra",
+          "zoe",
+          "orianna",
+          "vex"
         ],
         "S+": [
-          "ahri"
+          "ahri",
+          "yasuo"
         ]
       },
       "verified": false
@@ -59,13 +214,39 @@
       "role": "dragon",
       "source": "seed",
       "tiers": {
-        "A": [],
-        "B": [],
-        "C": [],
+        "A": [
+          "ashe",
+          "jhin",
+          "miss-fortune",
+          "lucian",
+          "zeri"
+        ],
+        "B": [
+          "corki",
+          "draven",
+          "kalista",
+          "kog-maw",
+          "samira",
+          "senna",
+          "sivir",
+          "tristana",
+          "varus",
+          "yunara"
+        ],
+        "C": [
+          "smolder",
+          "twitch"
+        ],
         "D": [],
-        "S": [],
+        "S": [
+          "caitlyn",
+          "ezreal",
+          "xayah",
+          "vayne"
+        ],
         "S+": [
-          "jinx"
+          "jinx",
+          "kaisa"
         ]
       },
       "verified": false
@@ -76,16 +257,49 @@
       "source": "seed",
       "tiers": {
         "A": [
-          "amumu"
+          "karma",
+          "nami",
+          "rakan",
+          "braum",
+          "senna"
         ],
-        "B": [],
-        "C": [],
+        "B": [
+          "alistar",
+          "amumu",
+          "bard",
+          "blitzcrank",
+          "brand",
+          "galio",
+          "hwei",
+          "lux",
+          "malphite",
+          "maokai",
+          "morgana",
+          "ornn",
+          "rell",
+          "seraphine",
+          "sona",
+          "soraka",
+          "swain",
+          "veigar",
+          "velkoz",
+          "yuumi",
+          "zyra"
+        ],
+        "C": [
+          "pyke",
+          "zilean"
+        ],
         "D": [],
         "S": [
-          "lux"
+          "nautilus",
+          "leona",
+          "milio",
+          "janna"
         ],
         "S+": [
-          "thresh"
+          "thresh",
+          "lulu"
         ]
       },
       "verified": false

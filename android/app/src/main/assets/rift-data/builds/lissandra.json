@@ -1,0 +1,46 @@
+{
+  "id": "lissandra",
+  "items": {
+    "boots": "sorcerers-shoes",
+    "core": [
+      "ludens-echo",
+      "rabadons-deathcap",
+      "infinity-orb"
+    ],
+    "enchant": "",
+    "situational": [
+      "zhonyas-hourglass",
+      "morellonomicon",
+      "banshees-veil"
+    ]
+  },
+  "patch": "7.3g",
+  "role": "mid",
+  "runes": {
+    "keystone": "electrocute",
+    "secondary": [
+      "sudden-impact",
+      "eyeball-collector",
+      "relentless-hunter",
+      "brutal"
+    ]
+  },
+  "skillOrder": {
+    "first3": [
+      "Q",
+      "E",
+      "W"
+    ],
+    "max": [
+      "Q",
+      "E",
+      "W"
+    ]
+  },
+  "source": "seed",
+  "spells": [
+    "flash",
+    "ignite"
+  ],
+  "verified": false
+}

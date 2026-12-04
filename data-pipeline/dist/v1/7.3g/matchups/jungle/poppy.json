@@ -1,0 +1,28 @@
+{
+  "id": "poppy",
+  "patch": "7.3g",
+  "role": "jungle",
+  "synergy": [],
+  "vs": [
+    {
+      "id": "ambessa",
+      "rating": 2
+    },
+    {
+      "id": "camille",
+      "rating": 2
+    },
+    {
+      "id": "diana",
+      "rating": 2
+    },
+    {
+      "id": "nunu",
+      "rating": -2
+    },
+    {
+      "id": "taliyah",
+      "rating": -2
+    }
+  ]
+}

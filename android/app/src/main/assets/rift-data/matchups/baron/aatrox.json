@@ -1,0 +1,28 @@
+{
+  "id": "aatrox",
+  "patch": "7.3g",
+  "role": "baron",
+  "synergy": [],
+  "vs": [
+    {
+      "id": "akali",
+      "rating": 1
+    },
+    {
+      "id": "ambessa",
+      "rating": 1
+    },
+    {
+      "id": "camille",
+      "rating": 1
+    },
+    {
+      "id": "kayle",
+      "rating": -2
+    },
+    {
+      "id": "teemo",
+      "rating": -2
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "id": "yone",
+  "patch": "7.3g",
+  "role": "mid",
+  "synergy": [],
+  "vs": [
+    {
+      "id": "ahri",
+      "rating": 1
+    },
+    {
+      "id": "akali",
+      "rating": 1
+    },
+    {
+      "id": "akshan",
+      "rating": 1
+    },
+    {
+      "id": "rumble",
+      "rating": -1
+    },
+    {
+      "id": "vladimir",
+      "rating": -1
+    }
+  ]
+}

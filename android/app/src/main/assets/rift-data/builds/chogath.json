@@ -1,0 +1,46 @@
+{
+  "id": "chogath",
+  "items": {
+    "boots": "plated-steelcaps",
+    "core": [
+      "heartsteel",
+      "sunfire-aegis",
+      "thornmail"
+    ],
+    "enchant": "",
+    "situational": [
+      "randuins-omen",
+      "force-of-nature",
+      "kaenic-rookern"
+    ]
+  },
+  "patch": "7.3g",
+  "role": "baron",
+  "runes": {
+    "keystone": "grasp-of-the-undying",
+    "secondary": [
+      "font-of-life",
+      "second-wind",
+      "overgrowth",
+      "demolish"
+    ]
+  },
+  "skillOrder": {
+    "first3": [
+      "Q",
+      "E",
+      "W"
+    ],
+    "max": [
+      "Q",
+      "E",
+      "W"
+    ]
+  },
+  "source": "seed",
+  "spells": [
+    "flash",
+    "teleport"
+  ],
+  "verified": false
+}

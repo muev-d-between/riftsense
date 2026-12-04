@@ -1,0 +1,28 @@
+{
+  "id": "corki",
+  "patch": "7.3g",
+  "role": "mid",
+  "synergy": [],
+  "vs": [
+    {
+      "id": "galio",
+      "rating": 2
+    },
+    {
+      "id": "jayce",
+      "rating": 2
+    },
+    {
+      "id": "rumble",
+      "rating": 2
+    },
+    {
+      "id": "talon",
+      "rating": -2
+    },
+    {
+      "id": "zed",
+      "rating": -2
+    }
+  ]
+}

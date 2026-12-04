@@ -1,0 +1,46 @@
+{
+  "id": "draven",
+  "items": {
+    "boots": "gluttonous-greaves",
+    "core": [
+      "infinity-edge",
+      "kraken-slayer",
+      "lord-dominiks-regards"
+    ],
+    "enchant": "",
+    "situational": [
+      "guardian-angel",
+      "bloodthirster",
+      "mortal-reminder"
+    ]
+  },
+  "patch": "7.3g",
+  "role": "dragon",
+  "runes": {
+    "keystone": "lethal-tempo",
+    "secondary": [
+      "brutal",
+      "triumph",
+      "legend-alacrity",
+      "coup-de-grace"
+    ]
+  },
+  "skillOrder": {
+    "first3": [
+      "Q",
+      "W",
+      "E"
+    ],
+    "max": [
+      "Q",
+      "W",
+      "E"
+    ]
+  },
+  "source": "seed",
+  "spells": [
+    "flash",
+    "barrier"
+  ],
+  "verified": false
+}

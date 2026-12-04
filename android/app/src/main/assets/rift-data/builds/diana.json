@@ -1,0 +1,46 @@
+{
+  "id": "diana",
+  "items": {
+    "boots": "plated-steelcaps",
+    "core": [
+      "nashors-tooth",
+      "black-cleaver",
+      "deaths-dance"
+    ],
+    "enchant": "",
+    "situational": [
+      "thornmail",
+      "spirit-visage",
+      "guardian-angel"
+    ]
+  },
+  "patch": "7.3g",
+  "role": "jungle",
+  "runes": {
+    "keystone": "conqueror",
+    "secondary": [
+      "brutal",
+      "triumph",
+      "legend-alacrity",
+      "last-stand"
+    ]
+  },
+  "skillOrder": {
+    "first3": [
+      "Q",
+      "E",
+      "W"
+    ],
+    "max": [
+      "Q",
+      "E",
+      "W"
+    ]
+  },
+  "source": "seed",
+  "spells": [
+    "flash",
+    "smite"
+  ],
+  "verified": false
+}

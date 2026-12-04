@@ -1,0 +1,46 @@
+{
+  "id": "jayce",
+  "items": {
+    "boots": "gluttonous-greaves",
+    "core": [
+      "eclipse",
+      "kraken-slayer",
+      "infinity-edge"
+    ],
+    "enchant": "",
+    "situational": [
+      "guardian-angel",
+      "bloodthirster",
+      "mortal-reminder"
+    ]
+  },
+  "patch": "7.3g",
+  "role": "mid",
+  "runes": {
+    "keystone": "lethal-tempo",
+    "secondary": [
+      "brutal",
+      "triumph",
+      "legend-alacrity",
+      "coup-de-grace"
+    ]
+  },
+  "skillOrder": {
+    "first3": [
+      "Q",
+      "W",
+      "E"
+    ],
+    "max": [
+      "Q",
+      "W",
+      "E"
+    ]
+  },
+  "source": "seed",
+  "spells": [
+    "flash",
+    "barrier"
+  ],
+  "verified": false
+}

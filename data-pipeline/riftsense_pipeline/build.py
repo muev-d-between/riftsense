@@ -400,12 +400,60 @@ def _assemble_tiers(
     return files
 
 
+def _validate_coverage(
+    champions: list[dict[str, Any]],
+    files: dict[str, dict[str, Any]],
+) -> None:
+    """Reject a snapshot that would leave a champion or role without content."""
+    build_pairs = {
+        (record["id"], record["role"])
+        for path, record in files.items()
+        if path.startswith("builds/")
+    }
+    matchup_pairs = {
+        (record["id"], record["role"])
+        for path, record in files.items()
+        if path.startswith("matchups/")
+    }
+    tier_membership: dict[str, set[str]] = {}
+    for path, record in files.items():
+        if not path.startswith("tiers/"):
+            continue
+        role = record["role"]
+        members = tier_membership.setdefault(role, set())
+        for entries in record["tiers"].values():
+            members.update(entries)
+
+    errors: list[str] = []
+    for champion in champions:
+        champion_id = champion["id"]
+        if not champion.get("tags"):
+            errors.append(f"{champion_id}: missing champion tags")
+        if not any(build_id == champion_id for build_id, _ in build_pairs):
+            errors.append(f"{champion_id}: missing at least one build")
+        for role in champion["roles"]:
+            if (champion_id, role) not in build_pairs:
+                errors.append(f"{champion_id}/{role}: missing build")
+            if (champion_id, role) not in matchup_pairs:
+                errors.append(f"{champion_id}/{role}: missing matchup file")
+            if champion_id not in tier_membership.get(role, set()):
+                errors.append(f"{champion_id}/{role}: missing tier entry")
+
+    if errors:
+        shown = "\n".join(errors[:20])
+        remaining = len(errors) - 20
+        if remaining > 0:
+            shown += f"\n... and {remaining} more"
+        raise BuildError(f"seed coverage incomplete:\n{shown}")
+
+
 def assemble_snapshot(
     champions: list[dict[str, Any]],
     seed: dict[str, Any],
     *,
     patch: str,
     generated_at: str,
+    enforce_coverage: bool = True,
 ) -> dict[str, dict[str, Any]]:
     items = _catalogue(seed, "items.json", "items", patch)
     runes = _catalogue(seed, "runes.json", "runes", patch)
@@ -432,6 +480,8 @@ def assemble_snapshot(
     files.update(build_files)
     files.update(_assemble_matchups(seed, champion_by_id, patch))
     files.update(_assemble_tiers(seed, champion_by_id, patch))
+    if enforce_coverage:
+        _validate_coverage(champions, files)
     return files
 
 
@@ -544,6 +594,7 @@ def build_snapshot(
     generated_at: str | None = None,
     assets_dir: str | Path | None = None,
     schemas_dir: str | Path | None = None,
+    enforce_coverage: bool = True,
 ) -> BuildResult:
     """Build, validate, and publish one snapshot. Raises BuildError on any failure."""
     if not isinstance(patch, str) or not patch.strip():
@@ -566,7 +617,13 @@ def build_snapshot(
         )
     except ChampionError as error:
         raise BuildError(str(error)) from error
-    files = assemble_snapshot(champions, seed, patch=patch, generated_at=timestamp)
+    files = assemble_snapshot(
+        champions,
+        seed,
+        patch=patch,
+        generated_at=timestamp,
+        enforce_coverage=enforce_coverage,
+    )
 
     output_root = Path(output_root)
     output_root.parent.mkdir(parents=True, exist_ok=True)
