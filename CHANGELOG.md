@@ -40,6 +40,11 @@ All notable user-visible changes are recorded here. The format follows [Keep a C
 - Configuration contract for the GitHub repository, application ID, issue tracker, and future data host.
 - Android CI workflow and owner setup documentation.
 
+### Fixed
+
+- P6 hotfix: the floating bubble no longer swallows its own Compose gestures. Taps open the panel again and drags move, snap, and close the bubble.
+- P6 hotfix: **Launch Wild Rift** declares Android package visibility for Wild Rift and resolves the installed game before falling back to the store.
+
 ### Verification
 
 - `cd android && ./gradlew --no-daemon clean lint testDebugUnitTest verifyRoborazziDebug :core:engine:jacocoTestCoverageVerification assembleDebug` passes.

@@ -207,12 +207,7 @@ class OverlayService : Service() {
             attachOwner(owner)
             setContent {
                 RiftTheme {
-                    OverlayBubble(
-                        onClick = {},
-                        onDragStart = {},
-                        onDrag = { _, _ -> },
-                        onDragEnd = {},
-                    )
+                    OverlayBubble()
                 }
             }
             setOnTouchListener { _, event -> handleBubbleTouch(event) }

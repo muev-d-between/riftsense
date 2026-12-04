@@ -66,6 +66,8 @@
 
 **P6 CI passed:** Android run [47424596244](https://github.com/muev-d-between/riftsense/actions/runs/47424596244) passed on commit `414d312`.
 
+**P6 owner feedback hotfix:** the bubble's Compose `pointerInput` was consuming every touch while the service's `OnTouchListener` received nothing, so the bubble could not be tapped or dragged. Removing the unused Compose gesture layer restored taps and drags; device checks confirm the panel opens and the saved position moves. `Launch Wild Rift` was falling back to the store because Android 11+ package visibility hid `com.riotgames.league.wildrift`; the manifest now declares `<queries>` for the game and the launcher resolves the installed package first. Regression tests: `OverlayBubbleTouchTest` and `GameLauncherTest`. Hotfix gate: 215 tests, 34 goldens, lint 0, debug APK built.
+
 **Next:** Owner runs `docs/DEVICE_TEST_CHECKLIST.md` on the real-device matrix; P5 is not accepted until that passes. Then start P7 release work only when the owner confirms. Do not start P7 automatically.
 
 **Pending:** Seed build quality is plausible but not champion-optimal; community verification remains. Branch protection remains recommended but not enabled. Runtime review on API 26–34 is deferred to the P5 device matrix. Filled/results P4 device automation was limited by the shared chat device; deterministic goldens cover those states. GitHub Actions run lists on the public repo may retain old private-run links.

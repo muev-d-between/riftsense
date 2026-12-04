@@ -5,6 +5,11 @@
     <uses-permission android:name="android.permission.INTERNET" />
     <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
 
+    <queries>
+        <package android:name="com.riotgames.league.wildrift" />
+        <package android:name="com.tencent.lolm" />
+    </queries>
+
     <application
         android:name=".RiftSenseApplication"
         android:allowBackup="false"
