@@ -49,4 +49,4 @@
 
 - [x] Fake game animation/FPS/touch counters.
 - [x] Device bubble/fakegame/setup proof and EN/AR panel goldens.
-- [ ] Owner real-device matrix and CI acceptance; stop at P5.
+- [x] CI passed; owner real-device matrix remains before P5 acceptance.

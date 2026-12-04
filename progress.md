@@ -52,6 +52,8 @@
 
 **P5 local gate passed:** 24 pipeline tests + validation; 100 Android unit/screenshot tests (30 goldens: 14 catalog + 6 P2 + 5 P4 + 5 P5); 96 engine tests at 94.6%; 6 overlay geometry tests; lint 0; debug APKs. Device proof: bubble over the fake game with touch counters, setup screen, and EN/AR panel goldens.
 
+**P5 CI passed:** Android run [47417037370](https://github.com/muev-d-between/riftsense/actions/runs/47417037370) passed in 3m48s (lint, 202 tests, 30 goldens, engine coverage gate, APKs). Data is unchanged from the green P3 snapshot.
+
 **Next:** Stop at P5 implementation. Owner runs `docs/DEVICE_TEST_CHECKLIST.md` on the real-device matrix; P5 is not accepted until that passes. Do not start P6 automatically.
 
 **Pending:** Seed build quality is plausible but not champion-optimal; community verification remains. Branch protection remains recommended but not enabled. Runtime review on API 26–34 is deferred to the P5 device matrix. Filled/results P4 device automation was limited by the shared chat device; deterministic goldens cover those states. GitHub Actions run lists on the public repo may retain old private-run links.
