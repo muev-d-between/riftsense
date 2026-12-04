@@ -263,7 +263,7 @@ private fun OverlayDraftTab(
                     if (championId == null) {
                         Icon(
                             painter = painterResource(RiftIcons.Add),
-                            contentDescription = null,
+                            contentDescription = stringResource(R.string.overlay_add_ban),
                             tint = MaterialTheme.colorScheme.onSurfaceVariant,
                             modifier = Modifier.size(spacing.lg),
                         )
@@ -305,7 +305,7 @@ private fun OverlayTeamSlot(
     ) {
         RiftPortrait(
             painter = null,
-            contentDescription = null,
+            contentDescription = championId?.let { catalog.championName(it, language) },
             size = RiftPortraitSize.List,
             ringColor = if (championId != null) extended.ally.color else null,
         )
@@ -392,7 +392,7 @@ private fun OverlayPickCard(
                 Text("#$rank", style = MaterialTheme.typography.labelMedium)
                 RiftPortrait(
                     painter = null,
-                    contentDescription = null,
+                    contentDescription = catalog.championName(recommendation.championId, language),
                     size = RiftPortraitSize.List,
                 )
                 Text(
@@ -555,9 +555,17 @@ private fun OverlayMatchupTab(
             horizontalArrangement = Arrangement.SpaceEvenly,
             verticalAlignment = Alignment.CenterVertically,
         ) {
-            RiftPortrait(painter = null, contentDescription = null, size = RiftPortraitSize.Detail)
+            RiftPortrait(
+                painter = null,
+                contentDescription = catalog.championName(myChampion, language),
+                size = RiftPortraitSize.Detail,
+            )
             Text("VS", style = MaterialTheme.typography.titleMedium)
-            RiftPortrait(painter = null, contentDescription = null, size = RiftPortraitSize.Detail)
+            RiftPortrait(
+                painter = null,
+                contentDescription = catalog.championName(opponent, language),
+                size = RiftPortraitSize.Detail,
+            )
         }
         Text(
             text = (catalog.championName(myChampion, language) ?: myChampion) + " · " +

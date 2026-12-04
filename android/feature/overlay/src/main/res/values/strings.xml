@@ -51,4 +51,5 @@
     <string name="overlay_situational">Situational</string>
     <string name="overlay_skill_order">Skill order</string>
     <string name="overlay_spells">Spells</string>
+    <string name="overlay_add_ban">Add ban</string>
 </resources>

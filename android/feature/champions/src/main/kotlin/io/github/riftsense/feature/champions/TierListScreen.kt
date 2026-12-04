@@ -157,7 +157,7 @@ private fun TierChampionTile(
     ) {
         RiftPortrait(
             painter = null,
-            contentDescription = null,
+            contentDescription = catalog.championName(champion.id, language),
             size = RiftPortraitSize.Picker,
         )
         Text(

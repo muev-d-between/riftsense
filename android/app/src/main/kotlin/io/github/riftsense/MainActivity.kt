@@ -1,5 +1,6 @@
 package io.github.riftsense
 
+import android.content.Context
 import android.graphics.Color
 import android.os.Bundle
 import androidx.activity.ComponentActivity
@@ -13,10 +14,17 @@ import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import io.github.riftsense.core.data.RiftData
+import io.github.riftsense.core.data.SettingsRepository
+import io.github.riftsense.core.data.withAppLanguage
 import io.github.riftsense.core.designsystem.theme.RiftTheme
 import io.github.riftsense.core.model.RiftSnapshot
 
 class MainActivity : ComponentActivity() {
+    override fun attachBaseContext(newBase: Context) {
+        val language = SettingsRepository(newBase).load().language
+        super.attachBaseContext(newBase.withAppLanguage(language))
+    }
+
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         enableEdgeToEdge(

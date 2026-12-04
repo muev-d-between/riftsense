@@ -6,6 +6,12 @@ All notable user-visible changes are recorded here. The format follows [Keep a C
 
 ### Added
 
+- P6 settings: System / English / Arabic app language, main role, champion pool, overlay bubble size (48–72 dp) and opacity (40–100%), automatic / Wi-Fi-only / manual data refresh, About with the Riot fan-project notice, privacy policy link, and reset-all-data confirmation.
+- P6 local crash reporting: app-private crash log, copy to clipboard, and a pre-filled GitHub issue with app version, Android version, device, and stack trace. No third-party crash SDK.
+- P6 privacy policy covering data downloads, optional GitHub reports, local storage, and crash-log contents.
+- P6 sync policy: WorkManager constraints follow the refresh setting; manual mode cancels automatic sync; the overlay reads bubble size/opacity and role/pool defaults from settings.
+- P6 accessibility: TalkBack labels for portraits, sliders, ban slots, and pool checkboxes; 130% in-app and overlay text; 200% in-app scrolling; settings goldens in English, Arabic, 130%, and 200%.
+- P6 performance and release documentation with the spec budgets, measurement method, and v1.0.0 checklist.
 - P1 Python data pipeline with JSON Schema validation, manifest SHA-256 generation, atomic publishing, and a weekly GitHub Pages workflow.
 - Bundled offline snapshot for 143 Wild Rift champions with Arabic names, items/runes/spells, full champion/role builds, matchups, and role tier lists.
 - P2 champion database: English/Arabic/alias search, role and class filters, tier badges, and responsive list rows.
@@ -36,7 +42,8 @@ All notable user-visible changes are recorded here. The format follows [Keep a C
 
 ### Verification
 
-- `cd android && ./gradlew --no-daemon clean lint testDebugUnitTest verifyRoborazziDebug assembleDebug` passes.
+- `cd android && ./gradlew --no-daemon clean lint testDebugUnitTest verifyRoborazziDebug :core:engine:jacocoTestCoverageVerification assembleDebug` passes.
+- P6 adds settings, crash-reporter, and accessibility tests plus four Settings goldens. The final P6 count is recorded in `progress.md`.
 - App and fake-game debug APKs are produced.
 - 24 pipeline tests pass, including coverage, latest-manifest, hash, schema, reference, generator-drift, and failed-publish safety checks.
 - 100 Android unit/screenshot tests pass, including 30 visual goldens (14 design catalog + 6 P2 + 5 P4 + 5 P5 overlay screens); 96 engine tests pass with 94.6% line coverage (33 golden scenarios plus the shared draft-board suite); 6 overlay geometry tests pass. Lint is clean.

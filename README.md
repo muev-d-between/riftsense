@@ -64,7 +64,29 @@ The in-app draft analyzer updates live while picks are added:
 |---|---|
 | ![Overlay setup](docs/screenshots/overlay/device_setup.png) | ![Overlay build tab](docs/screenshots/p5/p5_overlay_build_en.png) |
 
+## P6 settings and privacy preview
+
+Settings covers the app language (System / English / Arabic), main role, champion pool, overlay bubble size and opacity, automatic / Wi-Fi-only / manual data refresh, the last local crash log, About with the Riot fan-project notice, the privacy policy, and reset.
+
+| Settings | Arabic settings |
+|---|---|
+| ![Settings](docs/screenshots/p6/p6_settings_en.png) | ![Arabic settings](docs/screenshots/p6/p6_settings_ar.png) |
+
+| Large text (130%) | Large text (200%) |
+|---|---|
+| ![Settings at 130%](docs/screenshots/p6/p6_settings_en_130.png) | ![Settings at 200%](docs/screenshots/p6/p6_settings_en_200.png) |
+
+Device captures (Android 17, 411 dp wide):
+
+| English | Arabic |
+|---|---|
+| ![Settings on device](docs/screenshots/p6/device_settings.png) | ![Arabic settings on device](docs/screenshots/p6/device_settings_ar.png) |
+
+Crash logs stay in app-private storage until the user copies one or opens a pre-filled GitHub issue. See [`PRIVACY.md`](PRIVACY.md).
+
 ## Project status
+
+**P6 — Polish is complete.** Settings, accessibility, performance checks, local crash reporting, privacy policy, and the release checklist are in place. P5's real-device matrix is still an owner step, so the overlay is not formally accepted yet.
 
 **P5 — Overlay implementation is complete; owner device acceptance is pending.** The foreground service, bubble, panel, picker, QS tile, notification actions, setup flow, and fake-game harness are in place. The real-device matrix in `docs/DEVICE_TEST_CHECKLIST.md` still needs an owner run before P5 is accepted.
 
@@ -83,7 +105,7 @@ The in-app draft analyzer updates live while picks are added:
 | P3 | Draft and adaptive-build engine | Complete |
 | P4 | In-app draft UI | Complete |
 | P5 | Android floating overlay and permissions | Implementation complete; device matrix pending |
-| P6 | Settings, accessibility, performance, release polish | Planned |
+| P6 | Settings, accessibility, performance, release polish | Complete |
 | P7 | Signed APK, GitHub Releases, beta, v1.0.0 | Planned |
 | P8 | PWA for iPhone and desktop | Deferred |
 
@@ -93,7 +115,7 @@ The in-app draft analyzer updates live while picks are added:
 - **Offline-first:** bundled data must make the app useful without a connection; sync is incremental and failure-tolerant.
 - **Community-curated:** Wild Rift has no public Europe-server statistics API, so v1 uses clearly labelled community data.
 - **Game integrity:** RiftSense never reads game memory, network traffic, or process state; it never automates input or modifies the game.
-- **Privacy by default:** no account, no Riot account connection, no analytics, no ads, and no Google Play Services dependency.
+- **Privacy by default:** no account, no Riot account connection, no analytics, no ads, and no Google Play Services dependency. Crash logs stay in app-private storage until the user chooses to share one.
 - **Bilingual by design:** English and Arabic with full RTL support from day one.
 
 ## Build
@@ -183,6 +205,10 @@ Contributing guides and data-validation rules will be added as their phases land
 ## Privacy
 
 RiftSense requires no account and collects no personal data. The privacy policy will be added before the first public release. The planned app performs only data downloads and optional user-initiated GitHub issue reports.
+
+## Performance and release checks
+
+The performance budgets and measurement method are in [`docs/PERFORMANCE.md`](docs/PERFORMANCE.md). The v1.0.0 gate is tracked in [`docs/RELEASE_CHECKLIST.md`](docs/RELEASE_CHECKLIST.md).
 
 ## Disclaimer
 

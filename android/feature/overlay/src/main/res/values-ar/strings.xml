@@ -51,4 +51,5 @@
     <string name="overlay_situational">حسب الموقف</string>
     <string name="overlay_skill_order">ترتيب المهارات</string>
     <string name="overlay_spells">التعاويذ</string>
+    <string name="overlay_add_ban">أضف حظرًا</string>
 </resources>

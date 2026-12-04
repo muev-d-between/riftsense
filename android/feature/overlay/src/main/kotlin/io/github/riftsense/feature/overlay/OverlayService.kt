@@ -6,7 +6,9 @@ import android.app.NotificationChannel
 import android.app.NotificationManager
 import android.app.PendingIntent
 import android.app.Service
+import android.content.Context
 import android.content.Intent
+import android.content.SharedPreferences
 import android.content.pm.ServiceInfo
 import android.content.res.Configuration
 import android.graphics.PixelFormat
@@ -28,7 +30,10 @@ import androidx.core.content.edit
 import androidx.lifecycle.setViewTreeLifecycleOwner
 import androidx.lifecycle.setViewTreeViewModelStoreOwner
 import androidx.savedstate.setViewTreeSavedStateRegistryOwner
+import io.github.riftsense.core.data.AppSettings
 import io.github.riftsense.core.data.RiftData
+import io.github.riftsense.core.data.SettingsRepository
+import io.github.riftsense.core.data.withAppLanguage
 import io.github.riftsense.core.designsystem.theme.RiftTheme
 import io.github.riftsense.core.engine.DraftBoard
 import io.github.riftsense.core.model.ChampionCatalog
@@ -41,6 +46,11 @@ import kotlinx.coroutines.launch
 import kotlin.math.roundToInt
 
 class OverlayService : Service() {
+    override fun attachBaseContext(newBase: Context) {
+        val language = SettingsRepository(newBase).load().language
+        super.attachBaseContext(newBase.withAppLanguage(language))
+    }
+
     private val scope = CoroutineScope(SupervisorJob() + Dispatchers.Main)
     private lateinit var windowManager: WindowManager
     private var bubbleView: ComposeView? = null
@@ -54,6 +64,11 @@ class OverlayService : Service() {
     private var snapshotState by mutableStateOf<RiftSnapshot?>(null)
     private var loadFailed by mutableStateOf(false)
     private var boardState by mutableStateOf(DraftBoard())
+    private var appSettings = AppSettings()
+    private lateinit var settingsRepository: SettingsRepository
+    private val settingsListener = SharedPreferences.OnSharedPreferenceChangeListener { _, _ ->
+        applySettings(settingsRepository.load())
+    }
     private var catalog: ChampionCatalog? = null
     private var panelOpen = false
     private var closeActive by mutableStateOf(false)
@@ -68,6 +83,13 @@ class OverlayService : Service() {
         super.onCreate()
         running = true
         windowManager = getSystemService(WINDOW_SERVICE) as WindowManager
+        settingsRepository = SettingsRepository(this)
+        appSettings = settingsRepository.load()
+        settingsRepository.registerListener(settingsListener)
+        boardState = DraftBoard(
+            myRole = appSettings.mainRole,
+            championPool = appSettings.championPool,
+        )
         createChannel()
         startForegroundCompat()
         loadData()
@@ -104,7 +126,7 @@ class OverlayService : Service() {
         val safe = OverlayGeometry.clampBubble(
             params.x,
             params.y,
-            dp(56),
+            dp(appSettings.bubbleSizeDp),
             bounds.first,
             bounds.second,
             statusBarHeight(),
@@ -119,11 +141,48 @@ class OverlayService : Service() {
 
     override fun onDestroy() {
         running = false
+        if (::settingsRepository.isInitialized) {
+            settingsRepository.unregisterListener(settingsListener)
+        }
         closePanel()
         removeCloseTarget()
         removeBubble()
         scope.cancel()
         super.onDestroy()
+    }
+
+    private fun applySettings(updated: AppSettings) {
+        appSettings = updated
+        boardState = boardState.copy(
+            myRole = updated.mainRole,
+            championPool = updated.championPool,
+        )
+        val view = bubbleView ?: return
+        val params = bubbleParams ?: return
+        val size = dp(updated.bubbleSizeDp)
+        if (params.width == size && params.height == size) {
+            params.alpha = updated.bubbleOpacity
+            windowManager.updateViewLayout(view, params)
+            return
+        }
+        val bounds = screenBounds()
+        val safe = OverlayGeometry.clampBubble(
+            params.x,
+            params.y,
+            size,
+            bounds.first,
+            bounds.second,
+            statusBarHeight(),
+            navigationBarHeight(),
+            dp(8),
+        )
+        params.width = size
+        params.height = size
+        params.x = safe.x
+        params.y = safe.y
+        params.alpha = updated.bubbleOpacity
+        windowManager.updateViewLayout(view, params)
+        savePosition(safe.x, safe.y)
     }
 
     private fun loadData() {
@@ -159,7 +218,7 @@ class OverlayService : Service() {
             setOnTouchListener { _, event -> handleBubbleTouch(event) }
         }
         val bounds = screenBounds()
-        val size = dp(56)
+        val size = dp(appSettings.bubbleSizeDp)
         val params = WindowManager.LayoutParams(
             size,
             size,
@@ -183,7 +242,7 @@ class OverlayService : Service() {
             )
             x = safe.x
             y = safe.y
-            alpha = 0.8f
+            alpha = appSettings.bubbleOpacity
         }
         windowManager.addView(view, params)
         bubbleView = view
@@ -245,7 +304,7 @@ class OverlayService : Service() {
         val view = bubbleView ?: return
         val params = bubbleParams ?: return
         val bounds = screenBounds()
-        val size = dp(56)
+        val size = dp(appSettings.bubbleSizeDp)
         params.x = (params.x + dx.roundToInt()).coerceIn(
             0,
             (bounds.first - size - dp(8)).coerceAtLeast(0),
@@ -261,7 +320,7 @@ class OverlayService : Service() {
     private fun finishBubbleDrag() {
         val params = bubbleParams ?: return
         val bounds = screenBounds()
-        val size = dp(56)
+        val size = dp(appSettings.bubbleSizeDp)
         val overClose = closeActive
         removeCloseTarget()
         if (overClose) {
@@ -271,7 +330,7 @@ class OverlayService : Service() {
         val snapped = OverlayGeometry.snapBubble(params.x, params.y, size, bounds.first, dp(8))
         params.x = snapped.x
         params.y = snapped.y
-        params.alpha = 0.8f
+        params.alpha = appSettings.bubbleOpacity
         bubbleView?.let {
             windowManager.updateViewLayout(it, params)
             it.performHapticFeedback(HapticFeedbackConstants.CLOCK_TICK)

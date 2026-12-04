@@ -93,12 +93,22 @@ fun DraftScreen(
     modifier: Modifier = Modifier,
     initialBoard: DraftBoard = DraftBoard(),
     initialFirstVisibleItemIndex: Int = 0,
+    defaultRole: String = "mid",
+    initialPool: Set<String> = emptySet(),
 ) {
     val spacing = LocalRiftSpacing.current
     val language = LocalConfiguration.current.locales[0].language
     val engine = remember(snapshot) { DraftEngine(snapshot) }
     val adaptive = remember(snapshot) { AdaptiveBuildEngine(snapshot) }
-    var board by remember { mutableStateOf(initialBoard) }
+    var board by remember {
+        mutableStateOf(
+            if (initialBoard == DraftBoard()) {
+                DraftBoard(myRole = defaultRole, championPool = initialPool)
+            } else {
+                initialBoard
+            },
+        )
+    }
     var pickerTarget by remember { mutableStateOf<DraftTarget?>(null) }
     val listState = rememberLazyListState(initialFirstVisibleItemIndex)
     val analysis = remember(board) { engine.analyze(board.toEngineState()) }
@@ -153,7 +163,14 @@ fun DraftScreen(
                     style = MaterialTheme.typography.headlineSmall,
                     color = MaterialTheme.colorScheme.onBackground,
                 )
-                TextButton(onClick = { board = DraftBoard() }) {
+                TextButton(
+                    onClick = {
+                        board = DraftBoard(
+                            myRole = board.myRole,
+                            championPool = board.championPool,
+                        )
+                    },
+                ) {
                     Text(stringResource(R.string.reset))
                 }
             }
@@ -375,7 +392,7 @@ private fun RecommendationCard(
             )
             RiftPortrait(
                 painter = null,
-                contentDescription = null,
+                contentDescription = catalog.championName(recommendation.championId, language),
                 size = RiftPortraitSize.Picker,
             )
             Column(modifier = Modifier.weight(1f)) {
@@ -465,7 +482,7 @@ private fun CountersCard(
                 ) {
                     RiftPortrait(
                         painter = null,
-                        contentDescription = null,
+                        contentDescription = catalog.championName(counter.championId, language),
                         size = RiftPortraitSize.Picker,
                     )
                     Text(

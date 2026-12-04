@@ -54,7 +54,17 @@
 
 **P5 CI passed:** Android run [47417037370](https://github.com/muev-d-between/riftsense/actions/runs/47417037370) passed in 3m48s (lint, 202 tests, 30 goldens, engine coverage gate, APKs). Data is unchanged from the green P3 snapshot.
 
-**Next:** Stop at P5 implementation. Owner runs `docs/DEVICE_TEST_CHECKLIST.md` on the real-device matrix; P5 is not accepted until that passes. Do not start P6 automatically.
+**P6 settings complete:** `:core:data` has a persisted `AppSettings` model (System/English/Arabic language, main role, champion pool, bubble size 48–72 dp, opacity 40–100%, Auto/Wi-Fi-only/Manual refresh) with round-trip, normalization, reset, and listener tests. The Settings tab covers language chips, role chips, a searchable champion-pool dialog with checkbox semantics, sliders with TalkBack descriptions, refresh mode, refresh-now, local crash log, About with the exact Riot notice, privacy/GitHub links, and reset confirmation. Language changes recreate the activity with the chosen locale on API 26+; reset clears settings, downloaded snapshots, overlay position, crash log, reschedules sync, stops the overlay, and recreates the activity. Draft defaults and the overlay bubble size/opacity read from settings; the overlay listens for live settings changes.
+
+**P6 crash and privacy complete:** `CrashReporter` writes the app version, Android version, device, and stack trace only to app-private storage, copies to the clipboard, and opens a pre-filled GitHub issue. `PRIVACY.md` covers downloads, optional GitHub reports, local storage, and crash-log contents. No analytics, ads, account, Play Services, or game interaction.
+
+**P6 accessibility complete:** TalkBack labels were added for champion portraits in lists, tiers, draft counters, overlay slots, overlay picks, overlay matchups, ban slots, and empty overlay bans. Pool rows use a single toggleable checkbox semantic. Settings sliders expose localized descriptions. The Settings screen wraps role/language/refresh chips instead of clipping at 130%/200%; goldens cover English, Arabic, 130%, and 200% text.
+
+**P6 performance:** cold start is 117–335 ms on the release-style build (145–474 ms debug) on the Android 17 emulator. The overlay process is 75.9 MB PSS in the release-style build (123.5 MB debug) with the activity finished, versus a 79.2 MB app baseline; still above the 60 MB target until R8 in P7. The Java heap is 10.1 MB. Panel latency is not yet measured. Budgets and results are in `docs/PERFORMANCE.md`.
+
+**P6 local gate passed:** 212 tests (72 app, 17 core data, 21 design system, 96 engine, 6 overlay geometry), 34 Roborazzi goldens (30 previous + 4 P6 settings), engine line coverage 94.6%, lint 0 errors and 0 warnings, debug APK + release-style APK built. Device proof: `docs/screenshots/p6/device_settings.png`; goldens in `docs/screenshots/p6/`.
+
+**Next:** Owner runs `docs/DEVICE_TEST_CHECKLIST.md` on the real-device matrix; P5 is not accepted until that passes. Then start P7 release work only when the owner confirms. Do not start P7 automatically.
 
 **Pending:** Seed build quality is plausible but not champion-optimal; community verification remains. Branch protection remains recommended but not enabled. Runtime review on API 26–34 is deferred to the P5 device matrix. Filled/results P4 device automation was limited by the shared chat device; deterministic goldens cover those states. GitHub Actions run lists on the public repo may retain old private-run links.
 

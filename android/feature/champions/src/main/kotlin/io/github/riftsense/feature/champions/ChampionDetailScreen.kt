@@ -420,7 +420,7 @@ private fun MatchupRow(catalog: ChampionCatalog, entry: MatchupEntry, language: 
     ) {
         RiftPortrait(
             painter = null,
-            contentDescription = null,
+            contentDescription = catalog.championName(entry.id, language),
             size = RiftPortraitSize.List,
         )
         Text(

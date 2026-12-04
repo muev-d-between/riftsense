@@ -1,5 +1,7 @@
 package io.github.riftsense
 
+import android.app.Activity
+import android.content.Context
 import androidx.activity.compose.BackHandler
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.fillMaxSize
@@ -15,6 +17,9 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.stringResource
+import androidx.core.content.edit
+import io.github.riftsense.core.data.AppSettings
+import io.github.riftsense.core.data.SettingsRepository
 import io.github.riftsense.core.data.toStatus
 import io.github.riftsense.core.designsystem.component.RiftDestination
 import io.github.riftsense.core.designsystem.component.RiftErrorState
@@ -28,12 +33,14 @@ import io.github.riftsense.feature.champions.ChampionListScreen
 import io.github.riftsense.feature.champions.TierListScreen
 import io.github.riftsense.feature.draft.DraftScreen
 import io.github.riftsense.feature.overlay.OverlayController
+import java.io.File
 
 private enum class AppTab {
     Home,
     Draft,
     Champions,
     TierList,
+    Settings,
 }
 
 enum class RiftStartTab {
@@ -41,6 +48,7 @@ enum class RiftStartTab {
     Draft,
     Champions,
     TierList,
+    Settings,
 }
 
 @Composable
@@ -55,6 +63,7 @@ fun RiftRoot(
 ) {
     val context = LocalContext.current
     var setupOpen by rememberSaveable { mutableStateOf(initialSetup) }
+    var settings by remember { mutableStateOf(SettingsRepository(context).load()) }
     LaunchedEffect(initialStartOverlay) {
         if (initialStartOverlay && !OverlayController.start(context)) {
             setupOpen = true
@@ -101,6 +110,7 @@ fun RiftRoot(
         RiftDestination(stringResource(R.string.nav_draft), RiftIcons.Bolt),
         RiftDestination(stringResource(R.string.nav_champions), RiftIcons.Person),
         RiftDestination(stringResource(R.string.nav_tier_list), RiftIcons.TrendUp),
+        RiftDestination(stringResource(R.string.settings_title), RiftIcons.Settings),
     )
     var tabName by rememberSaveable { mutableStateOf(initialTab.name) }
     var detailId by rememberSaveable { mutableStateOf<String?>(null) }
@@ -151,6 +161,8 @@ fun RiftRoot(
             AppTab.Draft -> DraftScreen(
                 snapshot = snapshot,
                 catalog = catalog,
+                defaultRole = settings.mainRole,
+                initialPool = settings.championPool,
             )
 
             AppTab.Champions -> ChampionListScreen(
@@ -169,6 +181,33 @@ fun RiftRoot(
                     detailRole = role
                     detailReturnTab = AppTab.TierList.name
                 },
+            )
+
+            AppTab.Settings -> SettingsScreen(
+                settings = settings,
+                catalog = catalog,
+                patch = snapshot.patch,
+                onSettingsChange = { updated ->
+                    val normalized = updated.normalized()
+                    val refreshChanged = settings.refreshMode != normalized.refreshMode
+                    val languageChanged = settings.language != normalized.language
+                    SettingsRepository(context).save(normalized)
+                    settings = normalized
+                    if (refreshChanged) SyncScheduler.schedule(context)
+                    if (languageChanged) (context as? Activity)?.recreate()
+                },
+                onReset = {
+                    SettingsRepository(context).reset()
+                    context.getSharedPreferences("riftsense_overlay", Context.MODE_PRIVATE)
+                        .edit { clear() }
+                    File(context.filesDir, "rift-data").deleteRecursively()
+                    CrashReporter.clear(context)
+                    OverlayController.stop(context)
+                    runCatching { SyncScheduler.schedule(context) }
+                    settings = AppSettings()
+                    (context as? Activity)?.recreate()
+                },
+                onRefresh = { SyncScheduler.syncNow(context) },
             )
         }
     }
