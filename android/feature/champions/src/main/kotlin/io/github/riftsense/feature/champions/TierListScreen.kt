@@ -37,6 +37,7 @@ import io.github.riftsense.core.designsystem.component.RiftPortraitSize
 import io.github.riftsense.core.designsystem.component.RiftTierBadge
 import io.github.riftsense.core.designsystem.theme.LocalRiftSpacing
 import io.github.riftsense.core.designsystem.theme.RiftIcons
+import io.github.riftsense.core.model.ChampionCatalog
 import io.github.riftsense.core.model.Champion
 
 @OptIn(ExperimentalLayoutApi::class)

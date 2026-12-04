@@ -4,6 +4,13 @@ Autonomous decisions made where the specification leaves a choice, as required b
 
 ## 2026-12-04
 
+- **P4 shared catalog:** `ChampionCatalog` moved from `:feature:champions` to `:core:model`; both champions and draft use one normalized EN/AR/alias search and lookup implementation.
+- **P4 draft board:** portrait state uses five fixed role slots per team plus ten bans; the ally slot matching `myRole` is the "You" slot and is passed to the engine as `myChampion`, never as an ally.
+- **P4 picker:** one tap opens the modal picker, one tap selects; search and role chips reuse the same catalog, star toggles the champion pool, and clear/remove is explicit.
+- **P4 live results:** the `DraftEngine` runs on every board mutation with no analyze button; recommendations, counters, composition reports, estimate, and adaptive build are one scrollable screen.
+- **P4 adaptive build:** `AdaptiveBuildEngine` receives the live enemy team; the card shows base vs adjusted status, item changes, and localized rule reasons.
+- **P4 proof:** five Roborazzi goldens (empty EN/AR, filled board, results, build) plus an Android 17 draft-board capture; device automation was limited by the shared chat device, so filled/results proof is the deterministic golden set.
+
 - **P3 engine contract:** `:core:engine` is pure Kotlin/JVM with no Android dependency. `DraftEngine` consumes `RiftSnapshot`, optional `StatsProvider`, and `EngineConfig`; `AdaptiveBuildEngine` consumes `BuildRules`.
 - **P3 curated/numeric blend:** Missing matchups and synergy are neutral (`0`); curated deltas are `rating * 0.02`; when both curated and numeric samples exist, the configured 0.6 curated / 0.4 numeric blend applies.
 - **P3 composition fit:** `TeamComposition.fitScore` rewards frontline, damage balance, engage, and CC gaps; penalties are applied only when a team has no higher-priority gaps and a candidate reinforces one-sided damage.

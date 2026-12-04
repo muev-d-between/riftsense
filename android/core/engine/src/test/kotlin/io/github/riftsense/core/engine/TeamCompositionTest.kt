@@ -18,12 +18,18 @@ class TeamCompositionTest {
             champion("ad", damage = "AD", frontline = 0, engage = 0, cc = 1, peel = 0, waveclear = 1),
         )
         val profile = TeamComposition.profile(team, config)
+        assertEquals(3, profile.championCount)
         assertEquals(1.5 / 3.0, profile.apShare, 0.0001)
         assertEquals(3.0, profile.frontline, 0.0001)
         assertEquals(3.0, profile.engage, 0.0001)
         assertEquals(6.0, profile.cc, 0.0001)
         assertEquals(1.0, profile.peel, 0.0001)
         assertEquals(6.0, profile.waveclear, 0.0001)
+    }
+
+    @Test
+    fun emptyTeamHasZeroChampionCount() {
+        assertEquals(0, TeamComposition.profile(emptyList(), config).championCount)
     }
 
     @Test

@@ -67,6 +67,7 @@ data class CounterPick(
 )
 
 data class TeamProfile(
+    val championCount: Int = 0,
     val apShare: Double = 0.0,
     val frontline: Double = 0.0,
     val engage: Double = 0.0,

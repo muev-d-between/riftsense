@@ -1,22 +1,22 @@
-package io.github.riftsense.feature.champions
+package io.github.riftsense.core.model
 
-import io.github.riftsense.core.model.ArabicNamesFile
-import io.github.riftsense.core.model.Build
-import io.github.riftsense.core.model.Champion
-import io.github.riftsense.core.model.ChampionTags
-import io.github.riftsense.core.model.ChampionsFile
-import io.github.riftsense.core.model.ItemSelection
-import io.github.riftsense.core.model.ItemsFile
-import io.github.riftsense.core.model.LocalizedName
-import io.github.riftsense.core.model.MatchupEntry
-import io.github.riftsense.core.model.MatchupFile
-import io.github.riftsense.core.model.NamedEntity
-import io.github.riftsense.core.model.RiftSnapshot
-import io.github.riftsense.core.model.RuneSelection
-import io.github.riftsense.core.model.RunesFile
-import io.github.riftsense.core.model.SkillOrder
-import io.github.riftsense.core.model.SpellsFile
-import io.github.riftsense.core.model.TierFile
+ArabicNamesFile
+Build
+Champion
+ChampionTags
+ChampionsFile
+ItemSelection
+ItemsFile
+LocalizedName
+MatchupEntry
+MatchupFile
+NamedEntity
+RiftSnapshot
+RuneSelection
+RunesFile
+SkillOrder
+SpellsFile
+TierFile
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertNull
 import org.junit.Assert.assertTrue

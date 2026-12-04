@@ -42,7 +42,11 @@
 
 **P3 CI and hosting passed:** Android run [47400816538](https://github.com/muev-d-between/riftsense/actions/runs/47400816538) passed in 2m16s; Data run [47400816764](https://github.com/muev-d-between/riftsense/actions/runs/47400816764) passed and published **430 files**. The live `v1/latest/manifest.json` is patch `7.3g`, generatedAt `2026-12-04T18:44:01Z`; `engine_config.json` and `build_rules.json` (10 rules) are live.
 
-**Next:** Stop at P3. P4 (in-app draft UI) is not started; do not begin automatically.
+**P4 draft UI complete:** portrait board with five ally/enemy role slots and ten bans, "You" my-role slot, EN/AR searchable picker with role chips and pool stars, live recommendations with expandable breakdowns/reasons, counters, ally/enemy composition reports, clamped estimate, and adaptive-build card with rule reasons. Draft tab and home quick action are wired.
+
+**P4 local gate passed:** 24 pipeline tests + validation; 96 Android unit/screenshot tests (including 25 Roborazzi goldens: 14 catalog + 6 P2 + 5 P4); 86 engine tests at 96.64% line coverage; 10 draft-board tests; lint 0; debug APKs built. Device proof: `docs/screenshots/p4/device_draft_board.png`; filled/results/build proof is in `docs/screenshots/p4/p4_draft_*.png`.
+
+**Next:** Push P4 and verify Android + Data workflows. Data is unchanged at 430 files. Then stop at P4; do not start P5 automatically.
 
 **Pending:** Seed build quality is plausible but not champion-optimal; community verification remains. Branch protection remains recommended but not enabled. Runtime review on API 26–34 is deferred to the P5 device matrix. GitHub Actions run lists on the public repo may retain old private-run links.
 

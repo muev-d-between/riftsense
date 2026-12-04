@@ -5,7 +5,7 @@ import com.github.takahirom.roborazzi.RoborazziOptions
 import com.github.takahirom.roborazzi.captureRoboImage
 import io.github.riftsense.core.data.SnapshotStore
 import io.github.riftsense.core.designsystem.theme.RiftTheme
-import io.github.riftsense.feature.champions.ChampionCatalog
+import io.github.riftsense.core.model.ChampionCatalog
 import io.github.riftsense.feature.champions.ChampionDetailScreen
 import io.github.riftsense.feature.champions.ChampionListScreen
 import io.github.riftsense.feature.champions.TierListScreen

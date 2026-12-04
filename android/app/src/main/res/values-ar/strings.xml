@@ -11,6 +11,7 @@
         <item quantity="other">إصدار %1$s · %2$d بطل · مجتمعي</item>
     </plurals>
     <string name="nav_home">الرئيسية</string>
+    <string name="nav_draft">الاختيار</string>
     <string name="nav_champions">الأبطال</string>
     <string name="nav_tier_list">قائمة التصنيف</string>
     <string name="home_hero_title">اختَر بثقة</string>
@@ -19,7 +20,7 @@
     <string name="home_champions_body">تصفّح كل بطل وبنائه ومواجهاته.</string>
     <string name="home_tier_body">شاهد تصنيف كل دور.</string>
     <string name="home_draft_title">محلل الاختيار</string>
-    <string name="home_draft_body">قادم في تحديث الاختيار.</string>
+    <string name="home_draft_body">حلّل الاختيارات وعدّل بناؤك لحظيًا.</string>
     <string name="data_load_error">تعذر تحميل البيانات.</string>
     <string name="retry">إعادة المحاولة</string>
 </resources>

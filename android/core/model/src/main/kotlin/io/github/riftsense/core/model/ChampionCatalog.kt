@@ -1,11 +1,5 @@
-package io.github.riftsense.feature.champions
+package io.github.riftsense.core.model
 
-import io.github.riftsense.core.model.Build
-import io.github.riftsense.core.model.Champion
-import io.github.riftsense.core.model.LocalizedName
-import io.github.riftsense.core.model.MatchupEntry
-import io.github.riftsense.core.model.MatchupFile
-import io.github.riftsense.core.model.RiftSnapshot
 import java.util.Locale
 
 class ChampionCatalog(private val snapshot: RiftSnapshot) {

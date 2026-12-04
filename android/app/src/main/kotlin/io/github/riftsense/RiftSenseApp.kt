@@ -29,6 +29,7 @@ import io.github.riftsense.core.model.DataStatus
 fun RiftSenseApp(
     modifier: Modifier = Modifier,
     dataStatus: DataStatus? = null,
+    onOpenDraft: (() -> Unit)? = null,
     onOpenChampions: (() -> Unit)? = null,
     onOpenTierList: (() -> Unit)? = null,
 ) {
@@ -105,7 +106,7 @@ fun RiftSenseApp(
                 }
             }
             item {
-                RiftCard {
+                RiftCard(onClick = onOpenDraft) {
                     RiftSectionHeader(
                         title = stringResource(R.string.home_draft_title),
                         supportingText = stringResource(R.string.home_draft_body),

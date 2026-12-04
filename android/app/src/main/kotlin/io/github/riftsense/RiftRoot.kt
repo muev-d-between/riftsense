@@ -20,19 +20,22 @@ import io.github.riftsense.core.designsystem.component.RiftNavigationSuite
 import io.github.riftsense.core.designsystem.theme.LocalRiftSpacing
 import io.github.riftsense.core.designsystem.theme.RiftIcons
 import io.github.riftsense.core.model.RiftSnapshot
-import io.github.riftsense.feature.champions.ChampionCatalog
+import io.github.riftsense.core.model.ChampionCatalog
 import io.github.riftsense.feature.champions.ChampionDetailScreen
 import io.github.riftsense.feature.champions.ChampionListScreen
 import io.github.riftsense.feature.champions.TierListScreen
+import io.github.riftsense.feature.draft.DraftScreen
 
 private enum class AppTab {
     Home,
+    Draft,
     Champions,
     TierList,
 }
 
 enum class RiftStartTab {
     Home,
+    Draft,
     Champions,
     TierList,
 }
@@ -68,6 +71,7 @@ fun RiftRoot(
     val catalog = remember(snapshot) { ChampionCatalog(snapshot) }
     val destinations = listOf(
         RiftDestination(stringResource(R.string.nav_home), RiftIcons.Home),
+        RiftDestination(stringResource(R.string.nav_draft), RiftIcons.Bolt),
         RiftDestination(stringResource(R.string.nav_champions), RiftIcons.Person),
         RiftDestination(stringResource(R.string.nav_tier_list), RiftIcons.TrendUp),
     )
@@ -110,8 +114,14 @@ fun RiftRoot(
         when (tab) {
             AppTab.Home -> RiftSenseApp(
                 dataStatus = snapshot.toStatus(),
+                onOpenDraft = { tabName = AppTab.Draft.name },
                 onOpenChampions = { tabName = AppTab.Champions.name },
                 onOpenTierList = { tabName = AppTab.TierList.name },
+            )
+
+            AppTab.Draft -> DraftScreen(
+                snapshot = snapshot,
+                catalog = catalog,
             )
 
             AppTab.Champions -> ChampionListScreen(

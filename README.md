@@ -42,7 +42,21 @@ F1 and F2 are live: searchable champion database, per-role detail pages, and rol
 
 Device captures are in [`docs/screenshots/p2/`](docs/screenshots/p2/).
 
+## P4 draft preview
+
+The in-app draft analyzer updates live while picks are added:
+
+| Draft board | Live results |
+|---|---|
+| ![Draft board](docs/screenshots/p4/p4_draft_filled_en.png) | ![Draft results](docs/screenshots/p4/p4_draft_results_en.png) |
+
+| Adaptive build | Arabic board |
+|---|---|
+| ![Adaptive build](docs/screenshots/p4/p4_draft_build_en.png) | ![Arabic draft board](docs/screenshots/p4/p4_draft_empty_ar.png) |
+
 ## Project status
+
+**P4 — In-app draft UI is complete.** Five role slots per team, ten bans, a searchable EN/AR picker, live recommendations, counters, composition reports, a clamped estimate, and an adaptive-build card all run on the P3 engine.
 
 **P3 — Draft engine is complete.** The pure Kotlin engine ranks picks with lane/team/synergy/comp-fit/pool signals, reports both team compositions, produces a clamped draft estimate, renders localized reasons, calculates percentile tiers, and adapts builds with data-driven F4 rules.
 
@@ -55,7 +69,7 @@ Device captures are in [`docs/screenshots/p2/`](docs/screenshots/p2/).
 | P1 | Data pipeline, validation, publishing, bundled snapshot | Complete |
 | P2 | Champions and tier list | Complete |
 | P3 | Draft and adaptive-build engine | Complete |
-| P4 | In-app draft UI | Planned |
+| P4 | In-app draft UI | Complete |
 | P5 | Android floating overlay and permissions | Planned |
 | P6 | Settings, accessibility, performance, release polish | Planned |
 | P7 | Signed APK, GitHub Releases, beta, v1.0.0 | Planned |
@@ -110,7 +124,7 @@ cd android
 ./gradlew :core:engine:test :core:engine:jacocoTestCoverageVerification
 ```
 
-The engine has 85 tests (33 golden scenarios) and 96.63% line coverage. The JaCoCo gate fails below 90%.
+The engine has 86 tests (33 golden scenarios) and 96.64% line coverage. The JaCoCo gate fails below 90%.
 
 ### Data pipeline
 

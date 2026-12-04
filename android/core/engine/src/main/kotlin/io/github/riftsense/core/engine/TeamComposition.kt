@@ -26,6 +26,7 @@ object TeamComposition {
             waveclear += tags?.waveclear ?: 0
         }
         return TeamProfile(
+            championCount = champions.size,
             apShare = apPoints / champions.size,
             frontline = frontline,
             engage = engage,
