@@ -8,6 +8,10 @@ no Riot account connection, and no Google Play Services dependency.
 - **Data downloads:** the app fetches the published RiftSense JSON snapshot from
   its configured static host. The host receives ordinary HTTP request metadata
   (such as IP address and user agent) like any static website.
+- **Update check:** at most once per day, the app asks the public GitHub
+  Releases API for the latest RiftSense release. GitHub receives ordinary HTTP
+  request metadata such as IP address and user agent. No draft, settings, or
+  device identifier is sent.
 - **Optional GitHub reports:** when you tap **Report a problem** or **Report
   crash on GitHub**, the app opens a pre-filled GitHub issue in your browser.
   Nothing is submitted until you review and press Submit on GitHub.
@@ -27,8 +31,8 @@ no Riot account connection, and no Google Play Services dependency.
 ## Stored on the device
 
 - The bundled/downloaded data snapshot.
-- Settings, app language, champion pool, overlay position, and the most recent
-  crash log.
+- Settings, app language, champion pool, overlay position, the last update
+  check time, and the most recent crash log.
 - These are removed by **Settings → Reset all data**, except the bundled
   snapshot that ships with the app.
 

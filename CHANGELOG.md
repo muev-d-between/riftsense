@@ -6,6 +6,9 @@ All notable user-visible changes are recorded here. The format follows [Keep a C
 
 ### Added
 
+- P7 signed GitHub Releases: tag-driven workflow builds an R8-minified APK, verifies the signature, writes SHA-256, and publishes release notes. Version name/code are tag- and run-derived.
+- P7 in-app update check: at most once per day, reads GitHub Releases, skips prereleases for stable builds, and shows a dismissible Home banner with release notes and a manual download link.
+- P7 release documentation: Arabic README, contributing and data-contribution guides, code of conduct, issue templates, pull-request template, owner signing steps, and release checklist.
 - P6 settings: System / English / Arabic app language, main role, champion pool, overlay bubble size (48–72 dp) and opacity (40–100%), automatic / Wi-Fi-only / manual data refresh, About with the Riot fan-project notice, privacy policy link, and reset-all-data confirmation.
 - P6 local crash reporting: app-private crash log, copy to clipboard, and a pre-filled GitHub issue with app version, Android version, device, and stack trace. No third-party crash SDK.
 - P6 privacy policy covering data downloads, optional GitHub reports, local storage, and crash-log contents.
@@ -49,6 +52,7 @@ All notable user-visible changes are recorded here. The format follows [Keep a C
 
 - `cd android && ./gradlew --no-daemon clean lint testDebugUnitTest verifyRoborazziDebug :core:engine:jacocoTestCoverageVerification assembleDebug` passes.
 - P6 adds settings, crash-reporter, and accessibility tests plus four Settings goldens. The final P6 count is recorded in `progress.md`; Android CI run `47424596244` passes on `414d312`.
+- P7 adds update-checker, state-store, banner, and release-config tests. The P7 gate is 227 tests and 36 goldens; the signed R8 release builds at 3.1 MB, verifies with `apksigner`, and measures 37.7–43.6 MB PSS for the overlay process (under the 60 MB target).
 - App and fake-game debug APKs are produced.
 - 24 pipeline tests pass, including coverage, latest-manifest, hash, schema, reference, generator-drift, and failed-publish safety checks.
 - 100 Android unit/screenshot tests pass, including 30 visual goldens (14 design catalog + 6 P2 + 5 P4 + 5 P5 overlay screens); 96 engine tests pass with 94.6% line coverage (33 golden scenarios plus the shared draft-board suite); 6 overlay geometry tests pass. Lint is clean.

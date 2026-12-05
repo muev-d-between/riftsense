@@ -11,6 +11,18 @@ val publicApplicationId = "io.github.$normalizedOwner.riftsense"
 val repositoryUrl = "https://github.com/$ownerGithub/$repoName"
 val issuesUrl = "$repositoryUrl/issues"
 val dataBaseUrl = "https://$ownerGithub.github.io/$repoName/v1/"
+val appVersionName = providers.gradleProperty("VERSION_NAME").orNull ?: "1.0.0"
+val appVersionCode = providers.gradleProperty("VERSION_CODE").orNull?.toIntOrNull() ?: 1
+val releaseKeystorePath = providers.environmentVariable("RIFTSENSE_KEYSTORE_FILE").orNull
+val releaseStorePassword = providers.environmentVariable("RIFTSENSE_STORE_PASSWORD").orNull
+val releaseKeyAlias = providers.environmentVariable("RIFTSENSE_KEY_ALIAS").orNull
+val releaseKeyPassword = providers.environmentVariable("RIFTSENSE_KEY_PASSWORD").orNull
+val hasReleaseSigning = listOf(
+    releaseKeystorePath,
+    releaseStorePassword,
+    releaseKeyAlias,
+    releaseKeyPassword,
+).all { !it.isNullOrBlank() }
 
 fun buildConfigString(value: String): String =
     "\"${value.replace("\\", "\\\\").replace("\"", "\\\"")}\""
@@ -22,12 +34,23 @@ android {
     }
     buildToolsVersion = "37.0.0"
 
+    signingConfigs {
+        if (hasReleaseSigning) {
+            create("release") {
+                storeFile = file(releaseKeystorePath!!)
+                storePassword = releaseStorePassword
+                keyAlias = releaseKeyAlias
+                keyPassword = releaseKeyPassword
+            }
+        }
+    }
+
     defaultConfig {
         applicationId = publicApplicationId
         minSdk = 26
         targetSdk = 37
-        versionCode = 1
-        versionName = "0.1.0"
+        versionCode = appVersionCode
+        versionName = appVersionName
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
 
@@ -42,6 +65,18 @@ android {
     buildFeatures {
         compose = true
         buildConfig = true
+    }
+
+    buildTypes {
+        release {
+            isMinifyEnabled = true
+            isShrinkResources = true
+            proguardFiles(
+                getDefaultProguardFile("proguard-android-optimize.txt"),
+                "proguard-rules.pro",
+            )
+            signingConfig = signingConfigs.findByName("release")
+        }
     }
 
     compileOptions {

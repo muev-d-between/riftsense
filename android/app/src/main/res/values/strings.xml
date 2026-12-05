@@ -96,4 +96,9 @@
     <string name="settings_disclaimer">RiftSense was created under Riot Games\' \"Legal Jibber Jabber\" policy using assets owned by Riot Games. Riot Games does not endorse or sponsor this project.</string>
     <string name="settings_bubble_size_description">Bubble size, %1$d dp</string>
     <string name="settings_bubble_opacity_description">Bubble opacity, %1$d%%</string>
+    <string name="update_available">Update available</string>
+    <string name="update_version">Version %1$s is ready</string>
+    <string name="update_whats_new">What\'s new</string>
+    <string name="update_download">Download</string>
+    <string name="update_later">Later</string>
 </resources>

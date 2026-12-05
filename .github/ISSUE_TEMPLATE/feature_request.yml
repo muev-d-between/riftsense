@@ -1,0 +1,31 @@
+name: Feature request
+description: Suggest an improvement that does not read or automate the game.
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or use case
+      description: What are you trying to do during champion select or before a match?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed solution
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+  - type: checkboxes
+    id: constraints
+    attributes:
+      label: Project constraints
+      options:
+        - label: This does not require reading game memory, screen capture without consent, or automating game input.
+          required: true
+        - label: This does not require an account, analytics, ads, or Google Play Services.
+          required: true

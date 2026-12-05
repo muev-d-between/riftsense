@@ -8,6 +8,8 @@ object AppConfig {
     val repositoryUrl: String = BuildConfig.REPOSITORY_URL
     val issuesUrl: String = BuildConfig.ISSUES_URL
     val dataBaseUrl: String = BuildConfig.DATA_BASE_URL
+    val releasesApiUrl: String = "https://api.github.com/repos/$ownerGithub/$repoName/releases"
+    val latestReleaseUrl: String = "$repositoryUrl/releases/latest"
     val packageName: String = BuildConfig.APP_ID
 
     fun normalizedOwnerFor(owner: String): String =

@@ -1,6 +1,7 @@
 package io.github.riftsense
 
 import org.junit.Assert.assertEquals
+import org.junit.Assert.assertTrue
 import org.junit.Test
 
 class AppConfigTest {
@@ -29,6 +30,20 @@ class AppConfigTest {
             "https://${AppConfig.ownerGithub}.github.io/${AppConfig.repoName}/v1/",
             AppConfig.dataBaseUrl,
         )
+        assertEquals(
+            "https://api.github.com/repos/${AppConfig.ownerGithub}/${AppConfig.repoName}/releases",
+            AppConfig.releasesApiUrl,
+        )
+        assertEquals(
+            "${AppConfig.repositoryUrl}/releases/latest",
+            AppConfig.latestReleaseUrl,
+        )
+    }
+
+    @Test
+    fun versionIsReleaseReady() {
+        assertEquals("1.0.0", BuildConfig.VERSION_NAME)
+        assertTrue(BuildConfig.VERSION_CODE >= 1)
     }
 
     @Test

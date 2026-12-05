@@ -19,7 +19,9 @@ captures/
 
 # Secrets and signing
 *.jks
+*.jks.base64
 *.keystore
+*.keystore.base64
 keystore.properties
 .env
 .env.*

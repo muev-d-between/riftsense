@@ -1,7 +1,9 @@
 # Release checklist
 
-Status at the P6 gate. P6 is the polish phase; P7 owns signing, releases, and
-the in-app update check. The owner still runs the P5 real-device matrix.
+Status at the P7 implementation gate. The signed-release code, update check, and
+community docs are complete. The owner still creates the real signing key, adds
+the GitHub Actions secrets, runs the P5 real-device matrix, and pushes the
+beta/stable tags.
 
 ## Phases
 
@@ -13,7 +15,7 @@ the in-app update check. The owner still runs the P5 real-device matrix.
 - [x] P4 — in-app draft UI
 - [ ] P5 — overlay implementation complete; **owner real-device matrix pending**
 - [x] P6 — settings, accessibility, performance checks, crash reporting, privacy
-- [ ] P7 — signed APK, GitHub Releases, update check, v1.0.0
+- [ ] P7 — implementation complete; **owner signing key, beta tag, and v1.0.0 tag pending**
 
 ## Features
 
@@ -38,6 +40,10 @@ the in-app update check. The owner still runs the P5 real-device matrix.
 - [x] Debug APK builds
 - [x] P6 settings goldens cover English, Arabic, 130%, and 200% text
 - [x] P6 device screenshot of Settings is exported
+- [x] Signed R8 release builds locally, verifies with `apksigner`, and installs
+- [x] Version `1.0.0` with a tag/run-derived `versionCode`
+- [x] Tag workflow validates the tag and required secrets, then publishes the signed APK, SHA-256, and notes
+- [x] Daily update check has version, prerelease, throttle, and reset tests
 
 ## Design and accessibility
 
@@ -57,9 +63,9 @@ the in-app update check. The owner still runs the P5 real-device matrix.
 - [x] Service preloads the snapshot and performs no network requests
 - [x] Overlay panel reuses the loaded snapshot and engines
 - [x] P6 settings screen scrolls at 200%
-- [x] Cold start and overlay memory recorded in `docs/PERFORMANCE.md` (debug and release-style)
-- [ ] Release-build memory (R8) and panel latency re-measured in P7; the debug
-  measurement is above the 60 MB target and is not a release result
+- [x] R8 release overlay memory is 37.7–43.6 MB PSS, below the 60 MB target
+- [x] R8 release cold start is 78–165 ms
+- [ ] Panel-open latency measured on a release build and the owner device
 
 ## Crash reporting and privacy
 
@@ -74,8 +80,8 @@ the in-app update check. The owner still runs the P5 real-device matrix.
 ## Remaining before v1.0.0
 
 - [ ] Owner runs `docs/DEVICE_TEST_CHECKLIST.md` on the real-device matrix
-- [ ] P7 adds the signed release workflow, SHA-256 checksum, and beta release
-- [ ] P7 adds the daily GitHub Releases update check
-- [ ] P7 adds the Arabic README and release screenshots/GIF
+- [x] Signed release workflow builds and verifies the APK, SHA-256, and release notes
+- [x] Daily GitHub Releases update check with an in-app banner
+- [x] Arabic README, contributing guides, code of conduct, issue templates, and PR template
 - [ ] Owner creates the keystore and adds the signing secrets
-- [ ] Owner pushes the `v1.0.0` tag
+- [ ] Owner publishes a beta tag, installs it, then pushes the `v1.0.0` tag

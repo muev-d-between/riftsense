@@ -20,6 +20,7 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.pluralStringResource
 import androidx.compose.ui.res.stringResource
+import io.github.riftsense.core.data.AppUpdate
 import io.github.riftsense.core.designsystem.component.RiftButton
 import io.github.riftsense.core.designsystem.component.RiftButtonVariant
 import io.github.riftsense.core.designsystem.component.RiftCard
@@ -36,6 +37,9 @@ fun RiftSenseApp(
     onOpenTierList: (() -> Unit)? = null,
     onStartOverlay: (() -> Unit)? = null,
     onLaunchGame: (() -> Unit)? = null,
+    update: AppUpdate? = null,
+    onDownloadUpdate: (() -> Unit)? = null,
+    onDismissUpdate: (() -> Unit)? = null,
 ) {
     val spacing = LocalRiftSpacing.current
     Surface(
@@ -68,6 +72,15 @@ fun RiftSenseApp(
                     style = MaterialTheme.typography.bodyLarge,
                     color = MaterialTheme.colorScheme.onSurfaceVariant,
                 )
+            }
+            if (update != null && onDownloadUpdate != null && onDismissUpdate != null) {
+                item {
+                    UpdateBanner(
+                        update = update,
+                        onDownload = onDownloadUpdate,
+                        onDismiss = onDismissUpdate,
+                    )
+                }
             }
             item {
                 RiftCard {

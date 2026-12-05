@@ -1,0 +1,47 @@
+name: Data correction
+description: Correct a champion build, rune page, matchup, tier entry, or Arabic name.
+title: "[Data]: "
+labels: ["data"]
+body:
+  - type: input
+    id: patch
+    attributes:
+      label: Data patch
+      description: Shown in Settings → About, for example 7.3g.
+      placeholder: "7.3g"
+    validations:
+      required: true
+  - type: input
+    id: entry
+    attributes:
+      label: Champion / role / entry
+      placeholder: "Ahri, mid, second item"
+    validations:
+      required: true
+  - type: textarea
+    id: current
+    attributes:
+      label: Current value
+    validations:
+      required: true
+  - type: textarea
+    id: correction
+    attributes:
+      label: Correct value and reasoning
+      description: Explain why this is better and which official patch notes or reliable source support it.
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Source URL
+      placeholder: "https://wildrift.leagueoflegends.com/..."
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: Checklist
+      options:
+        - label: This is a data correction, not a code feature request.
+          required: true
+        - label: I have not copied a third-party guide wholesale.
+          required: true

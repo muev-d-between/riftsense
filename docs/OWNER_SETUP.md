@@ -31,19 +31,49 @@ No further hosting setup is required. If the repository ever becomes private aga
 
 ## 4. Create the release signing key once
 
-Before the first signed release, run the prepared keystore script (added in P7) and store these GitHub Actions secrets:
+Run the prepared script from the repository root:
 
-- `SIGNING_KEYSTORE_BASE64`
-- `SIGNING_STORE_PASSWORD`
-- `SIGNING_KEY_ALIAS`
-- `SIGNING_KEY_PASSWORD`
+```bash
+./scripts/create-keystore.sh
+```
 
-Keep an offline backup of the keystore. Android users cannot update an installed app if its signing key changes.
+It creates `riftsense-release.jks` and `riftsense-release.jks.base64`, asks for the passwords interactively, and never writes them into the repository. Back both files up offline. Android users cannot update an installed app if its signing key changes.
+
+Add the four secrets with the GitHub CLI:
+
+```bash
+gh secret set SIGNING_KEYSTORE_BASE64 < riftsense-release.jks.base64
+gh secret set SIGNING_STORE_PASSWORD
+gh secret set SIGNING_KEY_ALIAS --body riftsense
+gh secret set SIGNING_KEY_PASSWORD
+```
+
+Keep the `riftsense-release.jks` and `.base64` files out of git. The release workflow fails before building if any of these secrets are missing.
 
 ## 5. Test a real device before v1.0.0
 
-P5 will add `docs/DEVICE_TEST_CHECKLIST.md` based on the overlay device matrix. Run it on at least one real phone with Wild Rift installed, including one full match with the bubble idle. Report failures as GitHub issues.
+Run `docs/DEVICE_TEST_CHECKLIST.md` on at least one real phone with Wild Rift installed, including one full match with the bubble idle. Report failures as GitHub issues. P5 is not formally accepted until this matrix passes.
 
-## 6. Push the release tag
+## 6. Push a beta tag, then the release tag
 
-P7 will add the signed-release workflow. Once the checklist passes, push a tag such as `v1.0.0`; the workflow builds and publishes the APK, checksum, and changelog. Do not publish a release from an unverified local build.
+The `.github/workflows/release.yml` workflow runs for every tag starting with `v`. It builds an R8-minified signed APK, verifies it with `apksigner`, writes a SHA-256 file, and creates a GitHub Release. Tags containing `-` are published as prereleases.
+
+Recommended flow:
+
+```bash
+git tag -a v0.9.0-rc.1 -m "RiftSense 0.9.0 release candidate"
+git push origin v0.9.0-rc.1
+```
+
+Install that APK on a test phone, collect feedback, then create the stable tag:
+
+```bash
+git tag -a v1.0.0 -m "RiftSense 1.0.0"
+git push origin v1.0.0
+```
+
+The tag name supplies `versionName`; the GitHub Actions run number supplies the monotonically increasing `versionCode`. Do not publish a release from an unverified local build, and never reuse or rotate the signing key after the first public release.
+
+## 7. Branch protection
+
+Enable branch protection on `main` so the Android, Data, and Release checks must pass before merging. The release workflow only runs on tags, so tag pushes should be restricted to the owner.

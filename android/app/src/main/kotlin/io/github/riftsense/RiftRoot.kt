@@ -19,7 +19,9 @@ import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.stringResource
 import androidx.core.content.edit
 import io.github.riftsense.core.data.AppSettings
+import io.github.riftsense.core.data.AppUpdate
 import io.github.riftsense.core.data.SettingsRepository
+import io.github.riftsense.core.data.UpdateStateStore
 import io.github.riftsense.core.data.toStatus
 import io.github.riftsense.core.designsystem.component.RiftDestination
 import io.github.riftsense.core.designsystem.component.RiftErrorState
@@ -64,6 +66,21 @@ fun RiftRoot(
     val context = LocalContext.current
     var setupOpen by rememberSaveable { mutableStateOf(initialSetup) }
     var settings by remember { mutableStateOf(SettingsRepository(context).load()) }
+    var availableUpdate by remember { mutableStateOf<AppUpdate?>(null) }
+    var updateDismissed by rememberSaveable { mutableStateOf(false) }
+    LaunchedEffect(snapshot) {
+        if (snapshot == null) return@LaunchedEffect
+        val store = UpdateStateStore(context)
+        val now = System.currentTimeMillis()
+        if (!store.isDue(now)) return@LaunchedEffect
+        try {
+            val latest = AppUpdates.checker.latest()
+            store.markChecked(now)
+            if (latest != null) availableUpdate = latest
+        } catch (_: Exception) {
+            // Offline or rate-limited: try again on a later launch.
+        }
+    }
     LaunchedEffect(initialStartOverlay) {
         if (initialStartOverlay && !OverlayController.start(context)) {
             setupOpen = true
@@ -156,6 +173,11 @@ fun RiftRoot(
                 onOpenTierList = { tabName = AppTab.TierList.name },
                 onStartOverlay = { startOverlay() },
                 onLaunchGame = { launchGame() },
+                update = availableUpdate.takeIf { !updateDismissed },
+                onDownloadUpdate = {
+                    availableUpdate?.let { UrlOpener.open(context, it.releaseUrl) }
+                },
+                onDismissUpdate = { updateDismissed = true },
             )
 
             AppTab.Draft -> DraftScreen(
@@ -202,6 +224,7 @@ fun RiftRoot(
                         .edit { clear() }
                     File(context.filesDir, "rift-data").deleteRecursively()
                     CrashReporter.clear(context)
+                    UpdateStateStore(context).reset()
                     OverlayController.stop(context)
                     runCatching { SyncScheduler.schedule(context) }
                     settings = AppSettings()

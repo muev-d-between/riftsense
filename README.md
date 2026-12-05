@@ -2,11 +2,24 @@
 
 **Draft companion for Wild Rift.**
 
+[English](README.md) | [العربية](README.ar.md)
+
 RiftSense is a free, open-source Android companion app for the Wild Rift community on the Europe server. It is designed to help during champion select and before a match: draft recommendations, counter picks, builds, runes, summoner spells, skill order, and team-composition guidance.
 
 > RiftSense was created under Riot Games' "Legal Jibber Jabber" policy using assets owned by Riot Games. Riot Games does not endorse or sponsor this project.
 >
 > [Read the full fan-project notice](docs/RIOT_DISCLAIMER.md).
+
+## Download and install
+
+Download the latest signed APK from [GitHub Releases](https://github.com/muev-d-between/riftsense/releases/latest), then:
+
+1. Open the APK on your Android phone (Android 8.0 or newer).
+2. If Android asks, allow your browser or file manager to install unknown apps.
+3. Install and open RiftSense. The bundled snapshot works without a connection.
+4. Follow the overlay setup only if you want the in-game bubble.
+
+The release page includes a SHA-256 checksum. Updates are checked at most once per day; nothing installs automatically.
 
 ## P0.5 design-system preview
 
@@ -84,7 +97,17 @@ Device captures (Android 17, 411 dp wide):
 
 Crash logs stay in app-private storage until the user copies one or opens a pre-filled GitHub issue. See [`PRIVACY.md`](PRIVACY.md).
 
+## P7 release preview
+
+The in-app update banner appears when a newer GitHub release exists. It shows release notes and a manual download link; nothing installs automatically.
+
+| English | Arabic |
+|---|---|
+| ![Update banner](docs/screenshots/p7/p7_update_en.png) | ![Arabic update banner](docs/screenshots/p7/p7_update_ar.png) |
+
 ## Project status
+
+**P7 — Release implementation is complete; owner signing and tagging are pending.** The tag workflow builds an R8-minified signed APK, verifies its signature, writes a SHA-256 checksum, and publishes release notes. The app checks GitHub Releases at most once per day and shows a dismissible download banner. The owner still creates the real keystore, adds the four signing secrets, runs the P5 device matrix, and pushes the beta/stable tags.
 
 **P6 — Polish is complete.** Settings, accessibility, performance checks, local crash reporting, privacy policy, and the release checklist are in place. P5's real-device matrix is still an owner step, so the overlay is not formally accepted yet.
 
@@ -106,8 +129,9 @@ Crash logs stay in app-private storage until the user copies one or opens a pre-
 | P4 | In-app draft UI | Complete |
 | P5 | Android floating overlay and permissions | Implementation complete; device matrix pending |
 | P6 | Settings, accessibility, performance, release polish | Complete |
-| P7 | Signed APK, GitHub Releases, beta, v1.0.0 | Planned |
-| P8 | PWA for iPhone and desktop | Deferred |
+| P7 | Signed APK, GitHub Releases, beta, v1.0.0 | Implementation complete; owner signing/tag pending |
+| P8 | Live draft detection (v1.1) | Deferred |
+| P9 | PWA for iPhone and desktop (v1.2) | Deferred |
 
 ## Principles
 
@@ -150,6 +174,21 @@ cd android
 The debug APK is written to `android/app/build/outputs/apk/debug/`. A separate debug-only fake-game APK is built from `android/tools/fakegame/` for overlay testing in P5. Debug builds also expose the **Design Catalog** launcher; screenshot goldens live in `android/app/src/test/screenshots/`.
 
 When a visual change is intentional, regenerate goldens with `./gradlew recordRoborazziDebug` and review the images before committing.
+
+### Signed release build
+
+The release variant is R8-minified and only signs when all four signing variables are present:
+
+```bash
+cd android
+RIFTSENSE_KEYSTORE_FILE=/path/to/riftsense-release.jks \
+RIFTSENSE_STORE_PASSWORD=... \
+RIFTSENSE_KEY_ALIAS=riftsense \
+RIFTSENSE_KEY_PASSWORD=... \
+./gradlew assembleRelease -PVERSION_NAME=1.0.0 -PVERSION_CODE=42
+```
+
+Never commit the keystore or passwords. The tag workflow and owner steps are documented in [docs/OWNER_SETUP.md](docs/OWNER_SETUP.md); release notes are in [`docs/releases/`](docs/releases/).
 
 ### Draft engine tests and coverage
 
@@ -200,11 +239,11 @@ These live in `android/gradle.properties`. They determine the public application
 
 ## Contributing
 
-Contributing guides and data-validation rules will be added as their phases land. Until then, open an issue before starting a substantial change.
+Read [CONTRIBUTING.md](CONTRIBUTING.md) before a code change and [CONTRIBUTING-DATA.md](CONTRIBUTING-DATA.md) before a data correction. Bug reports, feature requests, and data corrections use the GitHub issue templates. Participation follows the [Code of Conduct](CODE_OF_CONDUCT.md).
 
 ## Privacy
 
-RiftSense requires no account and collects no personal data. The privacy policy will be added before the first public release. The planned app performs only data downloads and optional user-initiated GitHub issue reports.
+RiftSense requires no account and collects no personal data. The app performs data downloads and optional user-initiated GitHub reports. Read the full [privacy policy](PRIVACY.md).
 
 ## Performance and release checks
 

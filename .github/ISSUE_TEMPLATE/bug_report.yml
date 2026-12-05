@@ -1,0 +1,64 @@
+name: Bug report
+description: Report a crash, overlay problem, wrong data, or broken behaviour.
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for testing RiftSense. Please do not include tokens, account details, or other private information.
+  - type: input
+    id: app_version
+    attributes:
+      label: RiftSense version
+      description: Shown in Settings → About, for example 1.0.0.
+      placeholder: "1.0.0"
+    validations:
+      required: true
+  - type: input
+    id: android_version
+    attributes:
+      label: Android version and device
+      description: For example Android 14, Samsung Galaxy S23.
+      placeholder: "Android 14, Pixel 8"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: What did you tap, and in what order?
+      placeholder: |
+        1. Open the overlay
+        2. Open Wild Rift
+        3. Tap the bubble
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behaviour
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behaviour
+      description: Include the exact error message if there is one.
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Crash log (optional)
+      description: Settings → Crash log → Copy crash log. Remove anything personal first.
+      render: text
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: Checklist
+      options:
+        - label: I am using the latest GitHub release.
+          required: true
+        - label: I did not include a token, password, or private account data.
+          required: true
