@@ -86,6 +86,8 @@
 
 **v1 expansion local gate passed:** 228 Android tests (81 app, 24 core data, 21 design system, 96 engine, 6 overlay geometry), 37 Roborazzi goldens, 30 pipeline tests, 94.6% engine line coverage, lint 0 errors and 0 warnings. The debug APK is 61 MB because it contains the debug-only bundled ML Kit model; release does not include ML Kit.
 
+**v1 expansion CI passed:** Android run [47463654295](https://github.com/muev-d-between/riftsense/actions/runs/47463654295) and Data run [47463654314](https://github.com/muev-d-between/riftsense/actions/runs/47463654314) passed on `ad27e44`. The live manifest is patch `7.3g` with 573 files and includes `champions/ahri.webp`; GitHub Pages deployed successfully.
+
 **v1 expansion — F8 capture spike:** the debug-only Capture Test requested MediaProjection, started a `mediaProjection` foreground service, and captured a real 3120×1440 Wild Rift loading frame on the API 37 emulator. Mean luminance was 43.85 (not black/`FLAG_SECURE`), OCR took 159 ms, and it read “Retrieving version information / App v7.3.0.2813 Res v7.3.88.194”. The frame is in `docs/screenshots/f8/capture_emulator.png`. Champion-select slot/name/ban accuracy and heat remain the owner gate; production F8 is not enabled until that passes.
 
 **Next:** Owner runs `docs/DEVICE_TEST_CHECKLIST.md` on the real-device matrix; P5 is not accepted until that passes. Then run the P5 matrix on the published beta and push `v1.0.0`. Do not start P8 automatically.
