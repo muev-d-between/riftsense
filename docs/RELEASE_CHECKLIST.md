@@ -84,7 +84,8 @@ matrix and pushes the stable tag.
 - [x] Overlay Picks shows estimate, team compositions, warnings, and pick cards
 - [x] F8 debug capture spike built; MediaProjection over Wild Rift is not black/secure
 - [x] F8 production path: live scan service, content crop/scale OCR, champion parser, manual-override merge, Settings/overlay toggle
-- [x] F8 production parser read all ten names from a real champion-select frame
+- [x] F8 production parser read all ten names from a real match loading-screen frame
+- [ ] F8 live scan reads a real champion-select pick phase and maps the owner's own pick
 - [ ] Owner runs the F8 live scan over real drafts (slots, names, bans, 3 aspect ratios, heat)
 - [x] Production F8 implementation behind the live-scan toggle
 - [x] `v0.9.0-rc.2` beta published with live scan and verified

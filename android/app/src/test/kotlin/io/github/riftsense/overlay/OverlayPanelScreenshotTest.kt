@@ -54,6 +54,27 @@ class OverlayPanelScreenshotTest {
     }
 
     @Test
+    @Config(qualifiers = "w800dp-h360dp-land-mdpi")
+    fun overlayDraftLandscape() {
+        captureRoboImage("p5_overlay_draft_landscape.png", roborazziOptions = options) {
+            RiftTheme {
+                Box(modifier = Modifier.size(420.dp, 324.dp)) {
+                    OverlayPanel(
+                        snapshot = snapshot,
+                        catalog = catalog,
+                        board = board,
+                        onBoardChange = {},
+                        onClose = {},
+                        onNewGame = {},
+                        onFocusChange = {},
+                        initialTab = 0,
+                    )
+                }
+            }
+        }
+    }
+
+    @Test
     fun overlayBuildEnglish() {
         capture("p5_overlay_build_en.png", 2)
     }
@@ -73,6 +94,33 @@ class OverlayPanelScreenshotTest {
     @Config(qualifiers = "ar-rEG-w360dp-h560dp-mdpi")
     fun overlayPicksArabic() {
         capture("p5_overlay_picks_ar.png", 1)
+    }
+
+    @Test
+    @Config(qualifiers = "ar-rEG-w360dp-h560dp-mdpi")
+    fun overlayMatchupArabic() {
+        capture("p5_overlay_matchup_ar.png", 3)
+    }
+
+    @Test
+    @Config(qualifiers = "ar-rEG-w800dp-h360dp-land-mdpi")
+    fun overlayDraftLandscapeArabic() {
+        captureRoboImage("p5_overlay_draft_landscape_ar.png", roborazziOptions = options) {
+            RiftTheme {
+                Box(modifier = Modifier.size(420.dp, 324.dp)) {
+                    OverlayPanel(
+                        snapshot = snapshot,
+                        catalog = catalog,
+                        board = board,
+                        onBoardChange = {},
+                        onClose = {},
+                        onNewGame = {},
+                        onFocusChange = {},
+                        initialTab = 0,
+                    )
+                }
+            }
+        }
     }
 
     private fun capture(name: String, tab: Int) {

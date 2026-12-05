@@ -25,6 +25,7 @@ import io.github.riftsense.core.data.RiftData
 import io.github.riftsense.core.model.ChampionCatalog
 import io.github.riftsense.feature.overlay.LiveScanAnalyzer
 import io.github.riftsense.feature.overlay.parseLiveScan
+import kotlinx.coroutines.CompletableDeferred
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.SupervisorJob
@@ -40,10 +41,15 @@ import java.io.FileOutputStream
 
 class CaptureTestService : Service() {
     private val scope = CoroutineScope(SupervisorJob() + Dispatchers.Main)
+    private val captureNow = CompletableDeferred<Unit>()
 
     override fun onBind(intent: Intent?): IBinder? = null
 
     override fun onStartCommand(intent: Intent?, flags: Int, startId: Int): Int {
+        if (intent?.action == ACTION_CAPTURE_NOW) {
+            captureNow.complete(Unit)
+            return START_STICKY
+        }
         val resultCode = intent?.getIntExtra(EXTRA_RESULT_CODE, 0) ?: 0
         val data = intent?.getParcelableExtra<Intent>(EXTRA_RESULT_DATA)
         if (data == null) {
@@ -54,7 +60,7 @@ class CaptureTestService : Service() {
         ServiceCompat.startForeground(
             this,
             NOTIFICATION_ID,
-            notification("Capturing in 5 seconds…"),
+            notification("Capture test active — switch to champion select and tap Capture now"),
             if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.Q) {
                 ServiceInfo.FOREGROUND_SERVICE_TYPE_MEDIA_PROJECTION
             } else {
@@ -80,7 +86,7 @@ class CaptureTestService : Service() {
 
     private suspend fun capture(resultCode: Int, data: Intent) = withContext(Dispatchers.Default) {
         val started = System.currentTimeMillis()
-        delay(CAPTURE_DELAY_MILLIS)
+        withTimeoutOrNull(CAPTURE_DELAY_MILLIS) { captureNow.await() }
         val manager = getSystemService(MediaProjectionManager::class.java)
         val projection = manager.getMediaProjection(resultCode, data)
             ?: error("MediaProjection was not created")
@@ -219,6 +225,16 @@ class CaptureTestService : Service() {
                     PendingIntent.FLAG_UPDATE_CURRENT or PendingIntent.FLAG_IMMUTABLE,
                 ),
             )
+            .addAction(
+                0,
+                "Capture now",
+                PendingIntent.getService(
+                    this,
+                    3,
+                    Intent(this, CaptureTestService::class.java).setAction(ACTION_CAPTURE_NOW),
+                    PendingIntent.FLAG_UPDATE_CURRENT or PendingIntent.FLAG_IMMUTABLE,
+                ),
+            )
             .build()
 
     private fun notify(text: String) {
@@ -242,10 +258,11 @@ class CaptureTestService : Service() {
     }
 
     companion object {
+        const val ACTION_CAPTURE_NOW = "io.github.riftsense.f8.CAPTURE_NOW"
         const val EXTRA_RESULT_CODE = "result_code"
         const val EXTRA_RESULT_DATA = "result_data"
         private const val CHANNEL_ID = "f8-capture-test"
         private const val NOTIFICATION_ID = 8101
-        private const val CAPTURE_DELAY_MILLIS = 10_000L
+        private const val CAPTURE_DELAY_MILLIS = 120_000L
     }
 }

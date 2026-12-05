@@ -56,6 +56,43 @@ class LiveScanParserTest {
     }
 
     @Test
+    fun mapsByRoleLabelsAndDetectsYou() {
+        val lines = listOf(
+            line("Baron", 90, 300, 190, 340),
+            line("Jungle", 90, 600, 200, 640),
+            line("Mid", 90, 900, 150, 940),
+            line("Dragon", 90, 1200, 220, 1240),
+            line("Support", 90, 1500, 230, 1540),
+            line("Brand", 300, 900, 420, 940),
+            line("Sona", 300, 1500, 420, 1540),
+            line("Nasus", 300, 300, 420, 340),
+            line("Graves", 300, 600, 440, 640),
+            line("Miss Fortune", 300, 1200, 520, 1240),
+            line("You", 300, 930, 380, 960),
+            line("Baron", 700, 300, 800, 340),
+            line("Jungle", 700, 600, 810, 640),
+            line("Mid", 700, 900, 760, 940),
+            line("Dragon", 700, 1200, 830, 1240),
+            line("Support", 700, 1500, 840, 1540),
+            line("Lissandra", 960, 900, 1120, 940),
+            line("Blitzcrank", 960, 1500, 1140, 1540),
+            line("Kennen", 960, 300, 1080, 340),
+            line("Dr. Mundo", 960, 600, 1120, 640),
+            line("Caitlyn", 960, 1200, 1100, 1240),
+        )
+        val result = parseLiveScan(lines, champions, contentWidth = 1300)
+        assertEquals(
+            listOf("nasus", "graves", "brand", "miss-fortune", "sona"),
+            result.allies,
+        )
+        assertEquals(
+            listOf("kennen", "dr-mundo", "lissandra", "caitlyn", "blitzcrank"),
+            result.enemies,
+        )
+        assertEquals("mid", result.myRole)
+    }
+
+    @Test
     fun matchesAliasesAndIgnoresPlayerNames() {
         val result = parseLiveScan(
             listOf(

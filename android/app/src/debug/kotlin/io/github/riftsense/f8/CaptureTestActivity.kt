@@ -58,7 +58,7 @@ class CaptureTestActivity : ComponentActivity() {
             status = "Capture permission was not granted."
             return@registerForActivityResult
         }
-        status = "Capturing in 10 seconds. Switch to Wild Rift champion select now."
+        status = "Capturing when you tap Capture now in the notification (two-minute fallback)."
         ContextCompat.startForegroundService(
             this,
             Intent(this, CaptureTestService::class.java)
@@ -180,14 +180,14 @@ private fun CaptureTestScreen(
             style = MaterialTheme.typography.headlineSmall,
         )
         Text(
-            text = "Start capture, switch to Wild Rift champion select, and wait ten seconds. The result stays on this device.",
+            text = "Start capture, switch to Wild Rift champion select, then tap Capture now in the notification. The auto-capture fallback waits two minutes. The result stays on this device.",
             style = MaterialTheme.typography.bodyMedium,
             color = MaterialTheme.colorScheme.onSurfaceVariant,
         )
         RiftCard {
             RiftSectionHeader(title = "Status", supportingText = status)
             RiftButton(
-                text = "Start 10-second capture",
+                text = "Start capture",
                 onClick = onStart,
                 modifier = Modifier.fillMaxWidth(),
             )

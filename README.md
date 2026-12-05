@@ -107,7 +107,7 @@ The in-app update banner appears when a newer GitHub release exists. It shows re
 
 ## F8 live scan status
 
-Live scan is implemented behind the **Live scan** toggle in Settings and the overlay. It crops the game content strip, scales it, reads champion names with on-device OCR, and fills empty draft slots without overwriting manual picks. The emulator spike captured a real 3120×1440 Wild Rift frame and, after cropping/scaling, read all ten champion names in 179 ms. The owner still needs to run the real-device matrix (bans, 10 drafts, 3 aspect ratios, heat) before `v1.0.0`. See [`docs/F8_SPIKE.md`](docs/F8_SPIKE.md).
+Live scan is implemented behind the **Live scan** toggle in Settings and the overlay. It crops the game content strip, scales it, reads champion names with on-device OCR, rejects the match loading screen, maps by visible role labels and a `You` marker when present, and fills empty draft slots without overwriting manual picks. The emulator spike captured a real 3120×1440 Wild Rift loading-screen frame and, after cropping/scaling, read all ten champion names in 179 ms; the real champion-select pick phase still needs the owner's device run. The owner still needs to run the real-device matrix (bans, 10 drafts, 3 aspect ratios, heat) before `v1.0.0`. See [`docs/F8_SPIKE.md`](docs/F8_SPIKE.md).
 
 ## Project status
 

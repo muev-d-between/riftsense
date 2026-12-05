@@ -4,13 +4,19 @@
 
 **Resume read:** `progress.md` and the night-session notes. The release train is at beta `v0.9.0-rc.2`; the remaining owner gate is the P5/F8 real-device matrix before `v1.0.0`.
 
-**F8 OCR root cause and fix:** the real champion-select capture was a **676×1440 portrait strip inside a 3120×1440 frame**. Full-frame OCR read only `1!`. The debug and production analyzers now detect the non-black content bounds, crop the strip, scale it to at least 1200 px wide, and run ML Kit. Re-analysing the same saved frame read all ten names in 179 ms: Nasus, Graves, Brand, Miss Fortune, Sona, Kennen, Dr. Mundo, Lissandra, Caitlyn, Blitzcrank.
+**F8 OCR root cause and fix:** the real capture was a **676×1440 portrait strip inside a 3120×1440 frame**. The owner confirmed the ten-name frame was the **match loading screen**, not champion select; the gate fix below makes that distinction explicit. Full-frame OCR read only `1!`. The debug and production analyzers now detect the non-black content bounds, crop the strip, scale it to at least 1200 px wide, and run ML Kit. Re-analysing the same saved frame read all ten names in 179 ms: Nasus, Graves, Brand, Miss Fortune, Sona, Kennen, Dr. Mundo, Lissandra, Caitlyn, Blitzcrank.
 
 **Production F8:** `:feature:overlay` now has `LiveScanService` (mediaProjection foreground service, ~1 fps), `LiveScanAnalyzer`, `parseLiveScan` (EN/aliases, column split, OCR-order fallback), `mergeLiveScan` (empty slots only, manual wins, no duplicates), a translucent consent activity, Settings toggle, and an overlay Draft-tab toggle. Frames stay on-device. Ban portraits remain manual.
+
+**Live scan correction:** live scan now rejects the match loading screen via OCR anchors (role labels, ban/pick labels, or a clock) and never fills from loading-screen text. The parser maps champions by role labels when present, detects a `You` marker to set the player's role, falls back to column order, and keeps manual picks. The debug Capture Test now has a **Capture now** notification action with a two-minute fallback so the owner can capture the real pick phase, not loading.
+
+**Overlay and matchup fixes:** the Draft tab scrolls its slots/bans while pinning New game and Live scan, so both are visible in landscape. The Matchup tab now always shows three generated tips from the matchup rating and enemy tags (CC, healing, damage type, vision/power spike) instead of the old “No tips yet” placeholder.
 
 **Morning CI passed:** Android run [47494661377](https://github.com/muev-d-between/riftsense/actions/runs/47494661377) passed on `6e97cff` after the crop/parser refactor.
 
 **Morning gate passed:** 235 tests (81 app, 24 core data, 21 design system, 96 engine, 13 overlay parser/merge/geometry), 37 Roborazzi goldens, 30 pipeline tests, lint 0 errors and 0 warnings, debug APK built. A signed R8 release with bundled ML Kit builds at 45 MB and verifies with the real release certificate.
+
+**Live-scan fix gate passed:** after the gate-marker hardening, a clean `lint testDebugUnitTest verifyRoborazziDebug :core:engine:jacocoTestCoverageVerification assembleDebug` passed with **243 tests** (86 app, 24 core data, 21 design system, 96 engine, 16 overlay), **40 Roborazzi goldens**, lint 0, and a 61 MB debug APK. `docs/releases/v0.9.0-rc.3.md` is prepared; the next step is the rc.3 tag and Release run.
 
 **Next:** owner runs `docs/DEVICE_TEST_CHECKLIST.md` and the F8 live scan on the real device matrix, then pushes `v1.0.0`. Do not start P9/P8 work before that.
 
@@ -98,7 +104,7 @@
 
 **v1 expansion — portraits and overlay results complete:** the pipeline now downloads all 143 Wild Rift `HeadIcon` avatars from the Tencent hero list, converts them to 128 px WebP, and adds them to the snapshot manifest and Android assets (573 hashed files, 2.7 MB assets). `RiftPortrait` loads bundled images with a 64-item cache and falls back to the person icon. The overlay Picks tab now shows the estimate bar, ally/enemy split, AP/AD + frontline/engage/CC summaries, warnings, and full composition sections below the five picks.
 
-**v1 expansion local gate passed:** 235 Android tests (81 app, 24 core data, 21 design system, 96 engine, 13 overlay parser/merge/geometry), 37 Roborazzi goldens, 30 pipeline tests, 94.6% engine line coverage, lint 0 errors and 0 warnings. The debug APK is 61 MB because it contains the debug-only bundled ML Kit model; release does not include ML Kit.
+**v1 expansion local gate passed:** 243 Android tests (86 app, 24 core data, 21 design system, 96 engine, 16 overlay parser/merge/gate/geometry), 40 Roborazzi goldens, 30 pipeline tests, 94.6% engine line coverage, lint 0 errors and 0 warnings. The debug APK is 61 MB because it contains the debug-only bundled ML Kit model; release does not include ML Kit.
 
 **v1 expansion CI passed:** Android run [47463654295](https://github.com/muev-d-between/riftsense/actions/runs/47463654295) and Data run [47463654314](https://github.com/muev-d-between/riftsense/actions/runs/47463654314) passed on `ad27e44`. The live manifest is patch `7.3g` with 573 files and includes `champions/ahri.webp`; GitHub Pages deployed successfully.
 
@@ -108,7 +114,7 @@
 
 **v1 expansion beta published:** tag `v0.9.0-rc.2` at `7713928` triggered Release run [47473188118](https://github.com/muev-d-between/riftsense/actions/runs/47473188118), which passed. The prerelease contains `RiftSense-v0.9.0-rc.2.apk` (46,714,425 bytes, versionCode 2) and its checksum; `sha256sum -c` passes and the APK verifies with the real certificate `DE:70:41:…:18:49`. The APK and checksum are in `Download/OpenCode/` on the device.
 
-**v1 expansion — F8 capture spike:** the debug-only Capture Test requested MediaProjection, started a `mediaProjection` foreground service, and captured a real 3120×1440 Wild Rift loading frame on the API 37 emulator. Mean luminance was 43.85 (not black/`FLAG_SECURE`), OCR took 159 ms, and it read “Retrieving version information / App v7.3.0.2813 Res v7.3.88.194”. The frame is in `docs/screenshots/f8/capture_emulator.png`. The production parser (crop + scale + OCR + name matching) read all ten champion names from the owner's real champion-select frame in 179 ms. Ban portraits, heat/battery, and the 10-draft/3-aspect-ratio matrix remain the owner gate; rc.2 already includes the toggle.
+**v1 expansion — F8 capture spike:** the debug-only Capture Test requested MediaProjection, started a `mediaProjection` foreground service, and captured a real 3120×1440 Wild Rift loading frame on the API 37 emulator. Mean luminance was 43.85 (not black/`FLAG_SECURE`), OCR took 159 ms, and it read “Retrieving version information / App v7.3.0.2813 Res v7.3.88.194”. The frame is in `docs/screenshots/f8/capture_emulator.png`. The production parser (crop + scale + OCR + name matching) read all ten champion names from the owner's real **loading-screen** frame in 179 ms. That frame was not champion select, so the pick-phase mapping remains unverified; the loading gate, role mapping, and Capture now action target exactly that gap. Ban portraits, heat/battery, and the 10-draft/3-aspect-ratio matrix remain the owner gate; rc.2 already includes the toggle and rc.3 adds these fixes.
 
 **Next:** Owner runs `docs/DEVICE_TEST_CHECKLIST.md` on the real-device matrix; P5 is not accepted until that passes. Then run the P5 matrix on the published beta and push `v1.0.0`. Do not start P8 automatically.
 

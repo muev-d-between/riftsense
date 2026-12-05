@@ -69,4 +69,13 @@
     <string name="overlay_warn_low_cc">تحكم ضعيف</string>
     <string name="overlay_live_scan">مسح مباشر</string>
     <string name="overlay_live_scan_on">المسح يعمل</string>
+    <string name="overlay_tip_lane_hard">مسار صعب: ازرع بأمان وتجنب التبادلات الطويلة.</string>
+    <string name="overlay_tip_lane_even">مسار متكافئ: أول مهارة أساسية تحسم التبادل.</string>
+    <string name="overlay_tip_lane_good">مسار مفضل: عاقبهم على آخر ضربة وافرض التبادلات.</string>
+    <string name="overlay_tip_respect_cc">احترم تحكم %1$s؛ احتفظ باندفاعك أو تنظيفك.</string>
+    <string name="overlay_tip_antiheal">فريقهم يشفي: اشترِ مضاد الشفاء قبل القتال الطويل.</string>
+    <string name="overlay_tip_magic_resist">يسببون ضررًا سحريًا: أعطِ أولوية لمقاومة السحر.</string>
+    <string name="overlay_tip_armor">يسببون ضررًا جسديًا: أعطِ أولوية للدروع.</string>
+    <string name="overlay_tip_vision">تتبع غابة العدو وحافظ على رؤية النهر.</string>
+    <string name="overlay_tip_spikes">العب حول نقطة قوتك؛ تجنب المعارك القسرية قبلها.</string>
 </resources>

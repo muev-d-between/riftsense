@@ -69,4 +69,13 @@
     <string name="overlay_warn_low_cc">Low CC</string>
     <string name="overlay_live_scan">Live scan</string>
     <string name="overlay_live_scan_on">Live scan on</string>
+    <string name="overlay_tip_lane_hard">Hard lane: farm safely and avoid extended trades.</string>
+    <string name="overlay_tip_lane_even">Even lane: the first key cooldown wins the trade.</string>
+    <string name="overlay_tip_lane_good">Favorable lane: punish their last hits and force trades.</string>
+    <string name="overlay_tip_respect_cc">Respect %1$s\'s crowd control; hold your dash or cleanse.</string>
+    <string name="overlay_tip_antiheal">Their team heals: buy anti-heal before extended fights.</string>
+    <string name="overlay_tip_magic_resist">They deal magic damage: prioritize magic resist.</string>
+    <string name="overlay_tip_armor">They deal physical damage: prioritize armor.</string>
+    <string name="overlay_tip_vision">Track the enemy jungler and keep river vision.</string>
+    <string name="overlay_tip_spikes">Play around your power spike; avoid forced fights before it.</string>
 </resources>

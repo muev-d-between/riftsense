@@ -8,7 +8,7 @@ fun mergeLiveScan(
     update: LiveScanResult,
     manualTargets: Set<DraftTarget>,
 ): DraftBoard {
-    var merged = board
+    var merged = if (update.myRole != null) board.copy(myRole = update.myRole) else board
     fun fill(target: DraftTarget, championId: String?) {
         if (championId == null || target in manualTargets) return
         if (merged.championAt(target) != null) return

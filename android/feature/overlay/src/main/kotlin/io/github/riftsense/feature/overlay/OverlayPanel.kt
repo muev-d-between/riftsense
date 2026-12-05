@@ -24,6 +24,8 @@ import androidx.compose.foundation.lazy.grid.LazyVerticalGrid
 import androidx.compose.foundation.lazy.grid.items as gridItems
 import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.lazy.itemsIndexed
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.verticalScroll
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
@@ -206,8 +208,13 @@ private fun OverlayDraftTab(
         modifier = Modifier
             .fillMaxSize()
             .padding(horizontal = spacing.sm, vertical = spacing.xs),
-        verticalArrangement = Arrangement.spacedBy(spacing.xs),
     ) {
+        Column(
+            modifier = Modifier
+                .weight(1f)
+                .verticalScroll(rememberScrollState()),
+            verticalArrangement = Arrangement.spacedBy(spacing.xs),
+        ) {
         Row(
             modifier = Modifier.fillMaxWidth(),
             horizontalArrangement = Arrangement.spacedBy(spacing.md),
@@ -255,7 +262,6 @@ private fun OverlayDraftTab(
         FlowRow(
             horizontalArrangement = Arrangement.spacedBy(spacing.xs),
             verticalArrangement = Arrangement.spacedBy(spacing.xs),
-            modifier = Modifier.weight(1f),
         ) {
             board.bans.forEachIndexed { index, championId ->
                 Box(
@@ -284,8 +290,11 @@ private fun OverlayDraftTab(
                 }
             }
         }
+        }
         Row(
-            modifier = Modifier.fillMaxWidth(),
+            modifier = Modifier
+                .fillMaxWidth()
+                .padding(top = spacing.xs),
             horizontalArrangement = Arrangement.SpaceBetween,
         ) {
             TextButton(onClick = onNewGame) {
@@ -797,11 +806,46 @@ private fun OverlayMatchupTab(
                 },
             )
         }
-        Text(
-            text = stringResource(R.string.overlay_no_tips),
-            style = MaterialTheme.typography.bodySmall,
-            color = MaterialTheme.colorScheme.onSurfaceVariant,
-        )
+        val enemy = catalog.champion(opponent)
+        val tips = buildList {
+            when {
+                matchup == null || matchup.rating == 0 -> add(stringResource(R.string.overlay_tip_lane_even))
+                matchup.rating > 0 -> add(stringResource(R.string.overlay_tip_lane_good))
+                else -> add(stringResource(R.string.overlay_tip_lane_hard))
+            }
+            val tags = enemy?.tags
+            if (tags != null) {
+                if ((tags.cc ?: 0) >= 2) {
+                    add(
+                        stringResource(
+                            R.string.overlay_tip_respect_cc,
+                            catalog.championName(opponent, language) ?: opponent,
+                        ),
+                    )
+                }
+                if ((tags.healing ?: 0) >= 1) add(stringResource(R.string.overlay_tip_antiheal))
+                when (tags.damage) {
+                    "AP" -> add(stringResource(R.string.overlay_tip_magic_resist))
+                    "AD" -> add(stringResource(R.string.overlay_tip_armor))
+                }
+            }
+            if (size < 3) add(stringResource(R.string.overlay_tip_vision))
+            if (size < 3) add(stringResource(R.string.overlay_tip_spikes))
+        }
+        Column(
+            modifier = Modifier.testTag("overlay_matchup_tips"),
+            verticalArrangement = Arrangement.spacedBy(spacing.xs),
+        ) {
+            tips.take(3).forEach { tip ->
+                Text(
+                    text = "• $tip",
+                    style = MaterialTheme.typography.bodySmall,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant,
+                    maxLines = 2,
+                    overflow = TextOverflow.Ellipsis,
+                )
+            }
+        }
     }
 }
 

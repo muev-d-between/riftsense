@@ -8,6 +8,7 @@ import android.app.PendingIntent
 import android.app.Service
 import android.content.Context
 import android.content.Intent
+import android.content.pm.ApplicationInfo
 import android.content.pm.ServiceInfo
 import android.graphics.Bitmap
 import android.graphics.PixelFormat
@@ -35,6 +36,9 @@ import kotlinx.coroutines.isActive
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
 import kotlinx.coroutines.withTimeoutOrNull
+import org.json.JSONArray
+import org.json.JSONObject
+import java.io.File
 
 class LiveScanService : Service() {
     private val scope = CoroutineScope(SupervisorJob() + Dispatchers.Main)
@@ -164,13 +168,19 @@ class LiveScanService : Service() {
                 image.close()
                 val analysis = LiveScanAnalyzer.analyze(frame)
                 frame.recycle()
-                val result = parseLiveScan(
-                    lines = analysis.lines,
-                    champions = catalog.champions,
-                    contentWidth = analysis.contentWidth,
-                )
-                if (!result.isEmpty) {
-                    LiveScanController.updates.value = result
+                val accepted = LiveScanGate.isChampionSelect(analysis.text)
+                if (accepted) {
+                    val result = parseLiveScan(
+                        lines = analysis.lines,
+                        champions = catalog.champions,
+                        contentWidth = analysis.contentWidth,
+                    )
+                    if (!result.isEmpty) {
+                        LiveScanController.updates.value = result
+                    }
+                    debugSnapshot(analysis, accepted, result)
+                } else {
+                    debugSnapshot(analysis, accepted, null)
                 }
                 delay(900)
             }
@@ -179,6 +189,23 @@ class LiveScanService : Service() {
             imageReader.close()
             mediaProjection.stop()
         }
+    }
+
+    private fun debugSnapshot(
+        analysis: ScanAnalysis,
+        accepted: Boolean,
+        result: LiveScanResult?,
+    ) {
+        if (applicationInfo.flags and ApplicationInfo.FLAG_DEBUGGABLE == 0) return
+        val payload = JSONObject()
+            .put("accepted", accepted)
+            .put("text", analysis.text)
+            .put("ocrMillis", analysis.ocrMillis)
+            .put("contentWidth", analysis.contentWidth)
+            .put("allies", JSONArray(result?.allies?.filterNotNull().orEmpty()))
+            .put("enemies", JSONArray(result?.enemies?.filterNotNull().orEmpty()))
+        val directory = File(filesDir, "live-scan-debug").apply { mkdirs() }
+        File(directory, "last-scan.json").writeText(payload.toString(2))
     }
 
     private fun currentMetrics(): DisplayMetrics =

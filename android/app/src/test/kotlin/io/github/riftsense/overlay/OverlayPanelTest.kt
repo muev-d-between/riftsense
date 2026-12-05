@@ -5,6 +5,7 @@ import androidx.compose.foundation.layout.size
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.test.assertIsDisplayed
 import androidx.compose.ui.test.junit4.v2.createComposeRule
+import androidx.compose.ui.test.onNodeWithTag
 import androidx.compose.ui.test.onNodeWithText
 import androidx.compose.ui.test.performClick
 import androidx.compose.ui.unit.dp
@@ -48,6 +49,19 @@ class OverlayPanelTest {
     }
 
     @Test
+    fun draftTabShowsNewGameAndLiveScanInLandscape() {
+        setPanel(width = 420, height = 324)
+        composeRule.onNodeWithText("New game").assertIsDisplayed()
+        composeRule.onNodeWithText("Live scan").assertIsDisplayed()
+    }
+
+    @Test
+    fun matchupTabShowsTips() {
+        setPanel(initialTab = 3)
+        composeRule.onNodeWithTag("overlay_matchup_tips").assertIsDisplayed()
+    }
+
+    @Test
     fun tabsSwitchToPicksBuildAndMatchup() {
         setPanel()
         composeRule.onNodeWithText("Picks").performClick()
@@ -60,7 +74,7 @@ class OverlayPanelTest {
         composeRule.onNodeWithText("VS").assertIsDisplayed()
     }
 
-    private fun setPanel() {
+    private fun setPanel(initialTab: Int = 0, width: Int = 360, height: Int = 560) {
         composeRule.setContent {
             RiftTheme {
                 OverlayPanel(
@@ -71,7 +85,8 @@ class OverlayPanelTest {
                     onClose = {},
                     onNewGame = {},
                     onFocusChange = {},
-                    modifier = Modifier.size(360.dp, 560.dp),
+                    modifier = Modifier.size(width.dp, height.dp),
+                    initialTab = initialTab,
                 )
             }
         }
