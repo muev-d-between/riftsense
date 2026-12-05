@@ -107,7 +107,7 @@ The in-app update banner appears when a newer GitHub release exists. It shows re
 
 ## Project status
 
-**P7 — Release implementation is complete; owner device testing and release tags are pending.** The tag workflow builds an R8-minified signed APK, verifies its signature, writes a SHA-256 checksum, and publishes release notes. The app checks GitHub Releases at most once per day and shows a dismissible download banner. The signing keystore and four GitHub Actions secrets are configured; the owner still runs the P5 device matrix and pushes the beta/stable tags.
+**P7 — Beta published; owner device testing and v1.0.0 are pending.** The tag workflow builds an R8-minified signed APK, verifies its signature, writes a SHA-256 checksum, and publishes release notes. The app checks GitHub Releases at most once per day and shows a dismissible download banner. The signing keystore and four GitHub Actions secrets are configured. Beta [`v0.9.0-rc.1`](https://github.com/muev-d-between/riftsense/releases/tag/v0.9.0-rc.1) is published; the owner still runs the P5 device matrix and pushes `v1.0.0`.
 
 **P6 — Polish is complete.** Settings, accessibility, performance checks, local crash reporting, privacy policy, and the release checklist are in place. P5's real-device matrix is still an owner step, so the overlay is not formally accepted yet.
 
@@ -129,7 +129,7 @@ The in-app update banner appears when a newer GitHub release exists. It shows re
 | P4 | In-app draft UI | Complete |
 | P5 | Android floating overlay and permissions | Implementation complete; device matrix pending |
 | P6 | Settings, accessibility, performance, release polish | Complete |
-| P7 | Signed APK, GitHub Releases, beta, v1.0.0 | Implementation complete; owner device test/tag pending |
+| P7 | Signed APK, GitHub Releases, beta, v1.0.0 | Beta published; v1.0.0 pending |
 | P8 | Live draft detection (v1.1) | Deferred |
 | P9 | PWA for iPhone and desktop (v1.2) | Deferred |
 

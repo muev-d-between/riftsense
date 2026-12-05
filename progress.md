@@ -78,9 +78,11 @@
 
 **P7 CI passed:** Android run [47453582143](https://github.com/muev-d-between/riftsense/actions/runs/47453582143) passed on `6564026`.
 
+**P7 beta published:** annotated tag `v0.9.0-rc.1` at `857da44` triggered Release run [47456054181](https://github.com/muev-d-between/riftsense/actions/runs/47456054181), which passed. The prerelease contains `RiftSense-v0.9.0-rc.1.apk` (3,174,355 bytes, SHA-256 `0374d001712d184ef23d2de23c6b8e5d9ad90abfa7ec57dbead1f3cab43b9e51`) and its checksum file. The downloaded asset passes `sha256sum -c` and `apksigner verify` with the real certificate `DE:70:41:…:18:49`; it installs as version `0.9.0-rc.1` (code 1, the first Release workflow run). The APK and checksum are in `Download/OpenCode/` on the API 37 device. Next: run the P5 device matrix on this beta, then publish `v1.0.0` (code 2).
+
 **P7 local gate passed:** 227 tests (80 app, 24 core data, 21 design system, 96 engine, 6 overlay geometry), 36 Roborazzi goldens (34 previous + 2 update banners), engine line coverage 94.6%, lint 0 errors and 0 warnings, debug APK built. The signed R8 release is 3.1 MB at version `1.0.0` (code 42), verified with `apksigner`, installed on the API 37 emulator, and measured at 37.7 MB PSS for the overlay process (43.6 MB on an earlier run).
 
-**Next:** Owner runs `docs/DEVICE_TEST_CHECKLIST.md` on the real-device matrix; P5 is not accepted until that passes. Then the owner runs the P5 matrix, publishes a beta tag, installs it, and pushes `v1.0.0`. Do not start P8 automatically.
+**Next:** Owner runs `docs/DEVICE_TEST_CHECKLIST.md` on the real-device matrix; P5 is not accepted until that passes. Then run the P5 matrix on the published beta and push `v1.0.0`. Do not start P8 automatically.
 
 **Pending:** Seed build quality is plausible but not champion-optimal; community verification remains. Branch protection remains recommended but not enabled. Runtime review on API 26–34 is deferred to the P5 device matrix. Filled/results P4 device automation was limited by the shared chat device; deterministic goldens cover those states. GitHub Actions run lists on the public repo may retain old private-run links.
 
