@@ -92,6 +92,8 @@
 
 **v1 expansion — live scan release build:** the signed R8 release with bundled ML Kit builds at 45 MB and verifies with the real release certificate. Live scan is wired into Settings and the overlay Draft tab; the next beta is `v0.9.0-rc.2`.
 
+**v1 expansion beta published:** tag `v0.9.0-rc.2` at `7713928` triggered Release run [47473188118](https://github.com/muev-d-between/riftsense/actions/runs/47473188118), which passed. The prerelease contains `RiftSense-v0.9.0-rc.2.apk` (46,714,425 bytes, versionCode 2) and its checksum; `sha256sum -c` passes and the APK verifies with the real certificate `DE:70:41:…:18:49`. The APK and checksum are in `Download/OpenCode/` on the device.
+
 **v1 expansion — F8 capture spike:** the debug-only Capture Test requested MediaProjection, started a `mediaProjection` foreground service, and captured a real 3120×1440 Wild Rift loading frame on the API 37 emulator. Mean luminance was 43.85 (not black/`FLAG_SECURE`), OCR took 159 ms, and it read “Retrieving version information / App v7.3.0.2813 Res v7.3.88.194”. The frame is in `docs/screenshots/f8/capture_emulator.png`. Champion-select slot/name/ban accuracy and heat remain the owner gate; production F8 is not enabled until that passes.
 
 **Next:** Owner runs `docs/DEVICE_TEST_CHECKLIST.md` on the real-device matrix; P5 is not accepted until that passes. Then run the P5 matrix on the published beta and push `v1.0.0`. Do not start P8 automatically.

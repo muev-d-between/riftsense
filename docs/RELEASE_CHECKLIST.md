@@ -97,4 +97,5 @@ beta/stable tags.
 - [x] Arabic README, contributing guides, code of conduct, issue templates, and PR template
 - [x] Owner keystore created and four GitHub Actions signing secrets configured
 - [x] Beta tag published and beta APK installed/verified
-- [ ] Owner runs the P5 matrix on the beta, then pushes the `v1.0.0` tag
+- [x] Beta `v0.9.0-rc.2` published with live scan and verified
+- [ ] Owner runs the P5/F8 matrix on the beta, then pushes the `v1.0.0` tag
