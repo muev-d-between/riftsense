@@ -16,7 +16,9 @@
 
 **Morning gate passed:** 235 tests (81 app, 24 core data, 21 design system, 96 engine, 13 overlay parser/merge/geometry), 37 Roborazzi goldens, 30 pipeline tests, lint 0 errors and 0 warnings, debug APK built. A signed R8 release with bundled ML Kit builds at 45 MB and verifies with the real release certificate.
 
-**Live-scan fix gate passed:** after the gate-marker hardening, a clean `lint testDebugUnitTest verifyRoborazziDebug :core:engine:jacocoTestCoverageVerification assembleDebug` passed with **243 tests** (86 app, 24 core data, 21 design system, 96 engine, 16 overlay), **40 Roborazzi goldens**, lint 0, and a 61 MB debug APK. `docs/releases/v0.9.0-rc.3.md` is prepared; the next step is the rc.3 tag and Release run.
+**Live-scan fix gate passed:** after the gate-marker hardening, a clean `lint testDebugUnitTest verifyRoborazziDebug :core:engine:jacocoTestCoverageVerification assembleDebug` passed with **243 tests** (86 app, 24 core data, 21 design system, 96 engine, 16 overlay), **40 Roborazzi goldens**, lint 0, and a 61 MB debug APK.
+
+**rc.3 published:** commit `974e165` passed Android CI run [47508993819](https://github.com/muev-d-between/riftsense/actions/runs/47508993819). Tag `v0.9.0-rc.3` triggered Release run [47509235477](https://github.com/muev-d-between/riftsense/actions/runs/47509235477), which passed in 3m28s. The prerelease contains `RiftSense-v0.9.0-rc.3.apk` (46,719,289 bytes, versionCode 3) and its checksum; `sha256sum -c` passes and the APK verifies with the real certificate `DE:70:41:…:18:49`.
 
 **Next:** owner runs `docs/DEVICE_TEST_CHECKLIST.md` and the F8 live scan on the real device matrix, then pushes `v1.0.0`. Do not start P9/P8 work before that.
 

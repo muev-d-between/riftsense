@@ -14,7 +14,7 @@ matrix and pushes the stable tag.
 - [x] P4 — in-app draft UI
 - [ ] P5 — overlay implementation complete; **owner real-device matrix pending**
 - [x] P6 — settings, accessibility, performance checks, crash reporting, privacy
-- [ ] P7 — beta `v0.9.0-rc.2` published; **owner device matrix and v1.0.0 tag pending**
+- [ ] P7 — beta `v0.9.0-rc.3` published; **owner real champion-select check, device matrix, and v1.0.0 tag pending**
 
 ## Features
 
@@ -89,6 +89,7 @@ matrix and pushes the stable tag.
 - [ ] Owner runs the F8 live scan over real drafts (slots, names, bans, 3 aspect ratios, heat)
 - [x] Production F8 implementation behind the live-scan toggle
 - [x] `v0.9.0-rc.2` beta published with live scan and verified
+- [x] `v0.9.0-rc.3` beta published with the loading gate, role-aware picks, landscape fix, and matchup tips; checksum and signature verified
 
 ## Remaining before v1.0.0
 
@@ -99,4 +100,5 @@ matrix and pushes the stable tag.
 - [x] Owner keystore created and four GitHub Actions signing secrets configured
 - [x] Beta tag published and beta APK installed/verified
 - [x] Beta `v0.9.0-rc.2` published with live scan and verified
+- [x] Beta `v0.9.0-rc.3` published with the loading gate, role-aware picks, landscape fix, and matchup tips; checksum and signature verified
 - [ ] Owner runs the P5/F8 matrix on the beta, then pushes the `v1.0.0` tag

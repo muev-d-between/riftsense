@@ -111,7 +111,7 @@ Live scan is implemented behind the **Live scan** toggle in Settings and the ove
 
 ## Project status
 
-**P7 — Beta published; owner device testing and v1.0.0 are pending.** The tag workflow builds an R8-minified signed APK, verifies its signature, writes a SHA-256 checksum, and publishes release notes. The app checks GitHub Releases at most once per day and shows a dismissible download banner. The signing keystore and four GitHub Actions secrets are configured. Beta [`v0.9.0-rc.2`](https://github.com/muev-d-between/riftsense/releases/tag/v0.9.0-rc.2) is published with live scan; the owner still runs the P5/F8 device matrix and pushes `v1.0.0`.
+**P7 — Beta published; owner device testing and v1.0.0 are pending.** The tag workflow builds an R8-minified signed APK, verifies its signature, writes a SHA-256 checksum, and publishes release notes. The app checks GitHub Releases at most once per day and shows a dismissible download banner. The signing keystore and four GitHub Actions secrets are configured. Beta [`v0.9.0-rc.3`](https://github.com/muev-d-between/riftsense/releases/tag/v0.9.0-rc.3) is published with the champion-select gate, role-aware picks, landscape fix, and matchup tips; the owner still runs the real champion-select check, the P5/F8 device matrix, and then pushes `v1.0.0`.
 
 **P6 — Polish is complete.** Settings, accessibility, performance checks, local crash reporting, privacy policy, and the release checklist are in place. P5's real-device matrix is still an owner step, so the overlay is not formally accepted yet.
 
