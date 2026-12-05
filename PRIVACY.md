@@ -36,6 +36,14 @@ no Riot account connection, and no Google Play Services dependency.
 - These are removed by **Settings → Reset all data**, except the bundled
   snapshot that ships with the app.
 
+## Live scan (optional)
+
+When you turn on **Live scan**, RiftSense asks Android for screen-capture
+consent and reads the champion-select screen on the device. Frames are
+processed in memory, are not uploaded, and are not saved. The scan stops when
+you turn it off, when the overlay panel is open, and when the screen is off.
+No game memory, network traffic, process state, or input is accessed.
+
 ## Crash logs
 
 Crash logs are written only to the app's private files directory. They contain

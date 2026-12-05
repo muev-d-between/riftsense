@@ -6,6 +6,8 @@ Autonomous decisions made where the specification leaves a choice, as required b
 
 - **Champion portraits:** use the Chinese Wild Rift hero-list `avatar` URLs from `game.gtimg.cn` (the same upstream source already used for Wild Rift identities), download during the pipeline build, crop to 128 px, convert to WebP, and include them in the snapshot and Android assets. The owner approved this fan-project use; attribution is in `data/SOURCES.md`.
 - **Overlay draft results:** show a compact estimate/AP-AD/frontline/engage/CC summary at the top of Picks, keep the five pick cards next, and put the full ally/enemy composition sections below the picks. No new floating window.
+- **F8 OCR:** full-frame OCR failed because the game content was a 676×1440 portrait strip inside a 3120×1440 frame. The production service detects the non-black content bounds, crops, scales to ≥1200 px wide, then runs ML Kit. This read all ten champion names in 179 ms. OCR is primary; manual correction and the bundled portraits remain the fallback.
+- **F8 merge:** live scan fills only empty slots, never overwrites a manually changed target, and skips a champion already present on the board. New game clears the manual-target set.
 - **F8 in v1.0:** owner override of the spec's v1.1 timing. The MediaProjection/OCR spike is a go/no-go gate; if capture or accuracy fails, F8 does not ship and manual input remains complete. Any F8 build goes through `v0.9.0-rc.2` before `v1.0.0`.
 
 ## 2026-12-04

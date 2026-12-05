@@ -21,23 +21,17 @@ import android.util.DisplayMetrics
 import android.view.WindowManager
 import androidx.core.app.NotificationCompat
 import androidx.core.app.ServiceCompat
-import com.google.mlkit.vision.common.InputImage
-import com.google.mlkit.vision.text.TextRecognition
-import com.google.mlkit.vision.text.latin.TextRecognizerOptions
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.SupervisorJob
 import kotlinx.coroutines.cancel
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.launch
-import kotlinx.coroutines.suspendCancellableCoroutine
 import kotlinx.coroutines.withContext
 import kotlinx.coroutines.withTimeoutOrNull
 import org.json.JSONObject
 import java.io.File
 import java.io.FileOutputStream
-import kotlin.coroutines.resume
-import kotlin.coroutines.resumeWithException
 
 class CaptureTestService : Service() {
     private val scope = CoroutineScope(SupervisorJob() + Dispatchers.Main)
@@ -120,34 +114,30 @@ class CaptureTestService : Service() {
             val bitmap = image.toBitmap()
             image.close()
             val capturedAt = System.currentTimeMillis()
-            val mean = meanLuminance(bitmap)
             val frameDir = File(filesDir, "f8-spike").apply { mkdirs() }
             FileOutputStream(File(frameDir, "frame.png")).use { stream ->
                 bitmap.compress(Bitmap.CompressFormat.PNG, 100, stream)
             }
-            val ocrStarted = System.currentTimeMillis()
-            val recognizer = TextRecognition.getClient(TextRecognizerOptions.DEFAULT_OPTIONS)
-            val result = suspendCancellableCoroutine { continuation ->
-                recognizer.process(InputImage.fromBitmap(bitmap, 0))
-                    .addOnSuccessListener { continuation.resume(it) }
-                    .addOnFailureListener { continuation.resumeWithException(it) }
-            }
-            val ocrMillis = System.currentTimeMillis() - ocrStarted
+            val analysis = CaptureFrameAnalyzer.analyze(bitmap)
             val payload = JSONObject()
                 .put("width", width)
                 .put("height", height)
-                .put("meanLuminance", mean)
+                .put("meanLuminance", analysis.meanLuminance)
+                .put("contentLeft", analysis.contentBounds.left)
+                .put("contentTop", analysis.contentBounds.top)
+                .put("contentWidth", analysis.contentBounds.width())
+                .put("contentHeight", analysis.contentBounds.height())
+                .put("scale", analysis.scale)
                 .put("captureMillis", capturedAt - started)
-                .put("ocrMillis", ocrMillis)
-                .put("text", result.text)
+                .put("ocrMillis", analysis.ocrMillis)
+                .put("text", analysis.text)
             File(frameDir, "result.json").writeText(payload.toString(2))
-            recognizer.close()
             bitmap.recycle()
             notify(
-                if (mean < 3.0) {
-                    "Captured a black/secure frame (mean ${"%.1f".format(mean)})"
+                if (analysis.meanLuminance < 3.0) {
+                    "Captured a black/secure frame (mean ${"%.1f".format(analysis.meanLuminance)})"
                 } else {
-                    "Capture complete: ${result.text.length} OCR chars"
+                    "Capture complete: ${analysis.text.length} OCR chars"
                 },
             )
         } finally {
@@ -187,21 +177,6 @@ class CaptureTestService : Service() {
         return cropped
     }
 
-    @SuppressLint("UseKtx")
-    private fun meanLuminance(bitmap: Bitmap): Double {
-        val sample = Bitmap.createScaledBitmap(bitmap, 64, 64, true)
-        var total = 0.0
-        var count = 0
-        for (y in 0 until sample.height step 2) {
-            for (x in 0 until sample.width step 2) {
-                val color = sample.getPixel(x, y)
-                total += ((color shr 16 and 0xFF) + (color shr 8 and 0xFF) + (color and 0xFF)) / 3.0
-                count++
-            }
-        }
-        sample.recycle()
-        return if (count == 0) 0.0 else total / count
-    }
 
     private fun writeError(error: Throwable) {
         val dir = File(filesDir, "f8-spike").apply { mkdirs() }

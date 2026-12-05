@@ -105,4 +105,9 @@
     <string name="update_whats_new">ما الجديد</string>
     <string name="update_download">تنزيل</string>
     <string name="update_later">لاحقًا</string>
+    <string name="settings_live_scan">المسح المباشر</string>
+    <string name="settings_live_scan_body">يقرأ الاختيارات من شاشة Wild Rift على هذا الجهاز. لا تُرفع أي لقطات.</string>
+    <string name="settings_live_scan_enable">تفعيل المسح المباشر</string>
+    <string name="settings_live_scan_stop">إيقاف المسح المباشر</string>
+    <string name="settings_live_scan_active">المسح المباشر يعمل</string>
 </resources>

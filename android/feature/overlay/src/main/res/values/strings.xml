@@ -67,4 +67,6 @@
     <string name="overlay_warn_no_frontline">No frontline</string>
     <string name="overlay_warn_no_engage">No engage</string>
     <string name="overlay_warn_low_cc">Low CC</string>
+    <string name="overlay_live_scan">Live scan</string>
+    <string name="overlay_live_scan_on">Live scan on</string>
 </resources>

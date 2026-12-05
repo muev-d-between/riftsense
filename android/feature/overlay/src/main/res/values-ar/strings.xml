@@ -67,4 +67,6 @@
     <string name="overlay_warn_no_frontline">لا خط أمامي</string>
     <string name="overlay_warn_no_engage">لا اشتباك</string>
     <string name="overlay_warn_low_cc">تحكم ضعيف</string>
+    <string name="overlay_live_scan">مسح مباشر</string>
+    <string name="overlay_live_scan_on">المسح يعمل</string>
 </resources>

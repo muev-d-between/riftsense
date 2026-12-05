@@ -101,4 +101,9 @@
     <string name="update_whats_new">What\'s new</string>
     <string name="update_download">Download</string>
     <string name="update_later">Later</string>
+    <string name="settings_live_scan">Live scan</string>
+    <string name="settings_live_scan_body">Reads picks from the Wild Rift champion select on this device. Frames are never uploaded.</string>
+    <string name="settings_live_scan_enable">Enable live scan</string>
+    <string name="settings_live_scan_stop">Stop live scan</string>
+    <string name="settings_live_scan_active">Live scan is active</string>
 </resources>

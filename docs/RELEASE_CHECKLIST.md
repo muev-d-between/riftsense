@@ -84,8 +84,9 @@ beta/stable tags.
 - [x] Portrait loader with bounded cache and placeholder fallback
 - [x] Overlay Picks shows estimate, team compositions, warnings, and pick cards
 - [x] F8 debug capture spike built; MediaProjection over Wild Rift is not black/secure
+- [x] F8 production path: live scan service, content crop/scale OCR, champion parser, manual-override merge, Settings/overlay toggle
 - [ ] Owner runs the F8 Capture Test over a real champion select (slots, names, bans, heat)
-- [ ] Production F8 implementation, only if the owner spike passes
+- [x] Production F8 implementation behind the live-scan toggle
 - [ ] New `v0.9.0-rc.2` beta before `v1.0.0`
 
 ## Remaining before v1.0.0

@@ -20,6 +20,7 @@ import android.view.HapticFeedbackConstants
 import android.view.MotionEvent
 import android.view.ViewConfiguration
 import android.view.WindowManager
+import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.setValue
@@ -36,12 +37,14 @@ import io.github.riftsense.core.data.SettingsRepository
 import io.github.riftsense.core.data.withAppLanguage
 import io.github.riftsense.core.designsystem.theme.RiftTheme
 import io.github.riftsense.core.engine.DraftBoard
+import io.github.riftsense.core.engine.DraftTarget
 import io.github.riftsense.core.model.ChampionCatalog
 import io.github.riftsense.core.model.RiftSnapshot
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.SupervisorJob
 import kotlinx.coroutines.cancel
+import kotlinx.coroutines.flow.collect
 import kotlinx.coroutines.launch
 import kotlin.math.roundToInt
 
@@ -73,6 +76,7 @@ class OverlayService : Service() {
     private var panelOpen = false
     private var closeActive by mutableStateOf(false)
     private var bubbleVisible = true
+    private val manualTargets = mutableSetOf<DraftTarget>()
     private var touchDownX = 0f
     private var touchDownY = 0f
     private var touchLastX = 0f
@@ -94,6 +98,11 @@ class OverlayService : Service() {
         startForegroundCompat()
         loadData()
         showBubble()
+        scope.launch {
+            LiveScanController.updates.collect { update ->
+                if (update != null) mergeLiveScan(update)
+            }
+        }
     }
 
     override fun onStartCommand(intent: Intent?, flags: Int, startId: Int): Int {
@@ -141,6 +150,7 @@ class OverlayService : Service() {
 
     override fun onDestroy() {
         running = false
+        LiveScanController.stop(this)
         if (::settingsRepository.isInitialized) {
             settingsRepository.unregisterListener(settingsListener)
         }
@@ -183,6 +193,24 @@ class OverlayService : Service() {
         params.alpha = updated.bubbleOpacity
         windowManager.updateViewLayout(view, params)
         savePosition(safe.x, safe.y)
+    }
+
+    private fun mergeLiveScan(update: LiveScanResult) {
+        val merged = mergeLiveScan(boardState, update, manualTargets)
+        if (merged != boardState) boardState = merged
+    }
+
+    private fun recordManualChanges(updated: DraftBoard) {
+        boardState.allies.forEachIndexed { index, slot ->
+            if (updated.allies.getOrNull(index)?.championId != slot.championId) {
+                manualTargets += DraftTarget.Ally(index)
+            }
+        }
+        boardState.enemies.forEachIndexed { index, slot ->
+            if (updated.enemies.getOrNull(index)?.championId != slot.championId) {
+                manualTargets += DraftTarget.Enemy(index)
+            }
+        }
     }
 
     private fun loadData() {
@@ -409,10 +437,30 @@ class OverlayService : Service() {
                         snapshot = snapshotState,
                         catalog = catalog,
                         board = boardState,
-                        onBoardChange = { boardState = it },
+                        onBoardChange = { updated ->
+                            recordManualChanges(updated)
+                            boardState = updated
+                        },
                         onClose = { closePanel() },
-                        onNewGame = { boardState = DraftBoard() },
+                        onNewGame = {
+                            manualTargets.clear()
+                            LiveScanController.updates.value = null
+                            boardState = DraftBoard()
+                        },
                         onFocusChange = { focusable -> setPanelFocusable(focusable) },
+                        liveScanRunning = LiveScanController.running.collectAsState().value,
+                        onLiveScanToggle = {
+                            if (LiveScanController.running.value) {
+                                LiveScanController.stop(this@OverlayService)
+                            } else {
+                                runCatching {
+                                    startActivity(
+                                        Intent(this@OverlayService, LiveScanPermissionActivity::class.java)
+                                            .addFlags(Intent.FLAG_ACTIVITY_NEW_TASK),
+                                    )
+                                }
+                            }
+                        },
                     )
                 }
             }
@@ -453,6 +501,7 @@ class OverlayService : Service() {
         panelOwner = owner
         panelParams = params
         panelOpen = true
+        LiveScanController.panelOpen = true
         owner.resume()
     }
 
@@ -463,6 +512,7 @@ class OverlayService : Service() {
         panelOwner = null
         panelParams = null
         panelOpen = false
+        LiveScanController.panelOpen = false
     }
 
     private fun setPanelFocusable(focusable: Boolean) {

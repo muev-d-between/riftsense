@@ -84,9 +84,13 @@
 
 **v1 expansion — portraits and overlay results complete:** the pipeline now downloads all 143 Wild Rift `HeadIcon` avatars from the Tencent hero list, converts them to 128 px WebP, and adds them to the snapshot manifest and Android assets (573 hashed files, 2.7 MB assets). `RiftPortrait` loads bundled images with a 64-item cache and falls back to the person icon. The overlay Picks tab now shows the estimate bar, ally/enemy split, AP/AD + frontline/engage/CC summaries, warnings, and full composition sections below the five picks.
 
-**v1 expansion local gate passed:** 228 Android tests (81 app, 24 core data, 21 design system, 96 engine, 6 overlay geometry), 37 Roborazzi goldens, 30 pipeline tests, 94.6% engine line coverage, lint 0 errors and 0 warnings. The debug APK is 61 MB because it contains the debug-only bundled ML Kit model; release does not include ML Kit.
+**v1 expansion local gate passed:** 235 Android tests (81 app, 24 core data, 21 design system, 96 engine, 13 overlay parser/merge/geometry), 37 Roborazzi goldens, 30 pipeline tests, 94.6% engine line coverage, lint 0 errors and 0 warnings. The debug APK is 61 MB because it contains the debug-only bundled ML Kit model; release does not include ML Kit.
 
 **v1 expansion CI passed:** Android run [47463654295](https://github.com/muev-d-between/riftsense/actions/runs/47463654295) and Data run [47463654314](https://github.com/muev-d-between/riftsense/actions/runs/47463654314) passed on `ad27e44`. The live manifest is patch `7.3g` with 573 files and includes `champions/ahri.webp`; GitHub Pages deployed successfully.
+
+**v1 expansion — F8 production path:** live scan is implemented in `:feature:overlay`: MediaProjection frames at ~1 fps, content-bounds crop + upscale, ML Kit OCR, champion-name parser with EN/ALIAS matching, and a manual-override merge into the existing draft board. It pauses while the panel is open, pauses when the screen is off, starts from Settings or the overlay toggle, and keeps frames on-device. Parser and merge tests cover all ten names, aliases, column fallback, manual protection, and duplicate prevention.
+
+**v1 expansion — live scan release build:** the signed R8 release with bundled ML Kit builds at 45 MB and verifies with the real release certificate. Live scan is wired into Settings and the overlay Draft tab; the next beta is `v0.9.0-rc.2`.
 
 **v1 expansion — F8 capture spike:** the debug-only Capture Test requested MediaProjection, started a `mediaProjection` foreground service, and captured a real 3120×1440 Wild Rift loading frame on the API 37 emulator. Mean luminance was 43.85 (not black/`FLAG_SECURE`), OCR took 159 ms, and it read “Retrieving version information / App v7.3.0.2813 Res v7.3.88.194”. The frame is in `docs/screenshots/f8/capture_emulator.png`. Champion-select slot/name/ban accuracy and heat remain the owner gate; production F8 is not enabled until that passes.
 

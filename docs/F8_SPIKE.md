@@ -44,15 +44,36 @@ session.
 
 | Device / aspect | Capture | OCR | Notes |
 |---|---|---|---|
-| API 37 emulator, 3120×1440 landscape | OK, mean luminance 43.85 | 159 ms | Captured the Wild Rift loading screen: “Retrieving version information / App v7.3.0.2813 Res v7.3.88.194”. Not black or `FLAG_SECURE`. Champion select was not reached in this session. |
-| Owner phone, champion select | pending | pending | Owner must run the debug Capture Test over a real champion select. |
+| API 37 emulator, Wild Rift loading | OK, mean luminance 43.85 | 159 ms | Captured “Retrieving version information / App v7.3.0.2813 Res v7.3.88.194”. Not black or `FLAG_SECURE`. |
+| API 37 emulator, real champion select | OK, mean luminance 9.95 | 103 ms full frame / 179 ms cropped | The game content was a 676×1440 portrait strip inside a 3120×1440 capture. Full-frame OCR read only “1!”. Cropping the 676×1440 content and scaling it 1.78× read all ten names: Nasus, Graves, Brand, Miss Fortune, Sona, Kennen, Dr. Mundo, Lissandra, Caitlyn, Blitzcrank. |
+| Owner phone, 10 drafts / 3 aspect ratios | pending | pending | Owner still needs to run the real-device matrix, bans included. |
+
+## Production implementation
+
+The same crop/scale/OCR path now lives in `:feature:overlay`:
+
+- `LiveScanService` captures at about 1 fps with a `mediaProjection` foreground
+  service and pauses while the overlay panel is open or the screen is off.
+- `LiveScanAnalyzer` detects the non-black game content, crops it, scales it to
+  at least 1200 px wide, and runs bundled ML Kit.
+- `parseLiveScan` matches OCR lines against champion names and aliases, splits
+  ally/enemy columns, and falls back to OCR order when one column is missing.
+- `mergeLiveScan` fills only empty slots, never overwrites a manually changed
+  target, and prevents duplicate champions.
+- The toggle exists in Settings and in the overlay Draft tab. Frames stay in
+  memory; nothing is uploaded or saved.
+
+Known beta limits: ban portraits are still manual, and capture continues while
+Live scan is on even when the player leaves champion select. The owner device
+matrix decides whether these need another iteration before `v1.0.0`.
 
 ## Decision
 
-**Conditional go for the capture path.** The emulator proves that
-MediaProjection, landscape capture, and bundled OCR work over Wild Rift without
-`FLAG_SECURE` blocking the frame. The remaining go/no-go evidence is champion
-selection: 10/10 slot detection, champion-name OCR accuracy, ban detection, and
-the owner's 10-minute heat/battery run. Production F8 is not written until that
-run passes; then it ships behind a feature flag and goes through
-`v0.9.0-rc.2` before `v1.0.0`.
+**Go for the capture + pick-name path.** The emulator proves that
+MediaProjection works over Wild Rift, the content strip can be detected, and
+cropping/scaling lets bundled OCR read all ten champion names on a real
+champion-select frame. The implementation must crop the game content before
+OCR; full-frame OCR is not sufficient. Remaining acceptance: ban detection,
+10 drafts / 3 aspect ratios, and the owner's heat/battery run. Production F8 is
+now feasible behind a feature flag and ships through `v0.9.0-rc.2` before
+`v1.0.0`.

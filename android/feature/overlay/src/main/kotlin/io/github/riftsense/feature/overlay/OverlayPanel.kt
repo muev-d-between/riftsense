@@ -90,6 +90,8 @@ fun OverlayPanel(
     onFocusChange: (Boolean) -> Unit,
     modifier: Modifier = Modifier,
     initialTab: Int = 0,
+    liveScanRunning: Boolean = false,
+    onLiveScanToggle: () -> Unit = {},
 ) {
     val spacing = LocalRiftSpacing.current
     var tab by rememberSaveable { mutableIntStateOf(initialTab) }
@@ -175,6 +177,8 @@ fun OverlayPanel(
                             board = board,
                             onTarget = { pickerTarget = it },
                             onNewGame = onNewGame,
+                            liveScanRunning = liveScanRunning,
+                            onLiveScanToggle = onLiveScanToggle,
                         )
 
                         1 -> OverlayPicksTab(catalog, language, analysis)
@@ -193,6 +197,8 @@ private fun OverlayDraftTab(
     board: DraftBoard,
     onTarget: (DraftTarget) -> Unit,
     onNewGame: () -> Unit,
+    liveScanRunning: Boolean,
+    onLiveScanToggle: () -> Unit,
 ) {
     val spacing = LocalRiftSpacing.current
     val language = LocalConfiguration.current.locales[0].language
@@ -278,8 +284,24 @@ private fun OverlayDraftTab(
                 }
             }
         }
-        TextButton(onClick = onNewGame) {
-            Text(stringResource(R.string.overlay_new_game))
+        Row(
+            modifier = Modifier.fillMaxWidth(),
+            horizontalArrangement = Arrangement.SpaceBetween,
+        ) {
+            TextButton(onClick = onNewGame) {
+                Text(stringResource(R.string.overlay_new_game))
+            }
+            TextButton(onClick = onLiveScanToggle) {
+                Text(
+                    stringResource(
+                        if (liveScanRunning) {
+                            R.string.overlay_live_scan_on
+                        } else {
+                            R.string.overlay_live_scan
+                        },
+                    ),
+                )
+            }
         }
     }
 }

@@ -2,12 +2,14 @@ package io.github.riftsense
 
 import android.app.Activity
 import android.content.Context
+import android.content.Intent
 import androidx.activity.compose.BackHandler
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.safeDrawingPadding
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
@@ -34,6 +36,8 @@ import io.github.riftsense.feature.champions.ChampionDetailScreen
 import io.github.riftsense.feature.champions.ChampionListScreen
 import io.github.riftsense.feature.champions.TierListScreen
 import io.github.riftsense.feature.draft.DraftScreen
+import io.github.riftsense.feature.overlay.LiveScanController
+import io.github.riftsense.feature.overlay.LiveScanPermissionActivity
 import io.github.riftsense.feature.overlay.OverlayController
 import java.io.File
 
@@ -66,6 +70,7 @@ fun RiftRoot(
     val context = LocalContext.current
     var setupOpen by rememberSaveable { mutableStateOf(initialSetup) }
     var settings by remember { mutableStateOf(SettingsRepository(context).load()) }
+    val liveScanRunning by LiveScanController.running.collectAsState()
     var availableUpdate by remember { mutableStateOf<AppUpdate?>(null) }
     var updateDismissed by rememberSaveable { mutableStateOf(false) }
     LaunchedEffect(snapshot) {
@@ -225,12 +230,27 @@ fun RiftRoot(
                     File(context.filesDir, "rift-data").deleteRecursively()
                     CrashReporter.clear(context)
                     UpdateStateStore(context).reset()
+                    LiveScanController.stop(context)
                     OverlayController.stop(context)
                     runCatching { SyncScheduler.schedule(context) }
                     settings = AppSettings()
                     (context as? Activity)?.recreate()
                 },
                 onRefresh = { SyncScheduler.syncNow(context) },
+                liveScanRunning = liveScanRunning,
+                onStartLiveScan = {
+                    if (!OverlayController.start(context)) {
+                        setupOpen = true
+                    } else {
+                        runCatching {
+                            context.startActivity(
+                                Intent(context, LiveScanPermissionActivity::class.java)
+                                    .addFlags(Intent.FLAG_ACTIVITY_NEW_TASK),
+                            )
+                        }
+                    }
+                },
+                onStopLiveScan = { LiveScanController.stop(context) },
             )
         }
     }

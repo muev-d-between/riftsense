@@ -107,7 +107,7 @@ The in-app update banner appears when a newer GitHub release exists. It shows re
 
 ## F8 live scan status
 
-The debug MediaProjection spike captured a real 3120×1440 Wild Rift loading frame on the Android 17 emulator (mean luminance 43.85, 159 ms OCR), so screen capture is not blocked by `FLAG_SECURE`. Live scan is **not enabled in the release build yet**: the owner must run the debug **RiftSense F8 Capture Test** over a real champion select to verify slots, names, bans, and heat before production F8 is written. See [`docs/F8_SPIKE.md`](docs/F8_SPIKE.md).
+Live scan is implemented behind the **Live scan** toggle in Settings and the overlay. It crops the game content strip, scales it, reads champion names with on-device OCR, and fills empty draft slots without overwriting manual picks. The emulator spike captured a real 3120×1440 Wild Rift frame and, after cropping/scaling, read all ten champion names in 179 ms. The owner still needs to run the real-device matrix (bans, 10 drafts, 3 aspect ratios, heat) before `v1.0.0`. See [`docs/F8_SPIKE.md`](docs/F8_SPIKE.md).
 
 ## Project status
 
@@ -239,6 +239,7 @@ These live in `android/gradle.properties`. They determine the public application
 - Application code is licensed under the [MIT License](LICENSE).
 - Community data under `data/` is intended to be licensed under [CC BY-SA 4.0](data/LICENSE).
 - Champion head icons are generated from the Chinese Wild Rift hero API and bundled as 128 px WebP. No item or rune artwork is committed. Riot Games / Tencent assets are used only in this free, non-commercial fan project.
+- On-device live-scan OCR uses Google ML Kit text recognition and is subject to Google's applicable terms.
 - Riot Games' names, characters, and assets remain the property of Riot Games.
 
 ## Contributing

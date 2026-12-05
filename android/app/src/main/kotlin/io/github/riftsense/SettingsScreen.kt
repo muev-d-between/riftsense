@@ -64,6 +64,9 @@ fun SettingsScreen(
     onReset: () -> Unit,
     onRefresh: () -> Unit,
     modifier: Modifier = Modifier,
+    liveScanRunning: Boolean = false,
+    onStartLiveScan: () -> Unit = {},
+    onStopLiveScan: () -> Unit = {},
 ) {
     val context = LocalContext.current
     val spacing = LocalRiftSpacing.current
@@ -235,6 +238,32 @@ fun SettingsScreen(
                     modifier = Modifier.semantics {
                         contentDescription = bubbleOpacityDescription
                     },
+                )
+            }
+        }
+        item {
+            RiftCard {
+                RiftSectionHeader(
+                    title = stringResource(R.string.settings_live_scan),
+                    supportingText = stringResource(R.string.settings_live_scan_body),
+                )
+                if (liveScanRunning) {
+                    RiftStatusBadge(
+                        text = stringResource(R.string.settings_live_scan_active),
+                        tone = RiftTone.Info,
+                    )
+                }
+                RiftButton(
+                    text = stringResource(
+                        if (liveScanRunning) {
+                            R.string.settings_live_scan_stop
+                        } else {
+                            R.string.settings_live_scan_enable
+                        },
+                    ),
+                    onClick = if (liveScanRunning) onStopLiveScan else onStartLiveScan,
+                    variant = RiftButtonVariant.Tonal,
+                    modifier = Modifier.fillMaxWidth(),
                 )
             }
         }

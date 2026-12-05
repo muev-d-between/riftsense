@@ -36,6 +36,7 @@ import io.github.riftsense.core.designsystem.component.RiftButton
 import io.github.riftsense.core.designsystem.component.RiftCard
 import io.github.riftsense.core.designsystem.component.RiftSectionHeader
 import io.github.riftsense.core.designsystem.theme.RiftTheme
+import kotlinx.coroutines.runBlocking
 import org.json.JSONObject
 import java.io.File
 
@@ -78,6 +79,7 @@ class CaptureTestActivity : ComponentActivity() {
                     frame = frame,
                     onStart = { startCapture() },
                     onRefresh = { refreshResult() },
+                    onAnalyze = { analyzeSavedFrame() },
                 )
             }
         }
@@ -91,6 +93,38 @@ class CaptureTestActivity : ComponentActivity() {
     private fun startCapture() {
         val manager = getSystemService(MediaProjectionManager::class.java)
         projectionLauncher.launch(manager.createScreenCaptureIntent())
+    }
+
+    private fun analyzeSavedFrame() {
+        val frameFile = File(filesDir, "f8-spike/frame.png")
+        if (!frameFile.isFile) {
+            status = "Capture a frame first."
+            return
+        }
+        status = "Analyzing the saved frame…"
+        Thread {
+            runCatching {
+                val bitmap = BitmapFactory.decodeFile(frameFile.absolutePath)
+                    ?: error("Could not decode the saved frame")
+                val analysis = runBlocking { CaptureFrameAnalyzer.analyze(bitmap) }
+                bitmap.recycle()
+                val payload = JSONObject()
+                    .put("width", analysis.contentBounds.width())
+                    .put("height", analysis.contentBounds.height())
+                    .put("meanLuminance", analysis.meanLuminance)
+                    .put("contentLeft", analysis.contentBounds.left)
+                    .put("contentTop", analysis.contentBounds.top)
+                    .put("contentWidth", analysis.contentBounds.width())
+                    .put("contentHeight", analysis.contentBounds.height())
+                    .put("scale", analysis.scale)
+                    .put("ocrMillis", analysis.ocrMillis)
+                    .put("text", analysis.text)
+                File(filesDir, "f8-spike/result.json").writeText(payload.toString(2))
+            }.onFailure {
+                status = "Analysis failed: ${it.message}"
+            }
+            runOnUiThread { refreshResult() }
+        }.start()
     }
 
     private fun refreshResult() {
@@ -119,6 +153,7 @@ private fun CaptureTestScreen(
     frame: androidx.compose.ui.graphics.ImageBitmap?,
     onStart: () -> Unit,
     onRefresh: () -> Unit,
+    onAnalyze: () -> Unit,
 ) {
     val context = LocalContext.current
     Column(
@@ -148,6 +183,11 @@ private fun CaptureTestScreen(
             RiftButton(
                 text = "Refresh result",
                 onClick = onRefresh,
+                modifier = Modifier.fillMaxWidth(),
+            )
+            RiftButton(
+                text = "Analyze saved frame",
+                onClick = onAnalyze,
                 modifier = Modifier.fillMaxWidth(),
             )
             Text(
