@@ -35,7 +35,7 @@ matrix and pushes the stable tag.
 - [x] Lint is clean
 - [x] Engine line coverage is at least 90%
 - [x] Pipeline tests and snapshot validation pass
-- [x] Android CI passes on `main` — run 47463654295
+- [x] Android CI passes on `main` — run 47494661377
 - [x] Debug APK builds
 - [x] P6 settings goldens cover English, Arabic, 130%, and 200% text
 - [x] P6 device screenshot of Settings is exported

@@ -8,6 +8,8 @@
 
 **Production F8:** `:feature:overlay` now has `LiveScanService` (mediaProjection foreground service, ~1 fps), `LiveScanAnalyzer`, `parseLiveScan` (EN/aliases, column split, OCR-order fallback), `mergeLiveScan` (empty slots only, manual wins, no duplicates), a translucent consent activity, Settings toggle, and an overlay Draft-tab toggle. Frames stay on-device. Ban portraits remain manual.
 
+**Morning CI passed:** Android run [47494661377](https://github.com/muev-d-between/riftsense/actions/runs/47494661377) passed on `6e97cff` after the crop/parser refactor.
+
 **Morning gate passed:** 235 tests (81 app, 24 core data, 21 design system, 96 engine, 13 overlay parser/merge/geometry), 37 Roborazzi goldens, 30 pipeline tests, lint 0 errors and 0 warnings, debug APK built. A signed R8 release with bundled ML Kit builds at 45 MB and verifies with the real release certificate.
 
 **Next:** owner runs `docs/DEVICE_TEST_CHECKLIST.md` and the F8 live scan on the real device matrix, then pushes `v1.0.0`. Do not start P9/P8 work before that.
