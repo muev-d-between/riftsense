@@ -15,7 +15,7 @@ beta/stable tags.
 - [x] P4 — in-app draft UI
 - [ ] P5 — overlay implementation complete; **owner real-device matrix pending**
 - [x] P6 — settings, accessibility, performance checks, crash reporting, privacy
-- [ ] P7 — implementation complete; **owner signing key, beta tag, and v1.0.0 tag pending**
+- [ ] P7 — implementation complete; **owner device matrix, beta tag, and v1.0.0 tag pending**
 
 ## Features
 
@@ -83,5 +83,5 @@ beta/stable tags.
 - [x] Signed release workflow builds and verifies the APK, SHA-256, and release notes
 - [x] Daily GitHub Releases update check with an in-app banner
 - [x] Arabic README, contributing guides, code of conduct, issue templates, and PR template
-- [ ] Owner creates the keystore and adds the signing secrets
+- [x] Owner keystore created and four GitHub Actions signing secrets configured
 - [ ] Owner publishes a beta tag, installs it, then pushes the `v1.0.0` tag
