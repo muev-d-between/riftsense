@@ -175,6 +175,7 @@ private fun ChampionRow(
                 painter = null,
                 contentDescription = catalog.championName(champion.id, language),
                 size = RiftPortraitSize.List,
+                imagePath = champion.image,
             )
         },
         headlineContent = {

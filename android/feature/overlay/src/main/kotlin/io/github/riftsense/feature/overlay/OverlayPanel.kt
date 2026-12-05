@@ -272,6 +272,7 @@ private fun OverlayDraftTab(
                             painter = null,
                             contentDescription = catalog.championName(championId, language),
                             size = RiftPortraitSize.Ban,
+                            imagePath = catalog.champion(championId)?.image,
                         )
                     }
                 }
@@ -308,6 +309,7 @@ private fun OverlayTeamSlot(
             contentDescription = championId?.let { catalog.championName(it, language) },
             size = RiftPortraitSize.List,
             ringColor = if (championId != null) extended.ally.color else null,
+            imagePath = championId?.let { catalog.champion(it)?.image },
         )
         Column(modifier = Modifier.weight(1f)) {
             Text(
@@ -342,6 +344,40 @@ private fun OverlayPicksTab(
         verticalArrangement = Arrangement.spacedBy(spacing.sm),
     ) {
         item {
+            OverlayDraftSummary(analysis)
+        }
+        itemsIndexed(analysis.recommendations, key = { _, item -> item.championId }) { index, recommendation ->
+            OverlayPickCard(index + 1, catalog, language, recommendation)
+        }
+        item {
+            OverlayCompositionSection(
+                title = stringResource(R.string.overlay_ally_comp),
+                report = analysis.allyComp,
+            )
+        }
+        item {
+            OverlayCompositionSection(
+                title = stringResource(R.string.overlay_enemy_comp),
+                report = analysis.enemyComp,
+            )
+        }
+    }
+}
+
+@Composable
+private fun OverlayDraftSummary(analysis: DraftAnalysis) {
+    val spacing = LocalRiftSpacing.current
+    val extended = LocalRiftExtendedColors.current
+    val ally = (analysis.estimate.value * 100).roundToInt().coerceIn(35, 65)
+    val enemy = 100 - ally
+    Surface(
+        color = MaterialTheme.colorScheme.surfaceContainer,
+        shape = MaterialTheme.shapes.medium,
+    ) {
+        Column(
+            modifier = Modifier.padding(spacing.sm),
+            verticalArrangement = Arrangement.spacedBy(spacing.xs),
+        ) {
             Row(
                 modifier = Modifier.fillMaxWidth(),
                 horizontalArrangement = Arrangement.SpaceBetween,
@@ -351,21 +387,173 @@ private fun OverlayPicksTab(
                     style = MaterialTheme.typography.titleSmall,
                 )
                 Text(
-                    text = "${(analysis.estimate.value * 100).roundToInt()}%",
+                    text = "$ally%",
                     style = MaterialTheme.typography.titleSmall,
                     color = MaterialTheme.colorScheme.primary,
                 )
             }
+            Row(
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .height(6.dp)
+                    .clip(MaterialTheme.shapes.small)
+                    .background(MaterialTheme.colorScheme.surfaceContainerHighest),
+            ) {
+                Box(
+                    modifier = Modifier
+                        .weight(analysis.estimate.value.toFloat())
+                        .fillMaxHeight()
+                        .background(extended.ally.color),
+                )
+                Box(
+                    modifier = Modifier
+                        .weight((1.0 - analysis.estimate.value).toFloat())
+                        .fillMaxHeight()
+                        .background(extended.enemy.color),
+                )
+            }
             Text(
-                text = stringResource(R.string.overlay_estimate_note),
+                text = stringResource(R.string.overlay_estimate_split, ally, enemy),
                 style = MaterialTheme.typography.labelSmall,
                 color = MaterialTheme.colorScheme.onSurfaceVariant,
             )
-        }
-        itemsIndexed(analysis.recommendations, key = { _, item -> item.championId }) { index, recommendation ->
-            OverlayPickCard(index + 1, catalog, language, recommendation)
+            OverlayCompositionLine(
+                title = stringResource(R.string.overlay_ally_comp),
+                report = analysis.allyComp,
+            )
+            OverlayCompositionLine(
+                title = stringResource(R.string.overlay_enemy_comp),
+                report = analysis.enemyComp,
+            )
         }
     }
+}
+
+@OptIn(ExperimentalLayoutApi::class)
+@Composable
+private fun OverlayCompositionLine(title: String, report: TeamCompReport) {
+    val spacing = LocalRiftSpacing.current
+    val profile = report.profile
+    Column(verticalArrangement = Arrangement.spacedBy(spacing.xxs)) {
+        Text(
+            text = title,
+            style = MaterialTheme.typography.labelMedium,
+            color = MaterialTheme.colorScheme.onSurface,
+        )
+        if (profile.championCount == 0) {
+            Text(
+                text = stringResource(R.string.overlay_no_champions),
+                style = MaterialTheme.typography.labelSmall,
+                color = MaterialTheme.colorScheme.onSurfaceVariant,
+            )
+            return@Column
+        }
+        Text(
+            text = stringResource(
+                R.string.overlay_ap_ad,
+                (profile.apShare * 100).roundToInt(),
+                (100 - profile.apShare * 100).roundToInt(),
+            ),
+            style = MaterialTheme.typography.labelSmall,
+            color = MaterialTheme.colorScheme.onSurfaceVariant,
+        )
+        FlowRow(horizontalArrangement = Arrangement.spacedBy(spacing.xs)) {
+            OverlayMetric(stringResource(R.string.overlay_metric_frontline, profile.frontline.roundToInt()))
+            OverlayMetric(stringResource(R.string.overlay_metric_engage, profile.engage.roundToInt()))
+            OverlayMetric(stringResource(R.string.overlay_metric_cc, profile.cc.roundToInt()))
+        }
+        if (report.warnings.isNotEmpty()) {
+            FlowRow(horizontalArrangement = Arrangement.spacedBy(spacing.xs)) {
+                report.warnings.forEach { warning ->
+                    RiftStatusBadge(
+                        text = stringResource(overlayWarningRes(warning)),
+                        tone = RiftTone.Warning,
+                    )
+                }
+            }
+        }
+    }
+}
+
+@Composable
+private fun OverlayMetric(text: String) {
+    val spacing = LocalRiftSpacing.current
+    Surface(
+        color = MaterialTheme.colorScheme.surfaceContainerHigh,
+        shape = MaterialTheme.shapes.small,
+    ) {
+        Text(
+            text = text,
+            style = MaterialTheme.typography.labelSmall,
+            color = MaterialTheme.colorScheme.onSurfaceVariant,
+            modifier = Modifier.padding(horizontal = spacing.xs, vertical = spacing.xxs),
+        )
+    }
+}
+
+@Composable
+private fun OverlayCompositionSection(title: String, report: TeamCompReport) {
+    val spacing = LocalRiftSpacing.current
+    val profile = report.profile
+    Surface(
+        color = MaterialTheme.colorScheme.surfaceContainer,
+        shape = MaterialTheme.shapes.medium,
+    ) {
+        Column(
+            modifier = Modifier.padding(spacing.sm),
+            verticalArrangement = Arrangement.spacedBy(spacing.xxs),
+        ) {
+            Text(text = title, style = MaterialTheme.typography.titleSmall)
+            if (profile.championCount == 0) {
+                Text(
+                    text = stringResource(R.string.overlay_no_champions),
+                    style = MaterialTheme.typography.bodySmall,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant,
+                )
+                return@Column
+            }
+            Text(
+                text = stringResource(
+                    R.string.overlay_ap_ad,
+                    (profile.apShare * 100).roundToInt(),
+                    (100 - profile.apShare * 100).roundToInt(),
+                ),
+                style = MaterialTheme.typography.bodySmall,
+            )
+            OverlayStatRow(stringResource(R.string.overlay_metric_frontline, profile.frontline.roundToInt()))
+            OverlayStatRow(stringResource(R.string.overlay_metric_engage, profile.engage.roundToInt()))
+            OverlayStatRow(stringResource(R.string.overlay_metric_cc, profile.cc.roundToInt()))
+            OverlayStatRow(stringResource(R.string.overlay_metric_peel, profile.peel.roundToInt()))
+            OverlayStatRow(stringResource(R.string.overlay_metric_waveclear, profile.waveclear.roundToInt()))
+            if (report.warnings.isNotEmpty()) {
+                FlowRow(horizontalArrangement = Arrangement.spacedBy(spacing.xs)) {
+                    report.warnings.forEach { warning ->
+                        RiftStatusBadge(
+                            text = stringResource(overlayWarningRes(warning)),
+                            tone = RiftTone.Warning,
+                        )
+                    }
+                }
+            }
+        }
+    }
+}
+
+@Composable
+private fun OverlayStatRow(text: String) {
+    Text(
+        text = text,
+        style = MaterialTheme.typography.bodySmall,
+        color = MaterialTheme.colorScheme.onSurfaceVariant,
+    )
+}
+
+private fun overlayWarningRes(warning: CompWarning): Int = when (warning) {
+    CompWarning.FullAd -> R.string.overlay_warn_full_ad
+    CompWarning.FullAp -> R.string.overlay_warn_full_ap
+    CompWarning.NoFrontline -> R.string.overlay_warn_no_frontline
+    CompWarning.NoEngage -> R.string.overlay_warn_no_engage
+    CompWarning.LowCc -> R.string.overlay_warn_low_cc
 }
 
 @Composable
@@ -394,6 +582,7 @@ private fun OverlayPickCard(
                     painter = null,
                     contentDescription = catalog.championName(recommendation.championId, language),
                     size = RiftPortraitSize.List,
+                    imagePath = catalog.champion(recommendation.championId)?.image,
                 )
                 Text(
                     text = catalog.championName(recommendation.championId, language)
@@ -559,12 +748,14 @@ private fun OverlayMatchupTab(
                 painter = null,
                 contentDescription = catalog.championName(myChampion, language),
                 size = RiftPortraitSize.Detail,
+                imagePath = catalog.champion(myChampion)?.image,
             )
             Text("VS", style = MaterialTheme.typography.titleMedium)
             RiftPortrait(
                 painter = null,
                 contentDescription = catalog.championName(opponent, language),
                 size = RiftPortraitSize.Detail,
+                imagePath = catalog.champion(opponent)?.image,
             )
         }
         Text(
@@ -691,6 +882,7 @@ private fun OverlayPicker(
                             painter = null,
                             contentDescription = null,
                             size = RiftPortraitSize.Picker,
+                            imagePath = champion.image,
                         )
                         Text(
                             text = catalog.championName(champion.id, language) ?: champion.name,

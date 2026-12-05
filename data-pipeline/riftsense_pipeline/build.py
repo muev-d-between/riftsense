@@ -17,6 +17,7 @@ from pathlib import Path
 from typing import Any
 
 from .champions import ChampionError, ROLE_ORDER, build_champions
+from .images import DEFAULT_HERO_LIST_URL, ImageError, fetch_bytes, write_champion_icons
 from .validate import validate_dir
 
 DEFAULT_SOURCE_URL = "https://ry2x.github.io/WildRift-Merged-Champion-Data/data_en_US.json"
@@ -498,7 +499,9 @@ def write_json(path: Path, payload: Any) -> None:
 def write_manifest(data_dir: str | Path, patch: str, generated_at: str) -> dict[str, Any]:
     data_dir = Path(data_dir)
     files = []
-    for path in sorted(data_dir.rglob("*.json")):
+    for path in sorted(data_dir.rglob("*")):
+        if not path.is_file():
+            continue
         relative = path.relative_to(data_dir).as_posix()
         if relative == "manifest.json":
             continue
@@ -599,6 +602,9 @@ def build_snapshot(
     assets_dir: str | Path | None = None,
     schemas_dir: str | Path | None = None,
     enforce_coverage: bool = True,
+    hero_list: dict[str, Any] | None = None,
+    image_fetcher: Any | None = None,
+    strict_images: bool = True,
 ) -> BuildResult:
     """Build, validate, and publish one snapshot. Raises BuildError on any failure."""
     if not isinstance(patch, str) or not patch.strip():
@@ -635,8 +641,23 @@ def build_snapshot(
     try:
         for relative, payload in files.items():
             write_json(temporary / relative, payload)
+        if hero_list is not None:
+            try:
+                write_champion_icons(
+                    source_champions,
+                    hero_list,
+                    temporary,
+                    fetch=image_fetcher or fetch_bytes,
+                    strict=strict_images,
+                )
+            except ImageError as error:
+                raise BuildError(str(error)) from error
         manifest = write_manifest(temporary, patch, timestamp)
-        errors = validate_dir(temporary, schemas_dir)
+        errors = validate_dir(
+            temporary,
+            schemas_dir,
+            require_images=hero_list is not None and strict_images,
+        )
         if errors:
             raise BuildError("Snapshot validation failed:\n" + "\n".join(errors))
 

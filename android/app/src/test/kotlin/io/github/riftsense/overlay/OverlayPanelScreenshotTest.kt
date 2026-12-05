@@ -69,6 +69,12 @@ class OverlayPanelScreenshotTest {
         capture("p5_overlay_draft_ar.png", 0)
     }
 
+    @Test
+    @Config(qualifiers = "ar-rEG-w360dp-h560dp-mdpi")
+    fun overlayPicksArabic() {
+        capture("p5_overlay_picks_ar.png", 1)
+    }
+
     private fun capture(name: String, tab: Int) {
         captureRoboImage(name, roborazziOptions = options) {
             RiftTheme {

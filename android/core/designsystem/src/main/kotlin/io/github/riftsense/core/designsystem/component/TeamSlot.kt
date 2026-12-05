@@ -51,6 +51,7 @@ fun RiftTeamSlot(
     isYou: Boolean = false,
     portrait: Painter? = null,
     isYouLabel: String? = null,
+    imagePath: String? = null,
 ) {
     val spacing = LocalRiftSpacing.current
     val extended = LocalRiftExtendedColors.current
@@ -117,6 +118,7 @@ fun RiftTeamSlot(
                     contentDescription = name,
                     size = RiftPortraitSize.Picker,
                     ringColor = teamColor,
+                    imagePath = imagePath,
                 )
             }
 

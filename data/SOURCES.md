@@ -17,6 +17,17 @@ The upstream project merges Riot Data Dragon with the Chinese Wild Rift champion
 API. Its README marks the project MIT; the pipeline records this attribution and
 does not copy champion artwork.
 
+## Champion head icons
+
+| Source | URL | Licence / terms | Used for |
+| --- | --- | --- | --- |
+| Chinese Wild Rift hero list (Tencent Games CDN) | <https://game.gtimg.cn/images/lgamem/act/lrlib/js/heroList/hero_list.js> | Riot Games / Tencent game assets. The owner approved their use for this free, non-commercial fan project on 2026-12-05. No standalone licence grant was found. | `avatar` head icons for every `is_wr` champion, converted to 128 px WebP. |
+
+The pipeline downloads each icon during the build, crops it square, converts it
+to WebP, and writes `champions/{slug}.webp` into the snapshot. The app never
+hotlinks the CDN at runtime. The images are not hand-edited and can be removed
+without changing the UI (the portrait loader falls back to a person icon).
+
 ## Items, runes, and summoner spells
 
 The seed catalogue uses current Wild Rift item, rune, and summoner-spell names.
@@ -44,8 +55,9 @@ unverified seed data.
   `source: "seed"`. Matchup and tier files follow the Android contract, which
   does not carry per-record verification fields; their seed inputs in
   `data-pipeline/seed/` are marked unverified.
-- No Riot images, icons, or other binaries are stored in this repository. Image
-  fields are relative paths that may be filled by a separately published data
-  payload later.
+- Champion head icons are generated from the Tencent Wild Rift hero list above
+  and stored as 128 px WebP under `champions/`. No other Riot images, splash
+  art, item icons, or rune icons are stored in this repository. Image fields are
+  relative paths resolved by the app's portrait loader.
 - The snapshot is generated only by `data-pipeline`; the Android app never calls
   these upstream URLs at runtime.

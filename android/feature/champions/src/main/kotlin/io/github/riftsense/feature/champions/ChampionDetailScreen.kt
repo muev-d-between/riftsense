@@ -208,6 +208,7 @@ private fun ChampionHeader(
             ),
             size = RiftPortraitSize.Hero,
             ringColor = MaterialTheme.colorScheme.primary,
+            imagePath = champion.image,
         )
         Column(
             modifier = Modifier.weight(1f),
@@ -422,6 +423,7 @@ private fun MatchupRow(catalog: ChampionCatalog, entry: MatchupEntry, language: 
             painter = null,
             contentDescription = catalog.championName(entry.id, language),
             size = RiftPortraitSize.List,
+            imagePath = catalog.champion(entry.id)?.image,
         )
         Text(
             text = catalog.championName(entry.id, language) ?: entry.id,

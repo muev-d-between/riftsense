@@ -14,6 +14,7 @@ from .build import (
     build_snapshot,
     fetch_json,
 )
+from .images import DEFAULT_HERO_LIST_URL
 from .validate import validate_dir
 
 
@@ -41,6 +42,16 @@ def _parser() -> argparse.ArgumentParser:
         help="optional Android assets root; replaces it with the snapshot (manifest at its root)",
     )
     build.add_argument("--schemas", default=None, help="optional schema directory override")
+    build.add_argument(
+        "--hero-list-url",
+        default=DEFAULT_HERO_LIST_URL,
+        help="Wild Rift hero-list JSON URL or path for champion head icons",
+    )
+    build.add_argument(
+        "--skip-images",
+        action="store_true",
+        help="build without downloading champion head icons",
+    )
 
     validate = subcommands.add_parser("validate", help="validate an existing snapshot directory")
     validate.add_argument("--data-dir", required=True, help="directory containing manifest.json")
@@ -63,6 +74,7 @@ def main(argv: list[str] | None = None) -> int:
     try:
         source = fetch_json(args.source_url)
         arabic = fetch_json(args.ar_url)
+        hero_list = None if args.skip_images else fetch_json(args.hero_list_url)
         result = build_snapshot(
             source,
             arabic,
@@ -72,6 +84,7 @@ def main(argv: list[str] | None = None) -> int:
             generated_at=args.generated_at,
             assets_dir=args.assets_dir,
             schemas_dir=args.schemas,
+            hero_list=hero_list,
         )
     except BuildError as error:
         print(f"ERROR {error}", file=sys.stderr)

@@ -6,6 +6,9 @@ All notable user-visible changes are recorded here. The format follows [Keep a C
 
 ### Added
 
+- Champion portraits: all 143 Wild Rift champions now ship with bundled 128 px WebP head icons from the Chinese Wild Rift hero API, included in the snapshot manifest and available offline.
+- Overlay draft results: the Picks tab now shows the draft estimate bar with ally/enemy split, AP/AD and frontline/engage/CC summaries for both teams, warning badges, and full ally/enemy composition sections below the pick cards.
+- F8 capture spike: a debug-only MediaProjection + bundled ML Kit test screen captured a real 3120×1440 Wild Rift frame on the API 37 emulator and recognized game-rendered text in 159 ms. No production live scan is enabled until the owner verifies champion-select slot/name/ban accuracy.
 - P7 signed GitHub Releases: tag-driven workflow builds an R8-minified APK, verifies the signature, writes SHA-256, and publishes release notes. Version name/code are tag- and run-derived.
 - P7 in-app update check: at most once per day, reads GitHub Releases, skips prereleases for stable builds, and shows a dismissible Home banner with release notes and a manual download link.
 - P7 release documentation: Arabic README, contributing and data-contribution guides, code of conduct, issue templates, pull-request template, owner signing steps, and release checklist.

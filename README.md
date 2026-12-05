@@ -105,19 +105,23 @@ The in-app update banner appears when a newer GitHub release exists. It shows re
 |---|---|
 | ![Update banner](docs/screenshots/p7/p7_update_en.png) | ![Arabic update banner](docs/screenshots/p7/p7_update_ar.png) |
 
+## F8 live scan status
+
+The debug MediaProjection spike captured a real 3120×1440 Wild Rift loading frame on the Android 17 emulator (mean luminance 43.85, 159 ms OCR), so screen capture is not blocked by `FLAG_SECURE`. Live scan is **not enabled in the release build yet**: the owner must run the debug **RiftSense F8 Capture Test** over a real champion select to verify slots, names, bans, and heat before production F8 is written. See [`docs/F8_SPIKE.md`](docs/F8_SPIKE.md).
+
 ## Project status
 
 **P7 — Beta published; owner device testing and v1.0.0 are pending.** The tag workflow builds an R8-minified signed APK, verifies its signature, writes a SHA-256 checksum, and publishes release notes. The app checks GitHub Releases at most once per day and shows a dismissible download banner. The signing keystore and four GitHub Actions secrets are configured. Beta [`v0.9.0-rc.1`](https://github.com/muev-d-between/riftsense/releases/tag/v0.9.0-rc.1) is published; the owner still runs the P5 device matrix and pushes `v1.0.0`.
 
 **P6 — Polish is complete.** Settings, accessibility, performance checks, local crash reporting, privacy policy, and the release checklist are in place. P5's real-device matrix is still an owner step, so the overlay is not formally accepted yet.
 
-**P5 — Overlay implementation is complete; owner device acceptance is pending.** The foreground service, bubble, panel, picker, QS tile, notification actions, setup flow, and fake-game harness are in place. The real-device matrix in `docs/DEVICE_TEST_CHECKLIST.md` still needs an owner run before P5 is accepted.
+**P5 — Overlay implementation is complete; owner device acceptance is pending.** The foreground service, bubble, panel, picker, QS tile, notification actions, setup flow, and fake-game harness are in place. The Picks tab now shows the estimate, team compositions, warnings, and champion portraits without switching back to the app. The real-device matrix in `docs/DEVICE_TEST_CHECKLIST.md` still needs an owner run before P5 is accepted.
 
 **P4 — In-app draft UI is complete.** Five role slots per team, ten bans, a searchable EN/AR picker, live recommendations, counters, composition reports, a clamped estimate, and an adaptive-build card all run on the P3 engine.
 
 **P3 — Draft engine is complete.** The pure Kotlin engine ranks picks with lane/team/synergy/comp-fit/pool signals, reports both team compositions, produces a clamped draft estimate, renders localized reasons, calculates percentile tiers, and adapts builds with data-driven F4 rules.
 
-**P2 — Champions and tier list are complete.** All 143 champions are searchable in English and Arabic, every champion/role has a build and five matchups, and each role has a complete S+→D tier list. The seed content remains clearly labelled community / unverified.
+**P2 — Champions and tier list are complete.** All 143 champions are searchable in English and Arabic, every champion/role has a build and five matchups, and each role has a complete S+→D tier list. Bundled Wild Rift portraits now make the lists recognisable at a glance; seed content remains clearly labelled community / unverified.
 
 | Phase | Scope | Status |
 |---|---|---|
@@ -234,7 +238,7 @@ These live in `android/gradle.properties`. They determine the public application
 
 - Application code is licensed under the [MIT License](LICENSE).
 - Community data under `data/` is intended to be licensed under [CC BY-SA 4.0](data/LICENSE).
-- Champion, item, and rune images are not committed to this repository. Snapshot image paths are placeholders for a separately published asset payload; no Riot image currently ships.
+- Champion head icons are generated from the Chinese Wild Rift hero API and bundled as 128 px WebP. No item or rune artwork is committed. Riot Games / Tencent assets are used only in this free, non-commercial fan project.
 - Riot Games' names, characters, and assets remain the property of Riot Games.
 
 ## Contributing

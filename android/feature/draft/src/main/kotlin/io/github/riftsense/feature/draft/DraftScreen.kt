@@ -208,6 +208,7 @@ fun DraftScreen(
                 isYou = slot.role == board.myRole,
                 isYouLabel = stringResource(R.string.you),
                 modifier = Modifier.testTag("ally_slot_$index"),
+                imagePath = championId?.let { catalog.champion(it)?.image },
             )
         }
         item {
@@ -221,6 +222,7 @@ fun DraftScreen(
                 team = RiftTeam.Enemy,
                 onClick = { pickerTarget = DraftTarget.Enemy(index) },
                 modifier = Modifier.testTag("enemy_slot_$index"),
+                imagePath = championId?.let { catalog.champion(it)?.image },
             )
         }
         item {
@@ -323,6 +325,7 @@ private fun BanTile(
                 painter = null,
                 contentDescription = catalog.championName(championId, language),
                 size = RiftPortraitSize.Ban,
+                imagePath = catalog.champion(championId)?.image,
             )
         }
     }
@@ -394,6 +397,7 @@ private fun RecommendationCard(
                 painter = null,
                 contentDescription = catalog.championName(recommendation.championId, language),
                 size = RiftPortraitSize.Picker,
+                imagePath = catalog.champion(recommendation.championId)?.image,
             )
             Column(modifier = Modifier.weight(1f)) {
                 Text(
@@ -484,6 +488,7 @@ private fun CountersCard(
                         painter = null,
                         contentDescription = catalog.championName(counter.championId, language),
                         size = RiftPortraitSize.Picker,
+                        imagePath = catalog.champion(counter.championId)?.image,
                     )
                     Text(
                         text = catalog.championName(counter.championId, language) ?: counter.championId,
@@ -781,6 +786,7 @@ private fun PickerChampionTile(
                 painter = null,
                 contentDescription = catalog.championName(champion.id, language),
                 size = RiftPortraitSize.Picker,
+                imagePath = champion.image,
             )
             Text(
                 text = catalog.championName(champion.id, language) ?: champion.name,

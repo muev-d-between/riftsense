@@ -78,6 +78,16 @@ beta/stable tags.
 - [x] No analytics, ads, account login, Play Services, or game interaction
 - [x] About contains the exact Riot fan-project notice
 
+## v1 feature expansion
+
+- [x] All 143 champion head icons generated as 128 px WebP and bundled in the snapshot/assets
+- [x] Portrait loader with bounded cache and placeholder fallback
+- [x] Overlay Picks shows estimate, team compositions, warnings, and pick cards
+- [x] F8 debug capture spike built; MediaProjection over Wild Rift is not black/secure
+- [ ] Owner runs the F8 Capture Test over a real champion select (slots, names, bans, heat)
+- [ ] Production F8 implementation, only if the owner spike passes
+- [ ] New `v0.9.0-rc.2` beta before `v1.0.0`
+
 ## Remaining before v1.0.0
 
 - [ ] Owner runs `docs/DEVICE_TEST_CHECKLIST.md` on the real-device matrix

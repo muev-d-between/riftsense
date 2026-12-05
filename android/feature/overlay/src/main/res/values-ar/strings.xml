@@ -52,4 +52,19 @@
     <string name="overlay_skill_order">ترتيب المهارات</string>
     <string name="overlay_spells">التعاويذ</string>
     <string name="overlay_add_ban">أضف حظرًا</string>
+    <string name="overlay_ally_comp">تشكيلة فريقي</string>
+    <string name="overlay_enemy_comp">تشكيلة العدو</string>
+    <string name="overlay_no_champions">لا يوجد أبطال بعد</string>
+    <string name="overlay_estimate_split">%1$d%% فريقي · %2$d%% العدو</string>
+    <string name="overlay_ap_ad">%1$d%% سحر · %2$d%% هجوم</string>
+    <string name="overlay_metric_frontline">خط أمامي %1$d</string>
+    <string name="overlay_metric_engage">اشتباك %1$d</string>
+    <string name="overlay_metric_cc">تحكم %1$d</string>
+    <string name="overlay_metric_peel">حماية %1$d</string>
+    <string name="overlay_metric_waveclear">تطهير %1$d</string>
+    <string name="overlay_warn_full_ad">هجوم كامل</string>
+    <string name="overlay_warn_full_ap">سحر كامل</string>
+    <string name="overlay_warn_no_frontline">لا خط أمامي</string>
+    <string name="overlay_warn_no_engage">لا اشتباك</string>
+    <string name="overlay_warn_low_cc">تحكم ضعيف</string>
 </resources>

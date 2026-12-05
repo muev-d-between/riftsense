@@ -72,7 +72,12 @@ def _safe_relative(path: str) -> bool:
     return not candidate.is_absolute() and ".." not in candidate.parts
 
 
-def validate_dir(data_dir: str | Path, schemas_dir: str | Path | None = None) -> list[str]:
+def validate_dir(
+    data_dir: str | Path,
+    schemas_dir: str | Path | None = None,
+    *,
+    require_images: bool = False,
+) -> list[str]:
     """Validate every schema, hash, cross-reference, and numeric range.
 
     Returns a list of human-readable errors. An empty list means valid.
@@ -134,6 +139,10 @@ def validate_dir(data_dir: str | Path, schemas_dir: str | Path | None = None) ->
         digest = hashlib.sha256(payload).hexdigest()
         if entry.get("sha256") != digest:
             errors.append(f"{relative}: manifest sha256 does not match file bytes")
+        if relative.endswith(".webp"):
+            if not (payload.startswith(b"RIFF") and payload[8:12] == b"WEBP"):
+                errors.append(f"{relative}: not a WebP image")
+            continue
         instance = _load_json(path, errors, relative)
         if instance is None:
             continue
@@ -149,8 +158,22 @@ def validate_dir(data_dir: str | Path, schemas_dir: str | Path | None = None) ->
         relative = path.relative_to(data_dir).as_posix()
         if relative != "manifest.json" and relative not in listed:
             errors.append(f"{relative}: file exists but is not listed in manifest.json")
+    for path in sorted(data_dir.rglob("*.webp")):
+        relative = path.relative_to(data_dir).as_posix()
+        if relative not in listed:
+            errors.append(f"{relative}: file exists but is not listed in manifest.json")
 
     errors.extend(_sanity_errors(parsed, patch))
+    if require_images:
+        champions_doc = parsed.get("champions.json", {})
+        champions = champions_doc.get("champions", []) if isinstance(champions_doc, dict) else []
+        for champion in champions:
+            if not isinstance(champion, dict):
+                continue
+            champion_id = champion.get("id")
+            image = champion.get("image")
+            if image is not None and image not in listed:
+                errors.append(f"champions.json:{champion_id}: image {image!r} is missing")
     return errors
 
 

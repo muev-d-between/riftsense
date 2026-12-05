@@ -52,6 +52,8 @@ class OverlayPanelTest {
         setPanel()
         composeRule.onNodeWithText("Picks").performClick()
         composeRule.onNodeWithText("Estimate").assertIsDisplayed()
+        composeRule.onNodeWithText("Ally composition").assertIsDisplayed()
+        composeRule.onNodeWithText("Enemy composition").assertIsDisplayed()
         composeRule.onNodeWithText("Build").performClick()
         composeRule.onNodeWithText("Runes").assertIsDisplayed()
         composeRule.onNodeWithText("Matchup").performClick()

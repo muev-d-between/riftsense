@@ -52,4 +52,19 @@
     <string name="overlay_skill_order">Skill order</string>
     <string name="overlay_spells">Spells</string>
     <string name="overlay_add_ban">Add ban</string>
+    <string name="overlay_ally_comp">Ally composition</string>
+    <string name="overlay_enemy_comp">Enemy composition</string>
+    <string name="overlay_no_champions">No champions yet</string>
+    <string name="overlay_estimate_split">%1$d%% ally · %2$d%% enemy</string>
+    <string name="overlay_ap_ad">%1$d%% AP · %2$d%% AD</string>
+    <string name="overlay_metric_frontline">FL %1$d</string>
+    <string name="overlay_metric_engage">ENG %1$d</string>
+    <string name="overlay_metric_cc">CC %1$d</string>
+    <string name="overlay_metric_peel">PEEL %1$d</string>
+    <string name="overlay_metric_waveclear">WV %1$d</string>
+    <string name="overlay_warn_full_ad">Full AD</string>
+    <string name="overlay_warn_full_ap">Full AP</string>
+    <string name="overlay_warn_no_frontline">No frontline</string>
+    <string name="overlay_warn_no_engage">No engage</string>
+    <string name="overlay_warn_low_cc">Low CC</string>
 </resources>

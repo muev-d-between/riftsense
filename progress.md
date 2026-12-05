@@ -82,6 +82,12 @@
 
 **P7 local gate passed:** 227 tests (80 app, 24 core data, 21 design system, 96 engine, 6 overlay geometry), 36 Roborazzi goldens (34 previous + 2 update banners), engine line coverage 94.6%, lint 0 errors and 0 warnings, debug APK built. The signed R8 release is 3.1 MB at version `1.0.0` (code 42), verified with `apksigner`, installed on the API 37 emulator, and measured at 37.7 MB PSS for the overlay process (43.6 MB on an earlier run).
 
+**v1 expansion — portraits and overlay results complete:** the pipeline now downloads all 143 Wild Rift `HeadIcon` avatars from the Tencent hero list, converts them to 128 px WebP, and adds them to the snapshot manifest and Android assets (573 hashed files, 2.7 MB assets). `RiftPortrait` loads bundled images with a 64-item cache and falls back to the person icon. The overlay Picks tab now shows the estimate bar, ally/enemy split, AP/AD + frontline/engage/CC summaries, warnings, and full composition sections below the five picks.
+
+**v1 expansion local gate passed:** 228 Android tests (81 app, 24 core data, 21 design system, 96 engine, 6 overlay geometry), 37 Roborazzi goldens, 30 pipeline tests, 94.6% engine line coverage, lint 0 errors and 0 warnings. The debug APK is 61 MB because it contains the debug-only bundled ML Kit model; release does not include ML Kit.
+
+**v1 expansion — F8 capture spike:** the debug-only Capture Test requested MediaProjection, started a `mediaProjection` foreground service, and captured a real 3120×1440 Wild Rift loading frame on the API 37 emulator. Mean luminance was 43.85 (not black/`FLAG_SECURE`), OCR took 159 ms, and it read “Retrieving version information / App v7.3.0.2813 Res v7.3.88.194”. The frame is in `docs/screenshots/f8/capture_emulator.png`. Champion-select slot/name/ban accuracy and heat remain the owner gate; production F8 is not enabled until that passes.
+
 **Next:** Owner runs `docs/DEVICE_TEST_CHECKLIST.md` on the real-device matrix; P5 is not accepted until that passes. Then run the P5 matrix on the published beta and push `v1.0.0`. Do not start P8 automatically.
 
 **Pending:** Seed build quality is plausible but not champion-optimal; community verification remains. Branch protection remains recommended but not enabled. Runtime review on API 26–34 is deferred to the P5 device matrix. Filled/results P4 device automation was limited by the shared chat device; deterministic goldens cover those states. GitHub Actions run lists on the public repo may retain old private-run links.

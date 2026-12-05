@@ -2,6 +2,12 @@
 
 Autonomous decisions made where the specification leaves a choice, as required by §0.6.
 
+## 2026-12-05
+
+- **Champion portraits:** use the Chinese Wild Rift hero-list `avatar` URLs from `game.gtimg.cn` (the same upstream source already used for Wild Rift identities), download during the pipeline build, crop to 128 px, convert to WebP, and include them in the snapshot and Android assets. The owner approved this fan-project use; attribution is in `data/SOURCES.md`.
+- **Overlay draft results:** show a compact estimate/AP-AD/frontline/engage/CC summary at the top of Picks, keep the five pick cards next, and put the full ally/enemy composition sections below the picks. No new floating window.
+- **F8 in v1.0:** owner override of the spec's v1.1 timing. The MediaProjection/OCR spike is a go/no-go gate; if capture or accuracy fails, F8 does not ship and manual input remains complete. Any F8 build goes through `v0.9.0-rc.2` before `v1.0.0`.
+
 ## 2026-12-04
 
 - **P5 overlay windows:** one `TYPE_APPLICATION_OVERLAY` window for the 56dp bubble and one for the panel; no full-screen or pass-through window. The panel opens on the opposite side of the bubble and enforces a 360dp minimum width on phones.

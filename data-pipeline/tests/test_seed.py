@@ -199,16 +199,31 @@ class SeedSnapshotTest(unittest.TestCase):
 
     def test_committed_dist_snapshot_is_current_and_small(self) -> None:
         self.assertTrue(DIST.is_dir(), f"missing {DIST}")
-        self.assertEqual(validate_dir(DIST), [])
+        self.assertEqual(validate_dir(DIST, require_images=True), [])
         committed = load_json(DIST / "champions.json")["champions"]
         self.assertEqual(len(committed), 143)
-        self.assertEqual((DIST / "manifest.json").read_bytes(), (self.patch_dir / "manifest.json").read_bytes())
-        for path in sorted(self.patch_dir.rglob("*")):
-            if path.is_file():
-                relative = path.relative_to(self.patch_dir)
-                self.assertEqual((DIST / relative).read_bytes(), path.read_bytes(), str(relative))
+        self.assertEqual(143, len(list((DIST / "champions").glob("*.webp"))))
+        committed_manifest = load_json(DIST / "manifest.json")
+        fresh_manifest = load_json(self.patch_dir / "manifest.json")
+        committed_json = {
+            entry["path"]: entry
+            for entry in committed_manifest["files"]
+            if entry["path"].endswith(".json")
+        }
+        fresh_json = {
+            entry["path"]: entry
+            for entry in fresh_manifest["files"]
+            if entry["path"].endswith(".json")
+        }
+        self.assertEqual(fresh_json, committed_json)
+        for relative in sorted(committed_json):
+            self.assertEqual(
+                (DIST / relative).read_bytes(),
+                (self.patch_dir / relative).read_bytes(),
+                relative,
+            )
         total = sum(path.stat().st_size for path in DIST.rglob("*") if path.is_file())
-        self.assertLess(total, 2 * 1024 * 1024)
+        self.assertLess(total, 4 * 1024 * 1024)
 
     def test_latest_manifest_points_to_current_snapshot(self) -> None:
         latest = DIST.parent / "latest" / "manifest.json"

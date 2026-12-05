@@ -1,5 +1,7 @@
 package io.github.riftsense.core.designsystem.component
 
+import android.graphics.BitmapFactory
+import android.util.LruCache
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
@@ -10,12 +12,15 @@ import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.remember
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.asImageBitmap
 import androidx.compose.ui.graphics.painter.Painter
 import androidx.compose.ui.layout.ContentScale
+import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
@@ -31,6 +36,8 @@ enum class RiftPortraitSize(val size: Dp) {
     Hero(96.dp),
 }
 
+private val portraitCache = LruCache<String, androidx.compose.ui.graphics.ImageBitmap>(64)
+
 @Composable
 fun RiftPortrait(
     painter: Painter?,
@@ -38,7 +45,18 @@ fun RiftPortrait(
     size: RiftPortraitSize,
     modifier: Modifier = Modifier,
     ringColor: Color? = null,
+    imagePath: String? = null,
 ) {
+    val context = LocalContext.current
+    val image = remember(imagePath) {
+        imagePath?.let { path ->
+            portraitCache.get(path) ?: runCatching {
+                context.assets.open("rift-data/$path").use { stream ->
+                    BitmapFactory.decodeStream(stream)?.asImageBitmap()
+                }
+            }.getOrNull()?.also { portraitCache.put(path, it) }
+        }
+    }
     val shape = RoundedCornerShape(RiftRadii.standard.small)
     Box(
         modifier = modifier
@@ -54,19 +72,26 @@ fun RiftPortrait(
             ),
         contentAlignment = Alignment.Center,
     ) {
-        if (painter == null) {
-            Icon(
-                painter = painterResource(RiftIcons.Person),
+        when {
+            image != null -> Image(
+                bitmap = image,
                 contentDescription = contentDescription,
-                tint = MaterialTheme.colorScheme.onSurfaceVariant,
-                modifier = Modifier.fillMaxSize(0.6f),
+                contentScale = ContentScale.Crop,
+                modifier = Modifier.fillMaxSize(),
             )
-        } else {
-            Image(
+
+            painter != null -> Image(
                 painter = painter,
                 contentDescription = contentDescription,
                 contentScale = ContentScale.Crop,
                 modifier = Modifier.fillMaxSize(),
+            )
+
+            else -> Icon(
+                painter = painterResource(RiftIcons.Person),
+                contentDescription = contentDescription,
+                tint = MaterialTheme.colorScheme.onSurfaceVariant,
+                modifier = Modifier.fillMaxSize(0.6f),
             )
         }
     }
