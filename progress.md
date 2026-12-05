@@ -76,6 +76,8 @@
 
 **P7 community docs complete:** English and Arabic READMEs with install/update guides and screenshots, `CONTRIBUTING.md`, `CONTRIBUTING-DATA.md`, `CODE_OF_CONDUCT.md`, three issue templates, a pull-request template, `docs/releases/v1.0.0.md`, and updated owner/privacy/release documentation.
 
+**P7 CI passed:** Android run [47453582143](https://github.com/muev-d-between/riftsense/actions/runs/47453582143) passed on `6564026`.
+
 **P7 local gate passed:** 227 tests (80 app, 24 core data, 21 design system, 96 engine, 6 overlay geometry), 36 Roborazzi goldens (34 previous + 2 update banners), engine line coverage 94.6%, lint 0 errors and 0 warnings, debug APK built. The signed R8 release is 3.1 MB at version `1.0.0` (code 42), verified with `apksigner`, installed on the API 37 emulator, and measured at 37.7 MB PSS for the overlay process (43.6 MB on an earlier run).
 
 **Next:** Owner runs `docs/DEVICE_TEST_CHECKLIST.md` on the real-device matrix; P5 is not accepted until that passes. Then the owner creates the release keystore, adds the four signing secrets, publishes a beta tag, installs it, and pushes `v1.0.0`. Do not start P8 automatically.
