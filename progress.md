@@ -1,5 +1,17 @@
 # RiftSense progress
 
+## Morning session — 2026-12-05
+
+**Resume read:** `progress.md` and the night-session notes. The release train is at beta `v0.9.0-rc.2`; the remaining owner gate is the P5/F8 real-device matrix before `v1.0.0`.
+
+**F8 OCR root cause and fix:** the real champion-select capture was a **676×1440 portrait strip inside a 3120×1440 frame**. Full-frame OCR read only `1!`. The debug and production analyzers now detect the non-black content bounds, crop the strip, scale it to at least 1200 px wide, and run ML Kit. Re-analysing the same saved frame read all ten names in 179 ms: Nasus, Graves, Brand, Miss Fortune, Sona, Kennen, Dr. Mundo, Lissandra, Caitlyn, Blitzcrank.
+
+**Production F8:** `:feature:overlay` now has `LiveScanService` (mediaProjection foreground service, ~1 fps), `LiveScanAnalyzer`, `parseLiveScan` (EN/aliases, column split, OCR-order fallback), `mergeLiveScan` (empty slots only, manual wins, no duplicates), a translucent consent activity, Settings toggle, and an overlay Draft-tab toggle. Frames stay on-device. Ban portraits remain manual.
+
+**Morning gate passed:** 235 tests (81 app, 24 core data, 21 design system, 96 engine, 13 overlay parser/merge/geometry), 37 Roborazzi goldens, 30 pipeline tests, lint 0 errors and 0 warnings, debug APK built. A signed R8 release with bundled ML Kit builds at 45 MB and verifies with the real release certificate.
+
+**Next:** owner runs `docs/DEVICE_TEST_CHECKLIST.md` and the F8 live scan on the real device matrix, then pushes `v1.0.0`. Do not start P9/P8 work before that.
+
 ## Night session — 2026-12-04
 
 **P0.5 Task 1 complete:** bundled IBM Plex Sans/Arabic fonts, 22 Material Symbols Rounded vectors, full type scale, spacing, shape, extended-color tokens, and theme locals. `TokenTest` + `TypographyTest` pass.
@@ -94,7 +106,7 @@
 
 **v1 expansion beta published:** tag `v0.9.0-rc.2` at `7713928` triggered Release run [47473188118](https://github.com/muev-d-between/riftsense/actions/runs/47473188118), which passed. The prerelease contains `RiftSense-v0.9.0-rc.2.apk` (46,714,425 bytes, versionCode 2) and its checksum; `sha256sum -c` passes and the APK verifies with the real certificate `DE:70:41:…:18:49`. The APK and checksum are in `Download/OpenCode/` on the device.
 
-**v1 expansion — F8 capture spike:** the debug-only Capture Test requested MediaProjection, started a `mediaProjection` foreground service, and captured a real 3120×1440 Wild Rift loading frame on the API 37 emulator. Mean luminance was 43.85 (not black/`FLAG_SECURE`), OCR took 159 ms, and it read “Retrieving version information / App v7.3.0.2813 Res v7.3.88.194”. The frame is in `docs/screenshots/f8/capture_emulator.png`. Champion-select slot/name/ban accuracy and heat remain the owner gate; production F8 is not enabled until that passes.
+**v1 expansion — F8 capture spike:** the debug-only Capture Test requested MediaProjection, started a `mediaProjection` foreground service, and captured a real 3120×1440 Wild Rift loading frame on the API 37 emulator. Mean luminance was 43.85 (not black/`FLAG_SECURE`), OCR took 159 ms, and it read “Retrieving version information / App v7.3.0.2813 Res v7.3.88.194”. The frame is in `docs/screenshots/f8/capture_emulator.png`. The production parser (crop + scale + OCR + name matching) read all ten champion names from the owner's real champion-select frame in 179 ms. Ban portraits, heat/battery, and the 10-draft/3-aspect-ratio matrix remain the owner gate; rc.2 already includes the toggle.
 
 **Next:** Owner runs `docs/DEVICE_TEST_CHECKLIST.md` on the real-device matrix; P5 is not accepted until that passes. Then run the P5 matrix on the published beta and push `v1.0.0`. Do not start P8 automatically.
 

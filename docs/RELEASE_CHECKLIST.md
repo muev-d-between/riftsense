@@ -1,9 +1,8 @@
 # Release checklist
 
-Status at the P7 implementation gate. The signed-release code, update check, and
-community docs are complete. The owner still creates the real signing key, adds
-the GitHub Actions secrets, runs the P5 real-device matrix, and pushes the
-beta/stable tags.
+Status at the v1.0.0 gate. The signed-release code, update check, live scan,
+and community docs are complete. The owner still runs the P5/F8 real-device
+matrix and pushes the stable tag.
 
 ## Phases
 
@@ -15,7 +14,7 @@ beta/stable tags.
 - [x] P4 — in-app draft UI
 - [ ] P5 — overlay implementation complete; **owner real-device matrix pending**
 - [x] P6 — settings, accessibility, performance checks, crash reporting, privacy
-- [ ] P7 — beta `v0.9.0-rc.1` published; **owner device matrix and v1.0.0 tag pending**
+- [ ] P7 — beta `v0.9.0-rc.2` published; **owner device matrix and v1.0.0 tag pending**
 
 ## Features
 
@@ -85,9 +84,10 @@ beta/stable tags.
 - [x] Overlay Picks shows estimate, team compositions, warnings, and pick cards
 - [x] F8 debug capture spike built; MediaProjection over Wild Rift is not black/secure
 - [x] F8 production path: live scan service, content crop/scale OCR, champion parser, manual-override merge, Settings/overlay toggle
-- [ ] Owner runs the F8 Capture Test over a real champion select (slots, names, bans, heat)
+- [x] F8 production parser read all ten names from a real champion-select frame
+- [ ] Owner runs the F8 live scan over real drafts (slots, names, bans, 3 aspect ratios, heat)
 - [x] Production F8 implementation behind the live-scan toggle
-- [ ] New `v0.9.0-rc.2` beta before `v1.0.0`
+- [x] `v0.9.0-rc.2` beta published with live scan and verified
 
 ## Remaining before v1.0.0
 

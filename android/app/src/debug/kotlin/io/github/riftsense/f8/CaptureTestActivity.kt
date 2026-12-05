@@ -32,11 +32,16 @@ import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.unit.dp
 import androidx.core.content.ContextCompat
+import io.github.riftsense.core.data.RiftData
 import io.github.riftsense.core.designsystem.component.RiftButton
 import io.github.riftsense.core.designsystem.component.RiftCard
 import io.github.riftsense.core.designsystem.component.RiftSectionHeader
 import io.github.riftsense.core.designsystem.theme.RiftTheme
+import io.github.riftsense.core.model.ChampionCatalog
+import io.github.riftsense.feature.overlay.LiveScanAnalyzer
+import io.github.riftsense.feature.overlay.parseLiveScan
 import kotlinx.coroutines.runBlocking
+import org.json.JSONArray
 import org.json.JSONObject
 import java.io.File
 
@@ -106,19 +111,25 @@ class CaptureTestActivity : ComponentActivity() {
             runCatching {
                 val bitmap = BitmapFactory.decodeFile(frameFile.absolutePath)
                     ?: error("Could not decode the saved frame")
-                val analysis = runBlocking { CaptureFrameAnalyzer.analyze(bitmap) }
+                val analysis = runBlocking { LiveScanAnalyzer.analyze(bitmap) }
+                val catalog = runBlocking { ChampionCatalog(RiftData.repository().load()) }
+                val parsed = parseLiveScan(
+                    lines = analysis.lines,
+                    champions = catalog.champions,
+                    contentWidth = analysis.contentWidth,
+                )
                 bitmap.recycle()
                 val payload = JSONObject()
-                    .put("width", analysis.contentBounds.width())
-                    .put("height", analysis.contentBounds.height())
+                    .put("width", analysis.contentWidth)
+                    .put("height", analysis.contentHeight)
                     .put("meanLuminance", analysis.meanLuminance)
-                    .put("contentLeft", analysis.contentBounds.left)
-                    .put("contentTop", analysis.contentBounds.top)
-                    .put("contentWidth", analysis.contentBounds.width())
-                    .put("contentHeight", analysis.contentBounds.height())
+                    .put("contentWidth", analysis.contentWidth)
+                    .put("contentHeight", analysis.contentHeight)
                     .put("scale", analysis.scale)
                     .put("ocrMillis", analysis.ocrMillis)
                     .put("text", analysis.text)
+                    .put("allies", JSONArray(parsed.allies.filterNotNull()))
+                    .put("enemies", JSONArray(parsed.enemies.filterNotNull()))
                 File(filesDir, "f8-spike/result.json").writeText(payload.toString(2))
             }.onFailure {
                 status = "Analysis failed: ${it.message}"

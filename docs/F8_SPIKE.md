@@ -1,6 +1,6 @@
 # F8 capture spike
 
-**Status:** capture path passed on the emulator; champion-select accuracy is pending the owner run
+**Status:** capture path passed; production parser read 10/10 names from a real champion-select frame; bans/heat/device matrix pending
 **Goal:** decide whether Live Scan can ship in the v1.0 train. The source spec
 requires this go/no-go before any production F8 code.
 

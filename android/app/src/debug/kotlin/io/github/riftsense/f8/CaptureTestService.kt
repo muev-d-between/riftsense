@@ -21,6 +21,10 @@ import android.util.DisplayMetrics
 import android.view.WindowManager
 import androidx.core.app.NotificationCompat
 import androidx.core.app.ServiceCompat
+import io.github.riftsense.core.data.RiftData
+import io.github.riftsense.core.model.ChampionCatalog
+import io.github.riftsense.feature.overlay.LiveScanAnalyzer
+import io.github.riftsense.feature.overlay.parseLiveScan
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.SupervisorJob
@@ -29,6 +33,7 @@ import kotlinx.coroutines.delay
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
 import kotlinx.coroutines.withTimeoutOrNull
+import org.json.JSONArray
 import org.json.JSONObject
 import java.io.File
 import java.io.FileOutputStream
@@ -118,19 +123,25 @@ class CaptureTestService : Service() {
             FileOutputStream(File(frameDir, "frame.png")).use { stream ->
                 bitmap.compress(Bitmap.CompressFormat.PNG, 100, stream)
             }
-            val analysis = CaptureFrameAnalyzer.analyze(bitmap)
+            val analysis = LiveScanAnalyzer.analyze(bitmap)
+            val catalog = ChampionCatalog(RiftData.repository().load())
+            val parsed = parseLiveScan(
+                lines = analysis.lines,
+                champions = catalog.champions,
+                contentWidth = analysis.contentWidth,
+            )
             val payload = JSONObject()
                 .put("width", width)
                 .put("height", height)
                 .put("meanLuminance", analysis.meanLuminance)
-                .put("contentLeft", analysis.contentBounds.left)
-                .put("contentTop", analysis.contentBounds.top)
-                .put("contentWidth", analysis.contentBounds.width())
-                .put("contentHeight", analysis.contentBounds.height())
+                .put("contentWidth", analysis.contentWidth)
+                .put("contentHeight", analysis.contentHeight)
                 .put("scale", analysis.scale)
                 .put("captureMillis", capturedAt - started)
                 .put("ocrMillis", analysis.ocrMillis)
                 .put("text", analysis.text)
+                .put("allies", JSONArray(parsed.allies.filterNotNull()))
+                .put("enemies", JSONArray(parsed.enemies.filterNotNull()))
             File(frameDir, "result.json").writeText(payload.toString(2))
             bitmap.recycle()
             notify(

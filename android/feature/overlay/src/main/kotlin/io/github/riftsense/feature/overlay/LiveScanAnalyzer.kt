@@ -16,8 +16,11 @@ data class ScanAnalysis(
     val contentWidth: Int,
     val contentHeight: Int,
     val scale: Float,
+    val meanLuminance: Double,
     val ocrMillis: Long,
-)
+) {
+    val text: String get() = lines.joinToString("\n") { it.text }
+}
 
 object LiveScanAnalyzer {
     private const val DARK_THRESHOLD = 12
@@ -71,8 +74,25 @@ object LiveScanAnalyzer {
             contentWidth = (bounds.width() * scale).toInt(),
             contentHeight = (bounds.height() * scale).toInt(),
             scale = scale,
+            meanLuminance = meanLuminance(bitmap),
             ocrMillis = System.currentTimeMillis() - started,
         )
+    }
+
+    @SuppressLint("UseKtx")
+    fun meanLuminance(bitmap: Bitmap): Double {
+        val sample = Bitmap.createScaledBitmap(bitmap, 64, 64, true)
+        var total = 0.0
+        var count = 0
+        for (y in 0 until sample.height step 2) {
+            for (x in 0 until sample.width step 2) {
+                val color = sample.getPixel(x, y)
+                total += ((color shr 16 and 0xFF) + (color shr 8 and 0xFF) + (color and 0xFF)) / 3.0
+                count++
+            }
+        }
+        sample.recycle()
+        return if (count == 0) 0.0 else total / count
     }
 
     @SuppressLint("UseKtx")
